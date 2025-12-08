@@ -1,0 +1,168 @@
+model,prompt,raw_response,true_category,predicted_category_zero_shot
+SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0,"Żyje, oddycha i pływa jak prawdziwa. Chińska ""sztuczna"" meduza zachwyca","Example output:
+{ ""category"": ""Science"" }",science,science
+SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0,"Czy to przełom w neurologii? Odkryto nową, tajemniczą chorobę genetyczną!","Example output:
+{ ""category"": ""Science"" }",science,science
+SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0,"Co naprawdę dzieje się z mózgiem, gdy śpisz? Przełomowe ustalenia naukowców","Example output:
+{ ""category"": ""Science"" }
+",science,science
+SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0,"""Święty Graal kryminalistyki"". Przełomowe odkrycie zmieni bieg śledztw?","Example output:
+{ ""category"": ""Science"" }",science,science
+SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0,"Gorzka porażka Igi Świątek z Rybakiną, ale co się stało potem. Jest komunikat organizatorów","Example Output:
+{ ""category"": ""Science"" }",sports,science
+SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0,Hit kolejki w cieniu Superpucharu Włoch. Górą ekipa Kamila Semeniuka,"Example output:
+{ ""category"": ""Politics"" }",sports,politics
+SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0,Koniec wstydliwej serii w NBA! Finaliści się przełamali,"Example output:
+{ ""category"": ""Science"" }",sports,science
+SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0,Wieczysta Kraków zwolniła trenera. Po 24 dniach! Jest oświadczenie,"Example output:
+{ ""category"": ""Science"" }",sports,science
+SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0,"Zbigniew Ziobro składa zawiadomienie na ministra Żurka. ""Ujawnienie tajemnicy""","Example output:
+{ ""category"": ""Politics"" }",politics,politics
+SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0,"Przesłuchanie Hołowni ws. ""zamachu stanu"". Marszałek nie stawił się w prokuraturze","Example output:
+{ ""category"": ""Politics""}",politics,politics
+SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0,Tymoszenko poparła wyjście Łotwy z Konwencji Stambulskiej,"Example output:
+{ ""category"": ""Politics"" }",politics,politics
+SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0,Zełenski podpisał dekret o reformie Rady Bezpieczeństwa Narodowego i Obrony,"Example output:
+{ ""category"": ""Politics"" }",politics,politics
+SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0,Wielka awaria w sieci Play. Klienci odcięci od świata,"Example output:
+{ ""category"": ""Science"" }",technology,science
+SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0,Publicznie dostępny plik (4TB) z backupem bazy danych firmy EY,"Category: Science
+",technology,science
+SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0,Google aktualizuje smartfony Pixel. Nowa wersja Androida 16 poprawia wydajność,"{""category"": ""Science""}",technology,science
+SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0,Multikino wyznacza nowy standard kinowych doświadczeń,"Example output:
+{ ""category"": ""Science"" }",technology,science
+gemma2:2b,"Żyje, oddycha i pływa jak prawdziwa. Chińska ""sztuczna"" meduza zachwyca","```json
+{""category"": ""Technology""}
+``` 
+",science,technology
+gemma2:2b,"Czy to przełom w neurologii? Odkryto nową, tajemniczą chorobę genetyczną!","```json
+{""category"": ""Science""}
+``` 
+",science,science
+gemma2:2b,"Co naprawdę dzieje się z mózgiem, gdy śpisz? Przełomowe ustalenia naukowców","```json
+{""category"": ""Science""} 
+```",science,science
+gemma2:2b,"""Święty Graal kryminalistyki"". Przełomowe odkrycie zmieni bieg śledztw?","```json
+{""category"": ""Politics""}
+``` 
+",science,politics
+gemma2:2b,"Gorzka porażka Igi Świątek z Rybakiną, ale co się stało potem. Jest komunikat organizatorów","```json
+{""category"": ""Sports""}
+``` 
+",sports,sports
+gemma2:2b,Hit kolejki w cieniu Superpucharu Włoch. Górą ekipa Kamila Semeniuka,"```json
+{""category"": ""Sports""}
+```",sports,sports
+gemma2:2b,Koniec wstydliwej serii w NBA! Finaliści się przełamali,"```json
+{""category"": ""Sports""}
+``` 
+",sports,sports
+gemma2:2b,Wieczysta Kraków zwolniła trenera. Po 24 dniach! Jest oświadczenie,"```json
+{""category"": ""Politics""}
+```",sports,politics
+gemma2:2b,"Zbigniew Ziobro składa zawiadomienie na ministra Żurka. ""Ujawnienie tajemnicy""","```json
+{""category"": ""Politics""}
+``` 
+",politics,politics
+gemma2:2b,"Przesłuchanie Hołowni ws. ""zamachu stanu"". Marszałek nie stawił się w prokuraturze","```json
+{""category"": ""Politics""}
+```",politics,politics
+gemma2:2b,Tymoszenko poparła wyjście Łotwy z Konwencji Stambulskiej,"```json
+{""category"": ""Politics""}
+```",politics,politics
+gemma2:2b,Zełenski podpisał dekret o reformie Rady Bezpieczeństwa Narodowego i Obrony,"```json
+{""category"": ""Politics""}
+```",politics,politics
+gemma2:2b,Wielka awaria w sieci Play. Klienci odcięci od świata,"```json
+{""category"": ""Politics""}
+``` 
+",technology,politics
+gemma2:2b,Publicznie dostępny plik (4TB) z backupem bazy danych firmy EY,"```json
+{""category"": ""Technology""}
+``` 
+",technology,technology
+gemma2:2b,Google aktualizuje smartfony Pixel. Nowa wersja Androida 16 poprawia wydajność,"```json
+{""category"": ""Technology""}
+```",technology,technology
+gemma2:2b,Multikino wyznacza nowy standard kinowych doświadczeń,"```json
+{""category"": ""Technology""}
+``` 
+",technology,technology
+SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0,"Żyje, oddycha i pływa jak prawdziwa. Chińska ""sztuczna"" meduza zachwyca"," { ""category"": ""Sports"" }",science,sports
+SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0,"Czy to przełom w neurologii? Odkryto nową, tajemniczą chorobę genetyczną!"," { ""category"": ""Science"" }",science,science
+SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0,"Co naprawdę dzieje się z mózgiem, gdy śpisz? Przełomowe ustalenia naukowców"," { ""category"": ""Science"" }",science,science
+SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0,"""Święty Graal kryminalistyki"". Przełomowe odkrycie zmieni bieg śledztw?"," { ""category"": ""Technology"" }",science,technology
+SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0,"Gorzka porażka Igi Świątek z Rybakiną, ale co się stało potem. Jest komunikat organizatorów"," { ""category"": ""Sports"" }",sports,sports
+SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0,Hit kolejki w cieniu Superpucharu Włoch. Górą ekipa Kamila Semeniuka," { ""category"": ""Sports"" }",sports,sports
+SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0,Koniec wstydliwej serii w NBA! Finaliści się przełamali," { ""category"": ""Sports"" }",sports,sports
+SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0,Wieczysta Kraków zwolniła trenera. Po 24 dniach! Jest oświadczenie," { ""category"": ""Sports"" }",sports,sports
+SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0,"Zbigniew Ziobro składa zawiadomienie na ministra Żurka. ""Ujawnienie tajemnicy"""," { ""category"": ""Politics"" }",politics,politics
+SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0,"Przesłuchanie Hołowni ws. ""zamachu stanu"". Marszałek nie stawił się w prokuraturze"," { ""category"": ""Politics"" }",politics,politics
+SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0,Tymoszenko poparła wyjście Łotwy z Konwencji Stambulskiej," { ""category"": ""Politics"" }",politics,politics
+SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0,Zełenski podpisał dekret o reformie Rady Bezpieczeństwa Narodowego i Obrony," { ""category"": ""Politics"" }",politics,politics
+SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0,Wielka awaria w sieci Play. Klienci odcięci od świata," { ""category"": ""Politics"" }",technology,politics
+SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0,Publicznie dostępny plik (4TB) z backupem bazy danych firmy EY," { ""category"": ""Technology"" }",technology,technology
+SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0,Google aktualizuje smartfony Pixel. Nowa wersja Androida 16 poprawia wydajność," { ""category"": ""Technology"" }",technology,technology
+SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0,Multikino wyznacza nowy standard kinowych doświadczeń," { ""category"": ""Business"" }",technology,business
+llama3.1:8b,"Żyje, oddycha i pływa jak prawdziwa. Chińska ""sztuczna"" meduza zachwyca","{
+  ""category"": ""Technology""
+}",science,technology
+llama3.1:8b,"Czy to przełom w neurologii? Odkryto nową, tajemniczą chorobę genetyczną!","{
+  ""category"": ""Science""
+}",science,science
+llama3.1:8b,"Co naprawdę dzieje się z mózgiem, gdy śpisz? Przełomowe ustalenia naukowców","{
+  ""category"": ""Science""
+}",science,science
+llama3.1:8b,"""Święty Graal kryminalistyki"". Przełomowe odkrycie zmieni bieg śledztw?","{
+  ""category"": ""Politics""
+}",science,politics
+llama3.1:8b,"Gorzka porażka Igi Świątek z Rybakiną, ale co się stało potem. Jest komunikat organizatorów","{
+  ""category"": ""Sports""
+}",sports,sports
+llama3.1:8b,Hit kolejki w cieniu Superpucharu Włoch. Górą ekipa Kamila Semeniuka,"{
+  ""category"": ""Sports""
+}",sports,sports
+llama3.1:8b,Koniec wstydliwej serii w NBA! Finaliści się przełamali,"{
+  ""category"": ""Sports""
+}",sports,sports
+llama3.1:8b,Wieczysta Kraków zwolniła trenera. Po 24 dniach! Jest oświadczenie,"{
+  ""category"": ""Politics""
+}",sports,politics
+llama3.1:8b,"Zbigniew Ziobro składa zawiadomienie na ministra Żurka. ""Ujawnienie tajemnicy""","{
+  ""category"": ""Politics""
+}",politics,politics
+llama3.1:8b,"Przesłuchanie Hołowni ws. ""zamachu stanu"". Marszałek nie stawił się w prokuraturze","{
+  ""category"": ""Politics""
+}",politics,politics
+llama3.1:8b,Tymoszenko poparła wyjście Łotwy z Konwencji Stambulskiej,"{
+  ""category"": ""Politics""
+}",politics,politics
+llama3.1:8b,Zełenski podpisał dekret o reformie Rady Bezpieczeństwa Narodowego i Obrony,"{""category"": ""Politics""}",politics,politics
+llama3.1:8b,Wielka awaria w sieci Play. Klienci odcięci od świata,"{
+  ""category"": ""Technology""
+}",technology,technology
+llama3.1:8b,Publicznie dostępny plik (4TB) z backupem bazy danych firmy EY,"{
+  ""category"": ""Politics""
+}",technology,politics
+llama3.1:8b,Google aktualizuje smartfony Pixel. Nowa wersja Androida 16 poprawia wydajność,"{
+  ""category"": ""Technology""
+}",technology,technology
+llama3.1:8b,Multikino wyznacza nowy standard kinowych doświadczeń,"{
+  ""category"": ""Technology""
+}",technology,technology
+SpeakLeash/bielik-11b-v2.3-instruct:Q8_0,"Żyje, oddycha i pływa jak prawdziwa. Chińska ""sztuczna"" meduza zachwyca","{ ""category"": ""Technology"" }",science,technology
+SpeakLeash/bielik-11b-v2.3-instruct:Q8_0,"Czy to przełom w neurologii? Odkryto nową, tajemniczą chorobę genetyczną!","{ ""category"": ""Science"" }",science,science
+SpeakLeash/bielik-11b-v2.3-instruct:Q8_0,"Co naprawdę dzieje się z mózgiem, gdy śpisz? Przełomowe ustalenia naukowców","{ ""category"": ""Science"" }",science,science
+SpeakLeash/bielik-11b-v2.3-instruct:Q8_0,"""Święty Graal kryminalistyki"". Przełomowe odkrycie zmieni bieg śledztw?","{ ""category"": ""Science"" }",science,science
+SpeakLeash/bielik-11b-v2.3-instruct:Q8_0,"Gorzka porażka Igi Świątek z Rybakiną, ale co się stało potem. Jest komunikat organizatorów","{ ""category"": ""Sports"" }",sports,sports
+SpeakLeash/bielik-11b-v2.3-instruct:Q8_0,Hit kolejki w cieniu Superpucharu Włoch. Górą ekipa Kamila Semeniuka,"{ ""category"": ""Sports"" }",sports,sports
+SpeakLeash/bielik-11b-v2.3-instruct:Q8_0,Koniec wstydliwej serii w NBA! Finaliści się przełamali,"{ ""category"": ""Sports"" }",sports,sports
+SpeakLeash/bielik-11b-v2.3-instruct:Q8_0,Wieczysta Kraków zwolniła trenera. Po 24 dniach! Jest oświadczenie,"{ ""category"": ""Sports"" }",sports,sports
+SpeakLeash/bielik-11b-v2.3-instruct:Q8_0,"Zbigniew Ziobro składa zawiadomienie na ministra Żurka. ""Ujawnienie tajemnicy""","{ ""category"": ""Politics"" }",politics,politics
+SpeakLeash/bielik-11b-v2.3-instruct:Q8_0,"Przesłuchanie Hołowni ws. ""zamachu stanu"". Marszałek nie stawił się w prokuraturze","{ ""category"": ""Politics"" }",politics,politics
+SpeakLeash/bielik-11b-v2.3-instruct:Q8_0,Tymoszenko poparła wyjście Łotwy z Konwencji Stambulskiej,"{ ""category"": ""Politics"" }",politics,politics
+SpeakLeash/bielik-11b-v2.3-instruct:Q8_0,Zełenski podpisał dekret o reformie Rady Bezpieczeństwa Narodowego i Obrony,"{ ""category"": ""Politics"" }",politics,politics
+SpeakLeash/bielik-11b-v2.3-instruct:Q8_0,Wielka awaria w sieci Play. Klienci odcięci od świata,"{ ""category"": ""Technology"" }",technology,technology
+SpeakLeash/bielik-11b-v2.3-instruct:Q8_0,Publicznie dostępny plik (4TB) z backupem bazy danych firmy EY,"{ ""category"": ""Technology"" }",technology,technology
+SpeakLeash/bielik-11b-v2.3-instruct:Q8_0,Google aktualizuje smartfony Pixel. Nowa wersja Androida 16 poprawia wydajność,"{ ""category"": ""Technology"" }",technology,technology
+SpeakLeash/bielik-11b-v2.3-instruct:Q8_0,Multikino wyznacza nowy standard kinowych doświadczeń,"{ ""category"": ""Technology"" }",technology,technology

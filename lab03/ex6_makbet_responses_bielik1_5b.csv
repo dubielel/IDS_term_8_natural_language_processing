@@ -1,0 +1,139 @@
+time_taken         , variant     , question                                                                        , response
+2.7408666670089588 , no rules    , Jak zginęła Lady Makbet?                                                        , "Lady Makbet popełniła samobójstwo, po tym jak jej mąż Makbet został zabity w bitwie."
+0.5723125420045108 , no rules    , "Gdzie odbywała się bitwa, podczas której Makbet i Banko spotkali trzy wiedźmy?", "
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     "
+4.0781050420191605 , no rules    , Kto objął władzę po śmierci Makbeta?                                            , "Aby odpowiedzieć na to pytanie, przeanalizujmy kontekst.
+                                                                                                                     
+                                                                                                                     ### Kontekst:
+                                                                                                                     
+                                                                                                                     1. **Król Dunkan** jest władcą Szkocji.
+                                                                                                                     2. **Makbet** (król) zostaje zamordowany przez Makdufa i jego ludzi.
+                                                                                                                     3. **Lady Makbet** popełnia samobójstwo po śmierci męża.
+                                                                                                                     4. **Malkolm** obejmuje władzę jako prawowit.
+                                                                                                                     5. **Malcolm** i **Makduf** gromadzą wojska w okolicy zamku Dunkana i lasu Birnam.
+                                                                                                                     6. **Malkolm** rozkazuje żołnierzom zerwać gałązki, aby wprowadzić w błąd co do liczby wojsk.
+                                                                                                                     7. **Las Birnam** atakuje zamek Dunkana.
+                                                                                                                     8. **Makduf** pokonuje Makbeta podczas bitwy.
+                                                                                                                     9. **Makbet** zostaje zabity i jego głowa jest wystawiona na pal.
+                                                                                                                     10. **Władcą zostaje Malkolm**.
+                                                                                                                     
+                                                                                                                     Odpowiedź:
+                                                                                                                     
+                                                                                                                     Malkolm objął władzę po śmierci Makbeta."
+0.5696947500109673 , no rules    , Na czym została oparta sztuka Makbet?                                           , "
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     "
+0.29327566601568833, no rules    , W którym roku została napisana tragedia Makbet?                                 , "
+                                                                                                                     Odpowiedź: 1606"
+4.247583416989073  , strict rules, Jak zginęła Lady Makbet?                                                        , "
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     "
+0.579231040988816  , strict rules, "Gdzie odbywała się bitwa, podczas której Makbet i Banko spotkali trzy wiedźmy?", "
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     "
+0.6390365419792943 , strict rules, Kto objął władzę po śmierci Makbeta?                                            , "
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     "
+0.5735319170053117 , strict rules, Na czym została oparta sztuka Makbet?                                           , "
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     "
+0.6043392909923568 , strict rules, W którym roku została napisana tragedia Makbet?                                 , "
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     
+                                                                                                                     "
+6.773455874994397  , few-shot    , Jak zginęła Lady Makbet?                                                        , Lady Makbet popełniła samobójstwo.
+0.7030840420047753 , few-shot    , "Gdzie odbywała się bitwa, podczas której Makbet i Banko spotkali trzy wiedźmy?", "Bitwa, podczas której Makbet i Banko spotkali trzy wiedźmy, odbywała się w Inverness."
+0.4800482089922298 , few-shot    , Kto objął władzę po śmierci Makbeta?                                            , Malkolm objął władzę po śmierci Makbeta.
+1.6994627499952912 , few-shot    , Na czym została oparta sztuka Makbet?                                           , Sztuka Makbet jest oparta na przekazach historycznych dotyczących króla szkockiego Makbeta spisanych w kronice Raphaela Holinshed (ok. 1570-1577) oraz pośrednio na kronice Historia gentis Scotorum (1527) Hectora Boece (która była źródłem dla Holinshed).
+0.5586775419942569 , few-shot    , W którym roku została napisana tragedia Makbet?                                 , Tragedia Makbet została napisana około roku 1606.

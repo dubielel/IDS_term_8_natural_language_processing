@@ -1,0 +1,31 @@
+time_taken         , variant     , question                                                                        , response
+ 8.973727750009857 , no rules    , Jak zginęła Lady Makbet?                                                        , Lady Makbet popełniła samobójstwo.
+ 0.5171864590083715, no rules    , "Gdzie odbywała się bitwa, podczas której Makbet i Banko spotkali trzy wiedźmy?", Pod Forres.
+ 1.393822458019713 , no rules    , Kto objął władzę po śmierci Makbeta?                                            , "Po śmierci Makbeta władzę objął Malkolm, syn Dunkana i prawowity król."
+ 3.6868507920007687, no rules    , Na czym została oparta sztuka Makbet?                                           , "Sztuka ""Makbet"" została oparta na przekazach historycznych dotyczących króla szkockiego Makbeta spisanych w kronice Raphaela Holinsheda (ok. 1570-1577), a pośrednio na kronice Historia gentis Scotorum (1527) Hectora Boece."
+ 0.51923770798021  , no rules    , W którym roku została napisana tragedia Makbet?                                 , Ok. roku 1606.
+18.159856457990827 , strict rules, Jak zginęła Lady Makbet?                                                        , "Lady Makbet popełniła samobójstwo. Oto cytaty z tekstu:
+                                                                                                                     
+                                                                                                                     ""...podobnie jak mąż [Makbet] zaczyna tracić zmysły i popełnia samobójstwo.""
+                                                                                                                     
+                                                                                                                     ""(...). Tymczasem Malkolm i Makduf gromadzą wojska w okolicy zamku dunzynańskiego i lasu Birnam. Malkolm rozkazuje każdemu żołnierzowi zerwać pojedynczą gałązkę, aby wraz z nią maszerował w stronę zamku. Ma to wprowadzić w błąd co do liczby żołnierzy. Żołnierze Makbeta oświadczają mu, że to Las Birnam ich zaatakował. Dochodzi do bitwy. Podczas walki Makdufa z Makbetem ten drugi zostaje pokonany.""
+                                                                                                                     
+                                                                                                                     [źródło: https://pl.wikipedia.org/wiki/Makbet]"
+ 1.4129659999744035, strict rules, "Gdzie odbywała się bitwa, podczas której Makbet i Banko spotkali trzy wiedźmy?", "Pod Forres [1].
+                                                                                                                     
+                                                                                                                     Źródło:
+                                                                                                                     [1] https://pl.wikipedia.org/wiki/Makbet"
+ 1.6504784590215422, strict rules, Kto objął władzę po śmierci Makbeta?                                            , "Obejmował ją Malkolm, syn Dunkana i prawowity król.
+                                                                                                                     
+                                                                                                                     [https://pl.wikipedia.org/wiki/Makbet]"
+ 4.340015374997165 , strict rules, Na czym została oparta sztuka Makbet?                                           , "Sztuka ""Makbet"" została oparta na przekazach historycznych dotyczących króla szkockiego Makbeta spisanych w kronice Raphaela Holinsheda (ok. 1570-1577), a pośrednio na kronice ""Historia gentis Scotorum"" (1527) Hectora Boece.
+                                                                                                                     
+                                                                                                                     [1] https://pl.wikipedia.org/wiki/Macbeth"
+ 1.2990938750153873, strict rules, W którym roku została napisana tragedia Makbet?                                 , "Odpowiedź: Około roku 1606.
+                                                                                                                     
+                                                                                                                     [https://pl.wikipedia.org/wiki/Makbet]"
+15.824988165986724 , few-shot    , Jak zginęła Lady Makbet?                                                        , Lady Makbet popełniła samobójstwo.
+ 1.768950333003886 , few-shot    , "Gdzie odbywała się bitwa, podczas której Makbet i Banko spotkali trzy wiedźmy?", "Bitwa, podczas której Makbet i Banko spotkali trzy wiedźmy miała miejsce pod Forres."
+ 2.070011333998991 , few-shot    , Kto objął władzę po śmierci Makbeta?                                            , "Po śmierci Makbeta władzę objął Malkolm, który był synem króla Dunkana i tym samym prawowitym królem."
+ 3.9287409159878734, few-shot    , Na czym została oparta sztuka Makbet?                                           , Sztuka Makbet została oparta na przekazach historycznych dotyczących króla szkockiego Makbeta spisanych w kronice Raphaela Holinsheda (ok. 1570-1577) oraz pośrednio na kronice Historia gentis Scotorum (1527) Hectora Boece.
+ 1.640642917016521 , few-shot    , W którym roku została napisana tragedia Makbet?                                 , Tragedia Makbet została napisana około 1606 roku. [https://pl.wikipedia.org/wiki/Makbet]
