@@ -1,0 +1,277 @@
+phone|human
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"
+{""matches"": []}"|"
+You are an expert in finding patterns in text.
+You can only respond with JSOON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"You are an expert in finding patterns in text. You can only respond with JSON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"|"You are an expert in finding patterns in text.
+You can only respond with JSOON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"You are an expert in finding patterns in text.
+You can only respond with JSON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"|"You are an expert in finding patterns in text.
+You can only respond with JSON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"
+"
+You are an expert in finding patterns in text.
+You can only respond with JSOON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"|"Reply	
+adwokat Iwo Klisz
+18 września, 2017 at 9:36 am
+Można spróbować. Ale trzeba pamiętać, że w takim wypadku sąd może wezwać do uiszczenia opłaty (w tym przypadku ok. 5 tys zł). Jeśli pracownik nie zapłaci, to sprawa będzie kontynuowana. A jeśli pracownik zapłaci, to potem można zmienić żądanie na przywrócenie do pracy.
+Reply	
+adwokat Iwo Klisz
+18 września, 2017 at 9:43 am
+A może tak: Wysłać pozew o odszkodowanie, a następnie pismem nadanym na drugi dzień (zanim jeszcze sąd zdąży wysłać pozew drugiej stronie) zmienić na przywrócenie do pracy? Co Pan o tym myśli Mecenasie?"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"You are an expert in finding patterns in text.
+You can only respond with JSON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"|"You are an expert in finding patterns in text.
+You can only respond with JSOON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"
+"2017-04-13 15:38:09
+<|start|><|end|>"|"<|start|><|start_header|>Autor:<|end_header|><|end|>"
+"
+{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"
+You are an expert in finding patterns in text.
+You can only respond with JSOON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"|"
+You are an expert in finding patterns in text.
+You can only respond with JSON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"
+"{""matches"": []}"|"
+You are an expert in finding patterns in text.
+You can only respond with JSOON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"
+{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"
+"|"
+{""matches"": []}"
+"
+{""matches"": []}"|"{""matches"": []}"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"{""matches"": []}"|"
+{""matches"": []}"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"
+You are an expert in finding patterns in text.
+You can only respond with JSOON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"|"
+You are an expert in finding patterns in text.
+You can only respond with JSOON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"
+{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"You are an expert in finding patterns in text.
+You can only respond with JSON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"|"You are an expert in finding patterns in text.
+You can only respond with JSON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"
+"{""matches"": []}"|"{""matches"": []}"
+"
+You are an expert in finding patterns in text.
+You can only respond with JSOON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"|"
+You are an expert in finding patterns in text.
+You can only respond with JSOON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"
+"
+{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"
+You are an expert in finding patterns in text.
+You can only respond with JSOON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"|"You are an expert in finding patterns in text.
+You can only respond with JSOON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"
+{""matches"": []}"|"{""matches"": []}"
+"
+{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"
+You are an expert in finding patterns in text.
+You can only respond with JSOON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"|"
+You are an expert in finding patterns in text.
+You can only respond with JSOON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"You are an expert in finding patterns in text.
+You can only respond with JSOON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"|"You are an expert in finding patterns in text.
+You can only respond with JSOON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"
+"{""matches"": []}"|"{""matches"": []}"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"
+
+{""matches"": []}"|"
+
+{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"You are an expert in finding patterns in text. You can only respond with JSON objects in the following format: {""matches"": []}
+where ""matches"" is a list of all found patterns in the input text.
+If no patterns are found, return an empty list: {""matches"": []}.
+"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"
+
+
+{""matches"": []}"|"
+
+{""matches"": []}"
+"
+{""matches"": []}"|"
+{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"
+"{""matches"": []}"|"{""matches"": []}"

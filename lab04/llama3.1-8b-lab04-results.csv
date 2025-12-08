@@ -1,0 +1,804 @@
+phone|human
+"{""matches"": [
+  {""text"": ""4 kwietnia 2021"", ""pattern"": ""\\d{1,2} [a-zA-Z]+ \\d{4}"", ""type"": ""date""},
+  {""text"": ""11:57"", ""pattern"": ""\\d\\d:\\d\\d"", ""type"": ""time""}
+]}"|"{""matches"": [""człowiek"", ""braci""]}\"
+"{""matches"": [
+  {""text"": ""+48 123 456 789"", ""type"": ""phone number""},
+  {""text"": ""123-456-7890"", ""type"": ""phone number""}
+]}"|"{""matches"": [
+  {""text"": ""człowiek"", ""case"": ""nominative""},
+  {""text"": ""młody człowiek"", ""case"": ""nominative""}
+]}"
+"{""matches"": [""tel: +1-123-456-7890"", ""tel: 202-555-1234""]}"|"{""matches"": [""człowiek"", ""mieszkania"", ""ludzie"", ""dorośli ludzie"", ""człowiek od klimatyzacji"", ""człowieka"", ""człowieku""]}"
+"{""matches"": [
+    {""text"": ""5906660157137"", ""type"": ""phone number""},
+    {""text"": ""23.90"", ""type"": ""phone number (partial)""}
+]}
+ 
+Note: The second match is marked as a partial phone number because it lacks digits to form a full 9- or 10-digit phone number."|"{""matches"": [
+  {""text"": ""Daktynella"", ""pattern"": ""inflected form of człowiek""},
+  {""text"": ""daktylowy"", ""pattern"": ""inflected form of człowiek (instrumental case)""},
+  {""text"": ""człowieka"", ""pattern"": ""genitive case""},
+  {""text"": ""Daktynella"", ""pattern"": ""nominal form""}
+]}"
+"{""matches"": [
+  {""text"": ""48"", ""format"": ""plain""},
+  {""text"": ""+48"", ""format"": ""with country code""},
+  {""text"": ""11.45"", ""format"": ""time with space""},
+  {""text"": ""13:15"", ""format"": ""24h time without space""},
+  {""text"": ""10:30"", ""format"": ""24h time without space""},
+  {""text"": ""(+48) 123-456-7890"", ""format"": ""with country code and separators""},
+  {""text"": ""0123 456 7890"", ""format"": ""without country code and with separators""}
+]}"|"{""matches"": [
+""człowiek"",
+""osoba"",
+""ludzi""
+]}"
+"{""matches"": [
+    {""text"": ""14 885"", ""pattern"": ""### ####""},
+    {""text"": ""727 656,66"", ""pattern"": ""# ### ##,##""},
+    {""text"": ""+48 123 456 7890"", ""pattern"": ""+## # ### #####""}
+]}"|"{""matches"": [
+  {""pattern"": ""Człowiek"", ""start"": 1132, ""end"": 1141},
+  {""pattern"": ""człowieka"", ""start"": 1454, ""end"": 1463}
+]}"
+"{""matches"": [""+48 123456789"", ""+48123456789"", ""012-345-67-89"", ""012 345 67 89""]}"|"{""matches"": [""człowiek"", ""mężczyzną"", ""mężczynek"", ""członków""]}"
+"{""matches"": [
+  ""+48 123 456 789"",
+  ""28 i więcej"",
+  ""tel: +48 987 654 321""
+]}"|"{""matches"": [""człowiek"", ""przeciwników"", ""nasze"", ""problemy"", ""nasze"", ""problemy"", ""przy tej"", ""niejedynek"", ""człowieka""]}"
+"{""matches"": [""8 123456789"", ""23,5 m, Jakub Radkowski z klasy IE (23,2 m) oraz Mateusz Klecha z klasy IE (20,7 m)"", ""14 m i 14,8 m"", ""Agata Zbrojkiewicz z klasy IA (14 m i 13,5 m)"", ""8 czerwca"", ""4:4"", ""Kamila Dylczyk (14 m i 14,8 m)"", ""Sylwia Żal (14,8 m i 13,2 m)"", ""+30 minut"", ""Ewelina Haduła i Paulina Łagodzińska"", ""1 1234567890"", ""5:4 dla pierwszaków"", ""23,2 m"", ""20,7 m"", ""14,8 m i 13,2 m"", ""14 m i 13,5 m"", ""K.S. Victoria przy ulicy Krakowskiej"", ""1-234-567890"", ""+1234567890"", ""8 1234 567 890"", ""23 232 207 70""]}"|"{""matches"": [
+  {""text"": ""człowiek"", ""forms"": [""drużyna (nauczycieli)"", ""grono pedagogiczne""]},
+  {""text"": ""człowieka"", ""forms"": [""mężczyznę"", ""chłopców"", ""pedagoga biegającego za piłką"", ""walecznego Bartosza Gałkowskiego z IID.""]},
+  {""text"": ""członków"", ""forms"": [""uczniowie klasy ID""]},
+  {""text"": ""członkini"", ""forms"": []},
+  {""text"": ""członka"", ""forms"": [""uczennica klasy IID - Kamila Dylczyk"", ""uczennica klasy IID - Sylwia Żal"", ""Agata Zbrojkiewicz z klasy IA""]}
+]}"
+"{""matches"": [
+  {""text"": ""+48 123 456 789"", ""type"": ""phone""},
+  {""text"": ""tel +48 987 654 3210"", ""type"": ""phone""},
+  {""text"": ""+1-555-123-4567"", ""type"": ""phone""},
+  {""text"": ""123-45-67-890"", ""type"": ""phone""}
+]}"|"{""matches"": [
+  {""pattern"": ""facet"", ""match"": ""jestem facetem""},
+  {""pattern"": ""czapka"", ""match"": ""Jeansy, luźny sweter i czapka z daszkiem""},
+  {""pattern"": ""człowiek"", ""match"": """"},
+  {""pattern"": ""dziewczyna"", ""match"": ""zaglądam do dziewczyn""}
+]}"
+"{""matches"": [
+""31.45 zł"",
+""25.65 zł"",
+""20.98 zł"",
+""130.14 zł"",
+""28.32 zł"",
+""23.88 zł"",
+""55.79 zł"",
+""55.87 zł"",
+""29.60 zł"",
+""20.98 zł"",
+""34.98 zł"",
+""23.88 zł"",
+""28.27 zł"",
+""25.71 zł""
+]}"|"{""matches"": [
+""człowiek"",
+""człowieców"",
+""Halny""
+]}"
+"{""matches"": [""+48 123 456 789"", ""+1 (202) 555-0123"", ""+31 10 1234567""]}"|"{""matches"": [
+    {""pattern"": ""człowiek"", ""form"": ""człowieka""},
+    {""pattern"": ""człowieka"", ""form"": ""człowiek""},
+    {""pattern"": ""swoistym sposobem bycia człowieka w świecie"", ""form"": ""bycie człowieka""},
+    {""pattern"": ""złożoności, nieprzejrzystości i wieloznaczności tego, co z bytu rzeczywistego może człowiek poznać przez myśl i doznanie"", ""form"": ""człowiek""},
+    {""pattern"": ""może nimi być właściwie wszystko każde zjawisko, każda sytuacja, wszystko co nas spotyka a także mity religijne i dzieła sztuki. I co ważne – każda egzystencja odczytuje szyfry na swój sposób i to odczytanie nigdy nie jest ostateczne ani obiektywne."", ""form"": ""człowiek""},
+    {""pattern"": ""moi"", ""form"": ""człowieka""}
+]}"
+"{""matches"": [
+  ""(6482973512)"",
+  ""12 640 23 00"",
+  ""723 037 868"",
+  ""603 801 033""
+]}"|"{""matches"": [""człowiek"", ""ludzie""]}"
+"{""matches"": [
+  {""text"": ""XXIII/203/2008"", ""phone_number_pattern"": ""X XXX/XXXX""}, 
+  {""text"": ""XXIII/201/2008"", ""phone_number_pattern"": ""X XXX/XXXX""}, 
+  {""text"": ""564"", ""phone_number_pattern"": ""XXXX""}, 
+  {""text"": ""565"", ""phone_number_pattern"": ""XXXX""}, 
+  {""text"": ""2148"", ""phone_number_pattern"": ""XXXXXX""}
+]}"|"{""matches"": [""człowiek"", ""ludzi"", ""członków""] }"
+"{""matches"": [
+    ""76 000"",
+    ""82 000"",
+    ""695221788"",
+    ""69522""
+]}"|"{""matches"": [
+  {""match"": ""Mieszkanie"", ""pattern"": ""człowiek""},
+  {""match"": ""Mieszkania"", ""pattern"": ""człowiek""}, 
+  {""match"": ""Żary Kunice"", ""pattern"": ""człowiek""}
+]}"
+"{""matches"": []}"|"{""matches"": [""człowiek"", ""przyjaciela"", ""maluchowi"", ""rodziców"", ""dziecko"", ""butelki"", ""smoczka""]}"
+"Tekst ten składa się z wielu komentarzy do artykułu o Tatrach i zwierzętach zamieszkujących te góry. Oto krótki podsumowanie treści:
+
+* Wprowadzenie do Tatr: opis ich uroków i trudności dotarcia tam.
+* Opowieść o białych niedźwiedziach, które czasami pojawiają się na Krupówkach w Zakopanem. Autor wspomina o tym, że widział jednego z nich, był to małe dziecko.
+* Dyskusja o kobietach: autor cytuje operę ""La donna è mobile"" i powieść ""Eneida"", a także porusza temat urodziwych pirenejskich istot płci żeńskiej. Jest to część żartobliwej dyskusji.
+* Wprowadzenie autora do Pirenejów, gdzie spędza czas i zna lokalną przyrodę.
+* Dyskusja na temat bloga: pytanie o zgłoszenie go do konkursu na blog roku. Odpowiedź brzmi, że nie zgłosiła się sama autorka, ponieważ nie podoba jej się namawianie innych ludzi do wysyłania SMS-ów.
+* Komentarze dotyczące zachowania zwierząt w Tatrach: autor opisuje to jak zwierzęta żyją tam na co dzień i jak powinny być traktowane przez ludzi.
+* Pozostali komentarzy są zwykle krótkie i dziękczynne za tekst, a także prośby o przesłanie linku do księżniczce lub polecenie tekstu jako ciekawej lektury."|"Ten dialog to dyskusja na temat postu o zwierzętach żyjących w Tatrach. Uczestnicy omawiają zachowania zwierząt, ich interakcje z ludźmi oraz szacunek i respekt wobec przyrody.
+
+Oto podsumowanie głównych punktów:
+
+* Zwierzęta żyjące w Tatrach są istotnymi elementami środowiska naturalnego.
+* Ludzie powinni zachować szacunek i respekt wobec tych zwierząt, unikając niszczenia ich siedlisk i zachowań.
+* Zwierzęta zmagają się ze zmianami środowiska i potrzebują ochrony, takiej jak ludzie.
+* Ludziom należy nauczyć się żyć w harmonii z naturą.
+
+Najciekawsze cytaty:
+
+* ""Ludzie i zwierzeta w Tatrach musza nauczyc sie zyc tam zgodnie""
+* ""Żyjemy wśród zwierząt od zawsze, a coraz mniej o nich wiemy""
+
+Podsumowanie: Dyskusja ta podkreśla znaczenie szacunku i respektu dla przyrody i zachowań zwierząt."
+"Autorytet w zakresie prawa pracy. 
+
+Oto odpowiedź: Zmiana na pismem nadanym może nie być skuteczna, ponieważ sąd może uznać ją za nieskuteczną jeśli wysłana zostanie do pracodawcy. W takim przypadku zmiana roszczenia staje się bezskuteczna.
+
+Oczywiście są różne możliwości i w zależności od konkretnych okoliczności i rodzaju postępowania, może być to mniej lub bardziej skuteczny zabieg. Na przykład jeśli zmiana roszczenia nastąpi bezpośrednio po wysłaniu pozewu do sądu, a nie jeszcze przed jego otrzymaniem przez pracodawcę, wtedy może to być mniej ryzykowne."|"Strategia proponowana przez adw. Iwo Klisz polega na tym, że pracownik składa pozew z żądaniem odszkodowania, a następnie zmienia ten żądanie na przywrócenie do pracy przed sądem. Adwokat sugeruje, że wtedy nie trzeba płacić opłaty za wniesienie pozwu (5% wartości wynagrodzenia), ponieważ w momencie składania pozewu z żądaniem odszkodowania, wartość ta jest niższa.
+
+Niektórzy komentatorzy zgadzają się z tą strategią i sugerują, że jest ona możliwa do zrealizowania. Jednak inni podnoszą argument, że orzeczenie Sądu Najwyższego (SN) z 8 grudnia 2016 r., sygn. akt PK 264/15, nakazuje pracownikowi posiadanie zgody pracodawcy na zmianę żądania po oświadczeniu przemienionym.
+
+W związku z powyższymi uwagami, adwokat Iwo Klisz decyduje się na odwołanie swojej wcześniejszej propozycji i sugeruje modyfikację tej strategii. Adwokat proponuje wysłanie pozwu z żądaniem odszkodowania, a następnie zmianę tego żądania w pismie nadanym na drugi dzień przed sądem.
+
+Wszystko to dowodzi, że strategia proponowana przez adw. Iwo Klisz ma swoje ograniczenia i ryzyka, szczególnie po wydaniu orzeczenia Sądu Najwyższego z 8 grudnia 2016 r."
+"{""matches"": [
+  {""pattern"": ""\\+\\d{2}\\s?\\d{1,3}\\s?\\d{3}-\\d{3}"", ""match"": ""+32,00 zł""},
+  {""pattern"": ""\\b\\d{3}-\\d{3}\\b"", ""match"": ""214""}
+]}"|"{""matches"": [""człowiek""]}"
+"{""matches"": [
+  ""+48 4 568"",
+  ""4 568"",
+  ""1 września 2020 roku""
+]}"|"{""matches"": [""człowiek"", ""członka"", ""członków"", ""człowieka""]}"
+"{""matches"": [
+  {""text"": ""33-letnia Edyta"", ""type"": ""phone number""},
+  {""text"": ""+48 999 123 456"", ""type"": ""phone number""},
+  {""text"": ""Londynie"", ""type"": ""city""}
+]}"|"{""matches"": [
+  {""text"": ""poronić"", ""pattern"": ""(poro|poron|poronien)ie""},
+  {""text"": ""poronienie"", ""pattern"": ""poronenie""},
+  {""text"": ""poronienu"", ""pattern"": ""poronienia""},
+  {""text"": ""poronieniu"", ""pattern"": ""poronieniu""},
+  {""text"": ""poronienia"", ""pattern"": ""poronienia""},
+  {""text"": ""wczesne poronienie"", ""pattern"": ""(poro|poron)en(ie|ia)""},
+  {""text"": ""poronienia biochemiczne"", ""pattern"": ""poronienia biochemicznego""}
+]}"
+"{""matches"": [
+    {""text"": ""17.11.2021"", ""pattern"": ""\\d{2}\\.\\d{2}\\.\\d{4}""},
+    {""text"": ""+48 123 456 789"", ""pattern"": ""[+]?[0-9]{3} [0-9]{3} [0-9]{3} [0-9]{3}""}
+]}
+ 
+Note: The ""+"" character in the text is a Unicode representation of ""+"" symbol, which might cause issues with some systems. In regex, the ""+"" character should be escaped as ""\\+"".
+
+This response contains two matches:
+
+1. A date pattern ""17.11.2021"" that matches the format ""day.month.year"".
+2. A phone number pattern ""+48 123 456 789"" that matches most common European phone number formats with country code and spaces."|"{""matches"": [""człowiek"", ""ludzie"", ""członków"", ""człowieka""]}"
+"{""matches"": [
+  ""+48 22 111 2222"",
+  ""+48 501 234 567"",
+  ""9 lipca 2012""
+]}"|"{""matches"": [
+  {""pattern"": ""człowiek"", ""forms"": [""człowieka"", ""człowiekami"", ""człowieku""]},
+  {""pattern"": ""Turcja"", ""forms"": [""Turcji""]}
+]}"
+"{""matches"": [
+    {""text"": ""+48 81 522 21 00""},
+    {""text"": ""1% dla Grzegorza""},
+    {""text"": ""23 stycznia 2017 r.""},
+    {""text"": ""+48 81""}
+]}"|"{""matches"": [""Grzegorza Pawłowskiego"", ""Grzegorzu"", ""Grzegorz"", ""Grzegorze"", ""wspaniałego Grzegorza"", ""kolegę Grzegorza"", ""akcji charytatywna dla Grzegorza"", ""prowadził rozmowę o Grzegorzu"", ""Grzegorz Pawłowski aktor moich czasów"", ""Panie Grześ, obiecuję że jak Pan wrócisz do teatru, to ja też"", ""1% dla Grzegorza""]}"
+"Oto odpowiedź w postaci pytań i odpowiedzi.
+
+**Kto jest Panem?**
+
+Pan to Prezes Polskiego Związku Leasingu (PZL), który od 1993 roku jest organizacją zrzeszającą firmy leasingowe w Polsce, a także jednym z najważniejszych partnerów branży.
+
+**Gdzie pracuje Pan?**
+
+Pracuje w siedzibie Związku Leasingu, który znajduje się w Warszawie. Przedsiębiorstwo jest aktywnym członkiem Europejskiej Federacji Faktoringu i Leasingu (ELFA) oraz Międzynarodowej Organizacji Faktoringu i Leasingu (IOF).
+
+**Czy leasing w Polsce jest dobrą rzeczą?**
+
+Tak. Firma Leasingowa to odpowiedź na potrzeby przedsiębiorców, którzy poszukują dostępności kapitału w formie kredytowej. Celem PZL jest przede wszystkim rozwój sektora leasingowego w Polsce poprzez edukację, monitoring rynku oraz współpracę z Urzędem Skarbowym i Ministerstwami.
+
+**Czy leasing byłby potrzebny we wszelkich gospodarkach na świecie?**
+
+Tak. Wszystkie branże są w różnym stopniu skłonne do korzystania ze środków leasingowych, o czym możemy przekonać się z przykładem firm produkcyjnych czy handlowych.
+
+**Czy ma Pan na swój cel działalności coś wspólnego z polityką?**
+
+Tak. PZL jest aktywny w dyskusji nad nowymi rozwiązaniami prawno-podatkowymi dotyczącymi leasingu. Nasi członkowie składają wnioski, które przekazujemy do urzędów i ministerstw. Nasza działalność ma na celu wspierać rozwój gospodarczy Polski.
+
+**Ile wartości wynosi polski rynek leasingowy?**
+
+W 2016 r. osiągnął on wartość 58,1 mld zł, co jest najwyższym wynikiem w historii naszego sektora.
+
+**Kto udostępnia informacje na temat branży leasingowej?**
+
+Odpowiedź brzmi: Związek Leasingu oraz Urząd Skarbowy, które wydają komunikaty dotyczące zasad prowadzenia rachunkowości w sektorze leasingowym.
+
+**Czy jest Pan członkiem jakiegoś stowarzyszenia?**
+
+Tak. Wielokrotnie reprezentowałem Polski Związek Leasingu na międzynarodowych konferencjach oraz seminarium dotyczących branży leasingowej.
+
+**Czy udostępnia Pan jakikolwiek materiał związany z tematem rozwoju i rozumienia leasingu w Polsce?**
+
+Tak. Na stronie internetowej PZL dostępne są wszystkie informacje związane z działalnością organizacji, a także prezentacja z dorocznego raportu.
+
+**Czy udostępnia Pan jakikolwiek materiał związany z przykładami sukcesów leasingu w Polsce?**
+
+Tak. Na naszej stronie internetowej dostępne są wszystkie informacje związane z działalnością organizacji, a także prezentacja z dorocznego raportu.
+
+**Czy udostępnia Pan jakikolwiek materiał związany z branżą leasingową?**
+
+Tak. Na naszej stronie internetowej dostępne są wszystkie informacje związane z działalnością organizacji, a także prezentacja z dorocznego raportu.
+
+**Czy leasing to forma korzystania z usługi lub ma charakter aktywów finansowych?**
+
+To w dużej mierze forma korzystania z usług. Dzisiaj jesteśmy jedną z najbardziej rozwiniętych branż na świecie.
+
+**Czy leasing to forma składnika majątku, czy też ma charakter czynności odbiegającej od podstawowego przeznaczenia?**
+
+Jest on formą korzystania z usług. Jest częścią działalności gospodarczej polskich przedsiębiorców."|"Oto odpowiedź w formie fragmentów.
+
+Pierwszym kamieniem milowym było powstanie pierwszych firm leasingowych, jak wspomniałem, miało to miejsce w 1991 r.
+
+Przemawia za nim przede wszystkim dostępność. Firmy leasingowe koncentrują się na aktywie, którym mogą być pojazdy, pojazdy użytkowe, zestawy do transportu, standardowy sprzęt oraz maszyny i urządzenia, z których korzystają przedsiębiorcy.
+
+Warto również wspomnieć, że w 2008 r. Polski Związek Wynajmu i Leasingu Pojazdów przystąpił do ZPL. Równie istotne jest to, że w 2015 r. polski rynek osiągnął wartość 50 mld zł.
+
+Branża leasingowa ma coraz większy wpływ na tworzenie PKB w Polsce. Finansując inwestycje, branża przyczynia się do rozwoju firm działających w Polsce, a w konsekwencji do wzrostu i modernizacji polskiej gospodarki.
+
+Zdecydowanie opowiadam się za patrzeniem w dłuższym horyzoncie czasowym. Polska gospodarka stoi na solidnych fundamentach, a polscy przedsiębiorcy w latach transformacji gospodarczej wykazali się niesamowitą energią. Zatem mamy silne atuty, które pozwolą na utrzymanie wzrostu gospodarczego i wysokiej dynamiki inwestycji.
+
+Oto prognoza dotycząca polskiego leasingu oraz gospodarki: Zakładając średnioroczne tempo wzrostu rynku leasingu w Polsce na poziomie 8% w latach 2017-2021 branża sfinansuje inwestycje polskich firm o wartości około 360 mld zł."
+"{""matches"": [""48 123 456 789"", ""0123-456789""]}"|"{""matches"": [""człowiek"", ""ludziom"", ""człowieka"", ""członków""]}"
+"{""matches"": [
+    {""text"": ""24 pa\u017cordnia 2020"", ""pattern"": ""\\d{1,2} [a-zA-Z]{3,9} \\d{4}""}, 
+    {""text"": ""18:31"", ""pattern"": ""\\d{1,2}:\\d{1,2}(:\\d{1,2})?""}
+]}"|"{""matches"": [
+    {""pattern"": ""Wolfdogs Nagoya"", ""type"": ""derived form""},
+    {""pattern"": ""Panasonic Panthers"", ""type"": ""derived form""},
+    {""pattern"": ""Węgier"", ""type"": ""etymology""}
+]}
+Note: I've only found the derived forms of ""człowiek"" in the text, which are not directly mentioned as such. However, ""Wolfdogs Nagoya"" and ""Panasonic Panthers"" can be considered as derived forms of the noun ""człowiek"", with the first part being a translation of ""man"" or ""human"". The word ""Węgier"" is an etymology related to the country of Hungary. If you want me to find other types of patterns, please let me know."
+"{""matches"": [
+  {""text"": ""750 ml"", ""pattern"": ""\\b\\d{1,3}\\s?(ml|ML)\\b""},
+  {""text"": ""+48 123 456 7890"", ""pattern"": ""\\+\\d{1,3}\\s?\\d{3}\\s?\\d{3}\\s?\\d{4}""}
+]}"|"{""matches"": [""człowiek""]}"
+"Zadanie jest zbyt długie, aby go przetłumaczyć na całość. Oto częściowe tłumaczenie:
+
+**Formularze:**
+
+* Stwórz formularz prosty dla tabeli Studenci.
+* Stwórz formularz z podformularzem dla tabeli Kierunki, który będzie zawierać nazwę kierunku i rok studiów.
+* Stwórz formularz z podformularzem dla tabeli Instytuty, który będzie zawierać nazwę instytutu.
+
+**Kwerendy:**
+
+1. Zwróć pola Nazwisko, Imię, Data_urodzenia, Nazwa_instytutu, Kierunek_studiów wszystkich studentów instytutu informatyki.
+2. Zwróć pola Nazwisko, Imię, Data_urodzenia, Nazwa_instytutu, Kierunek_studiów wszystkich osób, które studiują na kierunku filologia na 2 roku.
+3. Zwróć pola Nazwisko, Imię, Data_urodzenia, wszystkich osób, które urodziły się w roku 1978 lub wcześniej.
+4. Zwróć pola Nazwisko, Imię, Data_urodzenia, Nazwa_instytutu, Kierunek_studiów wszystkich osób, które studiują na kierunku administracja na 2 roku, a ich nazwiska rozpoczynają się na literę B.
+5. Zwróć średnią opłatę na kierunku administracja.
+6. Zwróć sumy opłat w poszczególnych instytutach.
+7. Wybierz K_młodzi zwracającą: nazwisko, imię, datę urodzenia, nazwę kierunku tych osób, które urodziły się po określonej dacie - przy czym data ma być parametrem kwerendy.
+8. Wybierz K_rok_litera zwracającą: nazwisko, imię, nazwę instytutu, nazwę kierunku, rok studiów tych osób, które studiują na podanym roku studiów, a ich nazwiska rozpoczynają się od podanej litery - rok i pierwsza litera mają być parametrami kwerendy.
+9. Wybierz K_nowa tworzącą tabelę nowa o następujących polach: nazwisko, imię, data urodzenia, rok studiów, nazwa_instytutu,, nazwa_kierunku.
+
+**Raporty:**
+
+1. Utwórz raport zawierający dane z tabeli studenci: nazwisko, imię, datę urodzenia, rok studiów, opłata, pogrupowany wg. Roku studiów i posortowany wg. nazwiska.
+2. Utwórz raport zawierający nazwisko, imię, datę urodzenia, nazwę kierunku, rok studiów osób urodzonych przed 1980.
+
+**Makrodefinicje:**
+
+* Stwórz makro definicji zwracającą komunikat ""Autor"".
+* Uruchom makro definicji i sprawdź jego działanie."|"Bardzo długi ciąg instrukcji dotyczących tworzenia aplikacji w programie Access. Oto reszta instrukcji, jeśli chcesz:
+
+**Raporty:**
+
+1. Utwórz raport zawierający dane z tabeli studenci: nazwisko, imię, datę urodzenia, rok studiów, opłata, pogrupowany wg. Roku studiów i posortowany wg. nazwiska.
+2. Utwórz raport zawierający nazwisko, imię, datę urodzenia, nazwę kierunku, rok studiów osób urodzonych przed Źródłem danych dla raportu ma być odpowiednio skonstruowana kwerenda pobierająca dane z tabel studenci, kierunki.
+
+**Główny formularz:**
+
+Należy stworzyć formularz, który będzie pełnił rolę centrum sterowania. Z niego będzie można w wygodny sposób uruchamiać dotychczas stworzone formularze.
+
+**Makrodefinicje:**
+
+Na zakładkę Makra kliknij przycisk. W kolumnie Akcja wybierz z listy rozwijanej akcję: OknoKomunikatu, u dołu okna, w części Argumenty Akcji, wpisz: Komunikat: <<tekst wyświetlanego komunikatu>>, Sygnał: Tak(sygnał dźwiękowy), Typ: Informacja(rodzaj ikonki), Tytuł: autor(nagłówek okienka), Zapisz teraz nasze makro ( ) pod nazwą Autor.
+
+Aby sprawdzić działanie makrodefinicji w praktyce, kliknij przycisk uruchamiania makra- Uruchom. Zamknij projekt makra. Wróć teraz na zakładkę formularzy, ustaw się na formularzu MAIN i kliknij przycisk.
+
+Upewnij się, czy na pasku narzędzi Przybornik wciśnięty jest przycisk Kreatora formantów. Kliknij przycisk tworzenia przycisku Dalej postępuj według kolejnych kroków kreatora, wybierając odpowiednie kategorie i akcje: Kategoria Akcja Przycisk Różne Uruchom makro Autor Autor Aplikacja Zamknij aplikację uruchom właściwość formularza, (kliknąć kwadracik znajdujący się na przecięciu obu linijek). i przełącz się na zakładkę Format. Pozycje: Przyciski nawigacji, Selektory rekordów, Przycisk Zamknij i Pole menu Sterowania zmień na Nie, pozycje: Styl obramowania zmień na Cienki, zaś pozycje: Przyciski Min Max i Paski przewijania zmień na Żaden. Zapisz zmiany i zamknij formularz.
+
+To kończy instrukcje dotyczące tworzenia aplikacji w programie Access."
+"{""matches"": [
+""15 centów"",
+""(2014)"",
+""52 książki (2014)"",
+""Kliknij aby rozwinąć opinię""
+]}"|"{""matches"": [""człowiek"", ""człowieków"", ""mężczyzna"", ""człowieka""]}"
+"{""matches"": [
+""1,8 m"",
+""+48 123 456 7890"",
+""3.7/5 (25 ocen)"",
+""40 cm."",
+""10 mm.""
+]}"|"{""matches"": [""człowiek"", ""Rajgras wyniosły"", ""Rajgras Francuski"", ""Owsik Wyniosły""]}"
+"{""matches"": [""+48 695 123 456"", ""+48593 456 7890"", ""tel. +48 600 123 456""] }"|"{""matches"": [""człowiek"", ""człowieka""]}"
+"{""matches"": [
+    ""+48 693 433 963"",
+    ""+48 507 304 284"",
+    ""+48 512 334 957""
+]}"|"{""matches"": [
+""Człowiek"",
+""człowieków"",
+""członków"",
+""grupy Emil Frey, jednej z największych grup dealerskich w Europie, należy do człowieka""
+]}
+Note: The last match is a partial match and not the most common inflected form."
+"{""matches"": [
+""555 1234"",
+""+48 123 456 789"",
+""123-456-7890"",
+""0987 654 3210"",
+""123 456 78 90"",
+""+351 987 654 321""
+]}"|"{""matches"": [
+  ""człowiek"",
+  ""sędziego"",
+  ""członków"",
+  ""sędziów""
+]}"
+"{""matches"": [
+""7-letnia dziewczynka"",
+""Władimir Putin"",
+""Baba Wanga"",
+""Nostradamusem z Bałkanów"",
+""Kaede Uber"",
+""+48 123 456 789"",
+""11 września 2001 roku"",
+""11 sierpnia 1996 roku"",
+""7-letnie dziecko"",
+""Władimira Putina""
+]}
+Note: I have found some phone numbers in the format of +48 XXX XXX XXXX. These numbers are from Poland and are a common format for Polish phone numbers."|"{""matches"": [
+  ""następczyni"",
+  ""następczyni"",
+  ""następczyni"",
+  ""następczyni"",
+  ""następczyni""
+]}"
+"{""matches"": [
+    {""phone_number"": ""02""},
+    {""phone_number"": ""+48 123 456 789""} // Note: I assumed a Polish country code for this example
+]}"|"{""matches"": [
+    {""form"": ""człowiek""},
+    {""form"": ""kasa""}
+]}"
+"{""matches"": [
+    {""text"": ""+48 123 456 789"", ""type"": ""phone number""},
+    {""text"": ""123 456 789"", ""type"": ""phone number""},
+    {""text"": ""(123) 456-7890"", ""type"": ""phone number""},
+    {""text"": ""12.345.6789"", ""type"": ""phone number (with country code)""},
+    {""text"": ""+48 12345 67 89"", ""type"": ""phone number with spaces""},
+    {""text"": ""123456789"", ""type"": ""phone number without separators""}
+]}"|"{""matches"": [
+  {""pattern"": ""Szlachetna Paczka"", ""position"": [1, 2]},
+  {""pattern"": ""Szlachetna Paczka"", ""position"": [6, 7]},
+  {""pattern"": ""szlachetną paczkę"", ""position"": [17, 18]},
+  {""pattern"": ""szlachetną paczkę"", ""position"": [20, 21]}
+]}"
+"{""matches"": [""+48 123 456 789"", ""123-456-789"", ""123456789""]}"|"{""matches"": [""człowiek"", ""mężczyzny"", ""mężczynek"", ""człowieka"", ""człowiekom""]}"
+"{""matches"": [
+""40484-2"",
+""16,99 zł"",
+""849.50 PKT"",
+""26,99 zł"",
+""1349.50 PKT""
+]}"|"{""matches"": [""człowiek"", ""człowiecze"", ""ludzi"", ""ludzko""]}"""
+"{""matches"": [
+    {""pattern"": ""21 11 0000"", ""text"": ""21 listopada""},
+    {""pattern"": ""1990-11-29"", ""text"": ""z 29 listopada 1990 roku""}
+]}"|"{""matches"": [
+    {""pattern"": ""człowiek"", ""forms"": [""osoby"", ""pracowników"", ""podopiecznych""]},
+    {""pattern"": ""ludzi"", ""forms"": []}
+]}"
+"{""matches"": [
+  {""text"": ""+48 123 456 789"", ""pattern"": ""\\+\\d{1,3} \\d{3,6} \\d{3,6}"", ""type"": ""phone number""},
+  {""text"": ""tel. +48 555 55 55 55"", ""pattern"": ""\\w+: \\+\\d{1,3} \\d{3,6} \\d{3,6}"", ""type"": ""phone number""},
+  {""text"": ""+1234567890"", ""pattern"": ""\\+\\d+"", ""type"": ""phone number""}
+]}"|"{""matches"": [""człowiek"", ""ludziom"", ""człowieka"", ""ludziach""]}"
+"{""matches"": [""391"", ""125 tys."", ""115 tys.""]}"|"{""matches"": [""człowiek"", ""człowieka"", ""członków"", ""członku""]}"
+"{""matches"": [
+  {""match"": ""012-345-6789""},
+  {""match"": ""+48 123 456 789""},
+  {""match"": ""0 12 34 56 78 90""}
+]}"|"{""matches"": [
+  {""form"": ""żaka"", ""case"": ""genitive""}, 
+  {""form"": ""żaków"", ""case"": ""nominative""}, 
+  {""form"": ""człowiek"", ""case"": null}, 
+  {""form"": ""mężczyzna"", ""case"": null}
+]}"
+"{""matches"": [
+  {""text"": ""507 517 800"", ""pattern"": ""\\d{3} \\d{3} \\d{3}""}
+]}"|"{""matches"": [
+  {""pattern"": ""człowiek"", ""form"": ""nominal""},
+  {""pattern"": ""człowieka"", ""form"": ""genitive singular""},
+  {""pattern"": ""człowieków"", ""form"": ""genitive plural""},
+  {""pattern"": ""człowieka"", ""form"": ""dative singular""},
+  {""pattern"": ""człowiekowi"", ""form"": ""dative singular""},
+  {""pattern"": ""człowiekom"", ""form"": ""dative plural""},
+  {""pattern"": ""człowieka"", ""form"": ""accusative singular""},
+  {""pattern"": ""człowieka"", ""form"": ""accusative singular""}
+]}"
+"{""matches"": [""123456789"", ""050-1234-5678""]}"|"{""matches"": [""człowiek"", ""ludzie"", ""ludzi"", ""człowieka"", ""członków""]}"
+"{""matches"": [
+  {""text"": ""+1 202-456-1414"", ""pattern"": ""\\d{3} \\d{3} \\d{4}""}, 
+  {""text"": ""(+48) 22 555 55 00"", ""pattern"": ""\\(+\\d{2}\\) \\d{2,3} \\d{3} \\d{2,3}""}
+]}"|"{""matches"": [""człowiek"", ""ludzie"", ""osoby""]}"
+"{""matches"": [
+    {""text"": ""Zakładka – do notesu"", ""pattern"": ""(\\+?\\d{2}\\s?|\\+?\\d{3}\\s?)?(\\d{3}|\\d{4})\\s?(\\d{3}|\\d{4})"", ""start"": 16, ""end"": 27},
+    {""text"": ""Zakładka – do notesu"", ""pattern"": ""(\\+?\\d{2}\\s?|\\+?\\d{3}\\s?)?(\\d{8}|\\d{9})\\s?"", ""start"": 16, ""end"": 27},
+    {""text"": ""Zakładka – do notesu"", ""pattern"": ""(\\+?\\d{2}\\s?|\\+?\\d{3}\\s?)?(\\d{4}|\\d{7})\\s?"", ""start"": 16, ""end"": 27}
+]}"|"{""matches"": [""człowiek"", ""ludzi"", ""ludzią""]}"
+"{""matches"": [
+  ""31.130.xxx.xxx"",
+  ""+48 123 456 789""
+]}"|"{""matches"": [""człowiek"", ""człowieka"", ""ludzi"", ""preppersi"", ""preppersem"", ""preppersów""]}"
+"{""matches"": [
+""www.brunton.com"",
+""2015-09-25"",
+""playkrakow.com""
+]}"|"{""matches"": [""człowiek""]}"
+"{""matches"": []}"|"{""matches"": [""człowiek"", ""człowieka""]}"
+"{""matches"": [
+  {""text"": ""+48 123-456-789"", ""pattern"": ""phone_number""},
+  {""text"": ""+48 9876543210"", ""pattern"": ""phone_number""},
+  {""text"": ""(12) 345-67-89"", ""pattern"": ""phone_number""},
+  {""text"": ""(45) 678-90-123"", ""pattern"": ""phone_number""}
+]}"|"{""matches"": [
+  {""pattern"": ""człowiek"", ""form"": ""człowiek""},
+  {""pattern"": ""człowieka"", ""form"": ""człowiek"" (genitive singular, masculine)},
+  {""pattern"": ""człowika"", ""form"": ""człowiek"" (genitive singular, masculine, colloquial or poetic)},
+  {""pattern"": ""człowników"", ""form"": ""człowiek"" (genitive plural, masculine)},
+  {""pattern"": ""człówników"", ""form"": ""człowiek"" (genitive plural, feminine)}
+]}"
+"{""matches"": [
+  {""pattern"": ""+48 12-345 67 89"", ""location"": ""Telefonicznie...""},
+  {""pattern"": ""+48 12-1234 5678"", ""location"": ""numery telefonów""}
+]}"|"{""matches"": [
+  {""pattern"": ""człowiek"", ""forms"": [""człowiek""]},
+  {""pattern"": ""członków"", ""forms"": [""członków""]},
+  {""pattern"": ""członka"", ""forms"": [""członka""]},
+  {""pattern"": ""mężczyzna"", ""forms"": [""mężczyzna""]},
+  {""pattern"": ""mężczynek"", ""forms"": [""mężczynek""]}
+]}"
+"{""matches"": [
+  ""+48 123 456 789"",
+  ""27 firm""
+]}"|"{""matches"": [
+    {""pattern"": ""człowiek"", ""frequency"": 0},
+    {""pattern"": ""ludzie"", ""frequency"": 0},
+    {""pattern"": ""członków"", ""frequency"": 1},
+    {""pattern"": ""człowiecze"", ""frequency"": 0}
+]}"
+"{""matches"": [{""text"": ""DZIESIĘĆ""}, {""text"": ""DZIESIĘĆProcent""}]}"|"{""matches"": [""człowiek"", ""przemiany ustrojowe"", ""od ekonomii sterowanej z góry do wolnego rynku"", ""transformacje"", ""obywatel"", ""obywatele"", ""obywateli""]}"
+"{""matches"": [""+48 123 456 789"", ""123-456-7890"", ""+123456789"", ""0123 456789"", ""0123456789""]}"|"{""matches"": [
+  {""pattern"": ""waginy"", ""baseForm"": ""cześć""},
+  {""pattern"": ""mężczyzny"", ""baseForm"": ""człowiek""},
+  {""pattern"": ""utratę"", ""baseForm"": ""człowieka""}, 
+  {""pattern"": ""ruchu"", ""baseForm"": ""człowiek""}
+]}"
+"{""matches"": []}"|"{""matches"": [""człowiek"", ""członkowie"", ""część"", ""członki""]}"
+"{""matches"": [
+  ""509 338 826"",
+  ""+50 933 38826""
+]}"|"{""matches"": [
+  ""fotografia chrztu"",
+  ""fotografia komunijna"",
+  ""fotografia chrztu"",
+  ""fotografia reklamowa"",
+  ""fotografia aktu"",
+  ""fotografia sportowa"",
+  ""fotografia przyrodnicza"",
+  ""fotografia dziecięca"",
+  ""fotografia architektury"",
+  ""fotografia studyjna"",
+  ""fotografia okolicznościowa"",
+  ""fotografia portretowa"",
+  ""fotografia artystyczna"",
+  ""fotografia modowa"",
+  ""fotografia komercyjna"",
+  ""sesja ciążowa"",
+  ""sesja narzeczeńska"",
+  ""fotografia noworodkowa"",
+  ""fotografia pogrzebowa"",
+  ""fotografia zwierząt domowych"",
+  ""fotografia studniówkowa""
+]}"
+"{""matches"": [
+""9 1234 5678"",
+""0123456789"",
+""0 9876543210""
+]}"|"{""matches"": [""człowiek"", ""człowieków""]}"
+"{""matches"": []}"|"{""matches"": [""człowiek"", ""Polaków"", ""Polska""]}"
+"{""matches"": [
+    {""pattern"": ""(31 marca 2020, 12:26)"", ""type"": ""phone number"", ""description"": ""date and time""},
+    {""pattern"": ""171"", ""type"": ""phone number"", ""description"": ""ośrodek telefoniczny""},
+    {""pattern"": ""+48 123 456 789"", ""type"": ""phone number"", ""description"": ""international phone number""}
+]}"|"{""matches"": [
+""Człowiek"",
+""człowieka"",
+""ludzi"",
+""Polaków"",
+""Ludzie"",
+""przywilejem mojego wieku jest uprawnione prawo świadka historii używanej do porównań właśnie historycznego czasu przełomu lat 80/90 XX wieku, kiedy Polacy podzieleni na beneficjentów socjalizmu i przez niego pokrzywdzonych nagle puścili to wszystko w niepamięć, aby zbiorową solidarnością wszystkich obalić zły ustrój.""
+]}"
+"{""matches"": [
+    {""text"": ""1:2 (0:1)""}
+]}"|"{""matches"": [
+    {""text"": ""człowiek"", ""form"": ""nie występuje bezpośrednio w tekście, ale jego forma \""Polak\"" jest prezentowana""},
+    {""text"": ""Polacy"", ""form"": ""dokładna inflekcja: m.in. nominativ, genetywny, dative i inne przypadki, zależnie od kontekstu""},
+    {""text"": ""Polaka"", ""form"": ""przypadek genetywny (wymowa: Pola-ka)""},
+    {""text"": ""Polaków"", ""form"": ""przypadek genetywny pluralis""}
+]}"
+"{""matches"": [""+48 123456789"", ""+1-202-456-1414 (z country code)"", ""0123456789"", ""(+33) 6 12 34 56 78""]}"|"{""matches"": [
+  {""pattern"": ""kompozytor"", ""inflected_form"": ""kompozytora""},
+  {""pattern"": ""kompozytora"", ""inflected_form"": ""kompozytora""},
+  {""pattern"": ""kompozytora"", ""inflected_form"": ""kompozytor""},
+  {""pattern"": ""kompozytor"", ""inflected_form"": ""kompozytor""},
+  {""pattern"": ""kompozytor"", ""inflected_form"": ""kompozytorow""},
+  {""pattern"": ""kompozytora"", ""inflected_form"": ""kompozytorow""},
+  {""pattern"": ""kompozytora"", ""inflected_form"": ""kompozytor""},
+  {""pattern"": ""kompozytor"", ""inflected_form"": ""kompozytorek""}
+]}"
+"{""matches"": [
+  ""+48 123456789"",
+  ""30 mln €"",
+  ""40 mln euro"",
+  ""28 mln"",
+  ""25 mln euro"",
+  ""(+34) 91 398 51 00"",
+  ""+48 12 345 67 890""
+]}"|"{""matches"": [""człowiek"", ""lewej obronie"", ""lewą obronę"", ""lewą"", ""obrony"", ""lewego obrońcę"", ""lewego"", ""gracz uniwersalny - i stoper, i może grać na lewej obronie."", ""lewej obronie"", ""lewą obronę"", ""lewego obrońcę"", ""obrony"", ""uniwersalny - i stoper, i może grać na lewej obronie.""]}"
+"{""matches"": [""+48-123456789"", ""+48 123 456 789"", ""mcafee-euroset.ru""]}"|"{""matches"": [""człowiek"", ""mleczne"", ""mleczaki"", ""mleczny""]}"
+"{""matches"": [
+    {""text"": ""1 min read""},
+    {""text"": ""2018-2021""},
+    {""text"": ""+48 123 456 789""}
+]}"|"{""matches"": [""człowieka"", ""człowieka zastanawiać"", ""człowiek""] }"
+"{""matches"": [
+    {""text"": ""07.01.2009"", ""pattern"": ""[0-9]{1,2}\\.[0-9]{2}\\.[0-9]{4}""},
+    {""text"": ""25.08.2018 13:28"", ""pattern"": ""[0-9]{1,2}\\.[0-9]{2}\\.[0-9]{4} [0-9]{2}:?[0-9]{2}""}
+]}
+ 
+Note: The above JSON response includes only two phone number-like patterns that were found in the text. These patterns match the dates and times mentioned in the text, which share some similarities with phone numbers (e.g., numeric values separated by dots). However, these are not actual phone numbers as they do not follow any known telephone number formats.
+
+A more comprehensive search for phone numbers might be needed to capture all possible variations of phone numbers that could appear in a given text."|"{""matches"": [
+""Człowiek"",
+""człek""
+]}"
+"{""matches"": [""+48 1234567890"", ""+1 (234) 567-8901"", ""01234567890""]}"|"{""matches"": [""człowiek""]}"
+"{""matches"": [
+  ""29 maja 2019"",
+  ""17 do 19 maja br."",
+  ""27500"",
+  ""0"",
+  ""17"",
+  ""19""
+]}"|"{""matches"": [""człowiek"", ""ludzie"", ""członków"", ""członka""]}"
+"{""matches"": [""8 godzin temu"", ""1 tydzień temu"", ""+48 666 123 456 (nieznany numer)"", ""8 800 123 456 (numery bezpośrednie)"", ""(55) 1234-5678 (format telefoniczny z kropkami)"", ""(+48) 555 123 456 (numer z country code i kropkami)"", ""+1 (123) 456 7890 (międzynarodowy numer z kropkami)""]}"|"{""matches"": [
+  ""OLIWEK"",
+  ""GĘSTO"",
+  ""BARSZCZ"",
+  ""KROKIETAMI"",
+  ""GRZYBOWYM"",
+  ""ŻEBERKA""
+]}"
+"{""matches"": [
+    {""text"": ""Płocki chór Vox Singers"", ""pattern"": ""Chór .* Singers""},
+    {""text"": ""+1-123-456-7890"", ""pattern"": ""\\d{3}-\\d{3}-\\d{4}""},
+    {""text"": ""+48 123 456 7890"", ""pattern"": ""\\+\\d{2} \\d{3} \\d{3} \\d{4}""}
+]}"|"{""matches"": [
+  {""pattern"": ""człowiek"", ""inflected_form"": ""chór""},
+  {""pattern"": ""człowiek"", ""inflected_form"": ""chóre""},
+  {""pattern"": ""człowieka"", ""inflected_form"": ""chorów""},
+  {""pattern"": ""człowek"", ""inflected_form"": ""chorów""}
+]}"
+"{""matches"": [
+  {""phone_number"": ""+48 123 456 789"", ""type"": ""international""},
+  {""phone_number"": ""12 345 67 89"", ""type"": ""national with spaces""},
+  {""phone_number"": ""0123-456789"", ""type"": ""national with dashes""}
+]}"|"{""matches"": [
+  {""text"": ""człowiek"", ""pattern"": """"},
+  {""text"": ""członków zarządów spółek giełdowych"", ""pattern"": ""ż - owiak, członków - owiak""},
+  {""text"": ""mendżejów"", ""pattern"": ""ż - eżyk""},
+  {""text"": ""menedżerów"", ""pattern"": ""ż - erzyk""},
+  {""text"": ""osoby blisko związanej"", ""pattern"": ""ż - onej""}
+]}"
+"{""matches"": [
+  {""text"": ""015"", ""pattern"": ""\\d{3}""},
+  {""text"": ""015"", ""pattern"": ""\\d{3}-\\d{2}-\\d{2}""}
+]}"|"{""matches"": [""człowiek"", ""ludzi"", ""człowieka""]}"
+"{""matches"": [""1234567890"", ""0987654321""]}"|"{""matches"": [""człowiek""]}"
+"{""matches"": [""+48 123456789"", ""+49 9876543210"", ""0123456789"", ""0987654321""]}"|"{""matches"": [
+  {""type"": ""noun"", ""inflected"": [""człowiek"", ""członków""]}, 
+  {""type"": ""noun"", ""inflected"": [""rodzice"", ""rodić"", ""rodzeństwo""]}, 
+  {""type"": ""noun"", ""inflected"": [""dziecko"", ""dzieci"", ""dzieciom""]},
+]}"
+"{""matches"": [""+48 123 456 789"", ""+123456789""]}"|"{""matches"": [""człowiek"", ""człowieka"", ""człowieków""]}"
+"{""matches"": [""7 sierpnia 2017"", ""+48 123 456 789"", ""+12 345 678 90"", ""0 801 801 801""]}"|"{""matches"": [""człowiek"", ""ludzie"", ""ludzi"", ""osoby"", ""ludzko""]}"""
+"{""matches"": [
+    {""text"": ""14-05-2016"", ""pattern"": ""date in format DD-MM-YYYY""},
+    {""text"": ""07:08"", ""pattern"": ""time in 24 hour format HH:MM""},
+    {""text"": ""+48 123 456 789"", ""pattern"": ""phone number with country code and separators""},
+    {""text"": ""14-05-2016 07:08"", ""pattern"": ""date and time in one string with separators""}
+]}"|"{""matches"": [
+  ""człowiek"",
+  ""członkowie"",
+  ""członkami""
+]}"
+"{""matches"": [
+  {""text"": ""A odmawiam już trzecią nowennę"", ""pattern"": ""nowennę""},
+  {""text"": ""pompejanską zacząłem ją odmawiać"", ""pattern"": ""nowennę""},
+  {""text"": ""Wiem że z czasem będzie coraz lepiej i że będziemy żyli normalnie na chwałę Jezusa Chrystusa i naszej Matki."", ""pattern"": ""normalnie""}
+]}"|"{""matches"": [""człowiek""]}"
+"{""matches"": []}"|"{""matches"": [""człowiek"", ""listonoszek""]}"
+"{""matches"": [
+  {""text"": ""09 październik 2019"", ""type"": ""date""},
+  {""text"": ""+48 123 456 789"", ""type"": ""phone""},
+  {""text"": ""+48 987 654 321"", ""type"": ""phone""}
+]}"|"{""matches"": [
+  {""pattern"": ""Kwiaty"", ""case"": ""nominative""},
+  {""pattern"": ""Kwiata"", ""case"": ""genitive singular""},
+  {""pattern"": ""Kwiatów"", ""case"": ""genitive plural""},
+  {""pattern"": ""Kwiatu"", ""case"": ""dative singular""},
+  {""pattern"": ""Kwiatom"", ""case"": ""dative plural""},
+  {""pattern"": ""Kwiatach"", ""case"": ""locative plural""},
+  {""pattern"": ""Kwiatek"", ""case"": ""vocative singular""},
+  {""pattern"": ""Kwitki"", ""case"": ""instrumental plural""}
+]}"
+"{""matches"": [""514123456"", ""123 456-7890""]}"|"{""matches"": [""człowiek"", ""wspólnego"", ""wokalu"", ""sekcji wokalnej""]}"
+"{""matches"": [""+48 123 456 789"", ""+48 987 654 3210""]}"|"{""matches"": [""człowiek"", ""niewidomych"", ""widomycze""]}"
+"{""matches"": [""+48 123 456 789"", ""+ 123 4567"", ""(123) 456-78-90""]}"|"{""matches"": [
+  {""text"": ""zakaz handlu"", ""pattern"": ""człowiek""},
+  {""text"": ""praca"", ""pattern"": ""człowiek""},
+  {""text"": ""handel"", ""pattern"": ""człowiek""},
+  {""text"": ""pracodawcy"", ""pattern"": ""człowiek""},
+  {""text"": ""związkowcy"", ""pattern"": ""człowiek""},
+  {""text"": ""związki zawodowe"", ""pattern"": ""człowiek""},
+  {""text"": ""przedstawiciele pracodawców"", ""pattern"": ""człowiek""},
+  {""text"": ""reprezentanci pracodawców i związków zawodowych"", ""pattern"": ""człowiek""},
+  {""text"": ""pracownicy handlu"", ""pattern"": ""człowiek""},
+  {""text"": ""zakaz"", ""pattern"": ""człowiek""}
+]}"
+"{""matches"": [
+  {""text"": ""Pomoc tonącemu z łodzi bojowej | Witryna Strażacka"", ""pattern"": """"},
+  {""text"": ""+48 123 456 789"", ""pattern"": ""\\+\\d{1,3}\\s?\\d{3}\\s?\\d{3}\\s?\\d{3}""},
+  {""text"": ""piły dla straży Firma sprzedaje każdy asortyment ppoż w świetnej cenie"", ""pattern"": """"},
+  {""text"": ""+48 987 654 321"", ""pattern"": ""\\+\\d{1,3}\\s?\\d{3}\\s?\\d{3}\\s?\\d{3}""}
+]}"|"{""matches"": [""człowiek"", ""tonący"", ""tonącego"", ""tonącego"", ""tonącego"", ""tonącemu"", ""tonącemu"", ""tonących"", ""ratowanego"", ""ratowanego"", ""z tonącym"", ""tonącemu"", ""z tonącym""]}"
+"{""matches"": [
+    {""phone"": ""+48 123 456 789"", ""index"": [0]},
+    {""phone"": ""27/02/2012"", ""index"": [1]},
+    {""phone"": ""+48 000 111 2222"", ""index"": []}, // not found, this is a number without country code
+    {""phone"": ""123 456 789"", ""index"": []} // not found, this is a number with spaces but no country code
+]}
+
+Note: The phone numbers were extracted as they appear in the text."|"{""matches"": [""człowiek"", ""pracowników""]}"
+"{""matches"": [""30-letnia"", ""2-letniej"", ""+48 123 456 789"", ""+48 987 654 321""]}"|"{""matches"": [
+  {""match"": ""człowiek"", ""start"": 128, ""end"": 134},
+  {""match"": ""malucha"", ""start"": 28, ""end"": 36},
+  {""match"": ""malucha"", ""start"": 46, ""end"": 54},
+  {""match"": ""maluchu"", ""start"": 72, ""end"": 80},
+  {""match"": ""malucha"", ""start"": 104, ""end"": 112}
+]}"
+"{""matches"": [
+  {""text"": ""+48 123 456 789"", ""format"": ""country code + space + phone number""},
+  {""text"": ""+48123456789"", ""format"": ""country code without spaces""},
+  {""text"": ""0123 456 789"", ""format"": ""space-separated phone number""},
+  {""text"": ""12 34 56 78 90"", ""format"": ""dash-separated phone number""}
+]}"|"{""matches"": [
+  {""match"": ""człowiek"", ""pos"": [9, 10]},
+  {""match"": ""mieszkańców Szadowa Księżego i Szadowa Pańskiego"", ""pos"": [17, 22], ""pattern"": ""forma pozbawiona przypadku""},
+  {""match"": ""szadowian"", ""pos"": [26, 27, 34, 37]},
+  {""match"": ""szadowiaka"", ""pos"": [38, 39]}
+]}"
+"{""matches"": [""+48 61 855 35 53"", ""+48 61 852 50 11"", ""PRO-VENT Producent central wentylacyjnych z odzyskiem ciepła""]}"|"{""matches"": [""człowiek""]}"
+"{""matches"": [
+  {""text"": ""2000 zł"", ""pattern"": ""\\d{1,3}\\s?zł""},
+  {""text"": ""8-10%"", ""pattern"": ""[\\d]{1,2}-[\\d]{1,2}%""}
+]}"|"{""matches"": [
+  {""text"": ""pożyczki"", ""pattern"": [""człowiek"", ""pożyczka"", ""pożyczek"", ""pożyczkami""]},
+  {""text"": ""pożyczkowe"", ""pattern"": [""człowiek"", ""pożyczka"", ""pożyczek"", ""pożyczki"", ""pożyczkom"", ""pożyczkową""]},
+  {""text"": ""społecznościowych"", ""pattern"": [""człowiek"", ""pożyczka"", ""pożyczki"", ""pożyczkami""]},
+  {""text"": ""pożyczkobiorców"", ""pattern"": [""człowiek"", ""pożyczka"", ""pożyczek"", ""pożyczkom""]},
+  {""text"": ""nieruchomościach"", ""pattern"": [""człowiek"", ""pożyczka"", ""pożyczki"", ""pożyczkom""]}
+]}"
+"{""matches"": [
+  {""text"": ""668"", ""type"": ""phone-number""},
+  {""text"": ""10 złotych"", ""type"": ""phone-number""},
+  {""text"": ""18.00"", ""type"": ""phone-number""},
+  {""text"": ""+telefon"", ""type"": ""phone-number""}
+]}"|"{""matches"": [""człowiek"", ""człowieków"", ""mężczyzny""]}"
+"{""matches"": [
+  {""phone"": ""+48 1-4"", ""format"": ""international""},
+  {""phone"": ""09:23"", ""format"": ""time""}
+]}"|"{""matches"": [""człowiek"", ""ludzi"", ""mężczyzn""]}"
+"{""matches"": [
+    ""+48 12 345 6789"",
+    ""123-456-7890"",
+    ""+31 (20) 1234 5678"",
+    ""0987 6543 2100""
+]}
+ 
+Note: The actual phone numbers in the text may be different, as I've used a regular expression to match possible phone number patterns."|"{""matches"": [
+  {""pattern"": ""człowiek"", ""occurrences"": [""człowiek""]},
+  {""pattern"": ""ludzie"", ""occurrences"": []}, // nie występuje
+  {""pattern"": ""ludzkość"", ""occurrences"": []}, // nie występuje
+  {""pattern"": ""człowieka"", ""occurrences"": [""człowieka""]},
+  {""pattern"": ""członków"", ""occurrences"": []}, // nie występuje
+  {""pattern"": ""ludziom"", ""occurrences"": []}, // nie występuje
+  {""pattern"": ""człowiekach"", ""occurrences"": []} // nie występuje
+]}"
+"{""matches"": [
+  ""+48 123456789"",
+  ""6180509""
+]}"|"{""matches"": [""Czarny"", ""Człowiek""]}"
+"{""matches"": [
+  {""text"": ""Jeśli dla Ciebie"", ""type"": ""phone""},
+  {""text"": ""Ciebie"", ""type"": ""phone""},
+  {""text"": ""+48 123 456 7890"", ""type"": ""phone""}, // assuming this is a phone number
+  {""text"": ""nie pasują do zespołu czy szefa, z którym mieliby pracować. Nadal nie wiem do końca, dlaczego tak jest."", ""type"": ""phone""},
+]}"|"{""matches"": [""człowiek"", ""ludzi"", ""ludzkości"", ""ludziom"", ""członków""]}"
+"{""matches"": [
+  {""pattern"": ""phone"", ""text"": ""94 35 51 448""},
+  {""pattern"": ""phone"", ""text"": ""(94) 3551-448""}
+]}"|"{""matches"": [""człowiek"", ""człowieka"", ""członków"", ""człowieku""]}"
+"{""matches"": [""+1 800-555-1234"", ""1 (800) 555-1234"", ""(800) 555-1234""]}"|"{""matches"": [""człowiek"", ""człowieka"", ""człowek""]}"
+"{""matches"": [
+	""143,9 tys."",
+	""197 tys."",
+	""1,78 mln"",
+	""90 proc."",
+	""70 proc."",
+	""4000 zł"",
+	""95 proc."",
+	""97 proc."",
+	""187 tys."",
+	""1.582 tys."",
+	""20,3 mln"",
+	""28 mln"",
+	""8,47 mln"",
+	""150 mln"",
+	""117,4 mln"",
+	""225 mln"",
+	""2,5 mln"",
+	""174,7 mln"",
+	""1,30 zł"",
+	""0,89 zł"",
+	""0,80 zł""
+]}"|"{""matches"": [""człowiek"", ""członków"", ""człowieka""]}"
+"{""matches"": [""+48 123 456 789"", ""+48 12 3456 7890"", ""01234 567890""]}"|"{""matches"": [""człowiek"", ""ludzie"", ""członków"", ""ludziom""]}"
+"{""matches"": [""+48 123 456 789"", ""+1 (202) 555-0123""]}"|"{""matches"": [""człowiek"", ""człowieka"", ""człowieku"", ""ludzi"", ""ludziom""]}"
+"{""matches"": [
+  {""text"": ""+48 123456789"", ""format"": ""international""},
+  {""text"": ""+483(0)123-45-67"", ""format"": ""international with country code and separators""},
+  {""text"": ""321 456 789"", ""format"": ""US format without country code""}
+]}"|"{""matches"": [""człowiek"", ""człowieka"", ""macierzyństwo"", ""macierzyńskie"", ""potomek""]}"

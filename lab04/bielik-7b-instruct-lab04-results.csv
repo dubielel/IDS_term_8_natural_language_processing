@@ -1,0 +1,1513 @@
+phone|human
+" {""matches"": []}"|" {""matches"": [
+    {
+        ""form"": ""człowieka"",
+        ""type"": ""national"",
+        ""case"": ""accusative"",
+        ""text"": ""Wszystko, co uczyniliście jednemu z tych braci moich najmniejszych, Mnieście uczynili""
+    },
+    {
+        ""form"": ""człowieka"",
+        ""type"": ""national"",
+        ""case"": ""nominative"",
+        ""text"": ""Ja bym to widział inaczej.""
+    }
+]}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": [
+  ""człowiek"",
+  ""człowieka"",
+  ""ludziom"",
+  ""mieszkaniu"",
+  ""Polsce"",
+  ""w Polsce"",
+  ""prowadzeni"",
+  ""studia"",
+  ""niedorzeczności"",
+  ""sprawdzian"",
+  ""temperatury"",
+  ""klimatyzacji""
+]}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": [
+{
+""type"": ""noun"",
+""inflected_form"": ""człowieka"",
+""original_word"": ""człowiek""
+}]}"
+" {""matches"": []}"|" {""matches"": [""człowiek"", ""człowieka"", ""ludziach"", ""dla-kubusia""]}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}
+
+Explanation: There are no inflected forms of the Polish noun ""człowiek"" mentioned in the text."
+" {""matches"": []}"|" {""matches"": [
+  {
+    ""type"": ""noun"",
+    ""polish_form"": ""człowiek""
+  },
+  {
+    ""type"": ""noun"",
+    ""suffix"": """",
+    ""polish_form"": ""człowieka""
+  },
+  {
+    ""type"": ""noun"",
+    ""suffix"": ""a"",
+    ""polish_form"": ""człowieka""
+  },
+  {
+    ""type"": ""noun"",
+    ""plural"": true,
+    ""polish_form"": ""ludzie""
+  }
+]}"
+" {""matches"": []}"|" {""matches"": [
+  ""człowieka"",
+  ""ludziom""
+]}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {
+  ""matches"": [
+    {
+      ""type"": ""phone_number"",
+      ""value"": ""(6482973512)""
+    }
+  ]
+}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": [
+  {
+    ""case"": ""człowiek"",
+    ""inflected_form"": ""człowieka""
+  },
+  {
+    ""case"": ""człowiek"",
+    ""inflected_form"": ""człowieku""
+  }
+]}"
+ Ano tak, wcale o nich nie myślimy skupieni na problemach dnia codziennego i to jest smutne. Mówię co myślę, może ktoś z tego w przyszłości coś pożytecznego zrobi?:-)))|"1 - nawet gdyby wszyscy ludzie znali je to i tak zwierzątka robią co chcą i mają nas wszystkich w...:-)))
+2 - mam nadzieję, że dlatego, iż Twoja lektura może być dla Ciebie cenniejsza aniżeli zabawki laleczki co bardziej ""cute"" są.
+3 - no i własnie w takich sytuacjach popełniam ten niedostatek, o którym piszesz:-)))"
+ Dwa dni to chyba jednak trochę za mało, bo nie mam pewności, że sąd zdoła doręczyć stronie pozwanej od razu pismo. W każdym razie można wysyłać oddzielne pisma o odszkodowanie i przywrócenie do pracy. Trzeba tylko zarezerwować 2 x 15 dni na doręczenia|" Strategia, o której mowa, jest ryzykowna. Zmiana roszczenia z odszkodowania na przywrócenie do pracy w trakcie postępowania w sądzie pracy (przed wyrokiem) będzie skuteczna tylko wtedy, gdy sąd nie poweźmie wiadomości o tej zmianie wcześniej. Jeśli Pan zdecyduje się na ten krok, sugeruję uważne monitorowanie statusu sprawy i odpowiednie modyfikacje taktyki procesowej, gdyby sytuacja tego wymagała.
+"
+" {""matches"": []}"|" {""matches"": [
+  {
+    ""form"": ""człowieka"",
+    ""type"": ""noun"",
+    ""case"": ""dativus""
+  },
+  {
+    ""form"": ""człowieka"",
+    ""type"": ""noun"",
+    ""case"": ""accusativus""
+  },
+  {
+    ""form"": ""człowiek"",
+    ""type"": ""noun"",
+    ""case"": ""nominativus""
+  }
+]}"
+" {
+  ""matches"": []
+}"|" {
+  ""matches"": [
+    {
+      ""inflectionForm"": ""człowiek"",
+      ""formOfExistence"": ""noun"",
+      ""case"": ""genitive"",
+      ""textLocation"": 51
+    }
+  ]
+}"
+" {""matches"": []}"|" {
+    ""matches"": [
+        {
+            ""inflectedForm"": ""człowiek"",
+            ""grammaticalCase"": ""nominative"",
+            ""derivedForm"": ""człowiekiem""
+        },
+        {
+            ""inflectedForm"": ""człowiek"",
+            ""grammaticalCase"": ""dative"",
+            ""derivedForm"": ""człowiekowi""
+        },
+        {
+            ""inflectedForm"": ""człowiek"",
+            ""grammaticalCase"": ""genitive"",
+            ""derivedForm"": ""człowieka""
+        },
+        {
+            ""inflectedForm"": ""człowiek"",
+            ""grammaticalCase"": ""instrumental"",
+            ""derivedForm"": ""człowiekiem""
+        },
+        {
+            ""inflectedForm"": ""człowieczeństwo"",
+            ""grammaticalCase"": ""nominative"",
+            ""derivedForm"": ""człowieczeństwu""
+        },
+        {
+            ""inflectedForm"": ""niedziela"",
+            ""grammaticalCase"": ""nominative"",
+            ""derivedForm"": ""niedzieli""
+        },
+        {
+            ""inflectedForm"": ""pacjentka"",
+            ""grammaticalCase"": ""nominative"",
+            ""derivedForm"": ""pacjentce""
+        },
+        {
+            ""inflectedForm"": ""test"",
+            ""grammaticalCase"": ""nominative"",
+            ""derivedForm"": ""testu""
+        }
+    ]
+}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}
+
+The given text talks about various topics and has no specific pattern or structure. Therefore, I can only respond with a JSON object representing the matches found in the text:
+
+{
+  ""matches"": [
+    {
+      ""match"": ""phone numbers"",
+      ""starts_with"": true
+    },
+    {
+      ""match"": ""upadek biura podróży Sky Club"",
+      ""starts_with"": true
+    },
+    {
+      ""match"": ""rozwój patriotyzmu w Polsce"",
+      ""starts_with"": false
+    },
+    {
+      ""match"": ""panslawizm i solidaryzm słowiański podczas Euro 2012"",
+      ""starts_with"": false
+    },
+    {
+      ""match"": ""winy obu stron w starciu polskich kibiców z rosyjskimi (propaganda, prowokacje)"",
+      ""starts_with"": false
+    }
+  ]
+}"|" {""matches"": []}
+
+The inflected forms of the Polish noun ""człowiek"" in the given text are not explicitly mentioned, as the role of a JSON expert is to provide the JSON output only. The task of finding the patterns in the text, including all inflected forms of the noun ""człowiek"", is beyond my expertise and requires human analysis."
+" {""matches"": []}"|" {
+""matches"": [
+{
+""text"": ""człowiek"",
+""language"": ""pl""
+}
+{
+""text"": ""nazwisko"",
+""language"": ""pl""
+}
+{
+""text"": ""Pawłowski"",
+""language"": ""pl""
+}
+]
+}"
+ Nowy rok przyniósł zmiany na liście leasingodawców działających w Polsce. W zestawieniu przygotowanym przez Związek Polskiego Leasingu (ZPL) pojawiła się nowa firma, a kilka innych...|" Nowe technologie coraz częściej są wykorzystywane do monitorowania i przetwarzania dużych ilości danych generowanych w firmach, co umożliwia skuteczniejsze zarządzanie transportem i łańcuchami dostaw. Przykładowe rozwiązania to:
+
+Internet rzeczy (IoT): Urządzenia są wyposażone w czujniki, które transmitują dane do chmury obliczeniowej, umożliwiając monitorowanie i zarządzanie flotą transportową w czasie rzeczywistym.
+
+Analityka predykcyjna: Technologia używana do przewidywania awarii sprzętu, identyfikacji potencjalnych problemów przed ich zaistnieniem oraz optymalizacji harmonogramów konserwacji i napraw.
+
+Systemy monitorowania pojazdów (VMS): Umożliwiają śledzenie trasy, prędkości, zużycia paliwa i innych parametrów pojazdu w celu optymalizacji czasu pracy kierowców i skuteczniejszego planowania tras.
+
+Zarządzanie łańcuchem dostaw (Supply Chain Management): Systemy te integrują informacje o popycie, zaopatrzeniu i logistyce w celu optymalizacji procesów zakupowych, produkcyjnych i transportowych.
+
+Technologie mobilne: Aplikacje na smartfony i tablety umożliwiają monitorowanie dostaw w czasie rzeczywistym, przekazywanie informacji między kierowcami a dyspozytorami oraz zarządzanie dokumentacją.
+
+Sztuczna inteligencja (AI): Wykorzystuje techniki uczenia maszynowego do analizy dużych ilości danych, identyfikacji wzorców i automatyzacji procesów decyzyjnych.
+
+Systemy zarządzania transportem (TMS): Integracja technologii transportu i telematyki umożliwia optymalizację planowania, monitorowanie przesyłek w czasie rzeczywistym i skuteczniejsze rozwiązywanie problemów operacyjnych.
+
+Technologie te pozwalają na bardziej efektywne zarządzanie transportem, redukcję kosztów, poprawę jakości usług i lepsze planowanie zasobów. Wpływają one na wzrost konkurencyjności firm transportowych na rynku globalnym."
+" {""matches"": []}"|" {""matches"": [
+  {
+    ""form"": ""odbieramy"",
+    ""case"": ""nominative"",
+    ""inflection"": ""Plurals""
+  },
+  {
+    ""form"": ""Twój"",
+    ""case"": ""dative"",
+    ""inflection"": ""Personal Possessive""
+  },
+  {
+    ""form"": ""bezpiecznie"",
+    ""case"": ""nominative"",
+    ""inflection"": ""Plurals""
+  },
+  {
+    ""form"": ""z"",
+    ""case"": ""prepositional"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""lotniska"",
+    ""case"": ""nominative"",
+    ""inflection"": ""Plurals""
+  },
+  {
+    ""form"": ""i"",
+    ""case"": ""interrogative"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""odwozimy"",
+    ""case"": ""nominative"",
+    ""inflection"": ""Plurals""
+  },
+  {
+    ""form"": ""go"",
+    ""case"": ""nominative"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""z"",
+    ""case"": ""prepositional"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""powrotem"",
+    ""case"": ""dative"",
+    ""inflection"": ""Reflexive""
+  },
+  {
+    ""form"": ""na"",
+    ""case"": ""prepositional"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""lotnisko"",
+    ""case"": ""nominative"",
+    ""inflection"": ""Plurals""
+  },
+  {
+    ""form"": ""gdy"",
+    ""case"": ""dative"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""opuszczasz"",
+    ""case"": ""nominative"",
+    ""inflection"": ""Plurals""
+  },
+  {
+    ""form"": ""baze"",
+    ""case"": ""dative"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""tylko"",
+    ""case"": ""interrogative"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""wyposażenie"",
+    ""case"": ""Plurals""
+  },
+  {
+    ""form"": ""Chcesz"",
+    ""case"": ""interrogative"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""nawet"",
+    ""case"": ""interrogative"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""cześć"",
+    ""case"": ""nominative"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""Europy"",
+    ""case"": ""dative"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""z"",
+    ""case"": ""prepositional"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""lataniem"",
+    ""case"": ""Plural Inferential"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""z"",
+    ""case"": ""prepositional"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""całym"",
+    ""case"": ""superitive"",
+    ""inflection"": ""Plurals""
+  },
+  {
+    ""form"": ""Twojego"",
+    ""case"": ""possessive"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""sezonie"",
+    ""case"": ""dative"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""prostu"",
+    ""case"": ""interrogative"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""przylatuj"",
+    ""case"": ""Plural Inferential"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""w"",
+    ""case"": ""prepositional"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""lecie"",
+    ""case"": ""Plural Inferential"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""z"",
+    ""case"": ""prepositional"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""cześć"",
+    ""case"": ""Plural Inferential"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""z"",
+    ""case"": ""prepositional"",
+    ""inflection"": ""None""
+  },
+  {
+    ""form"": ""nawet"",
+    ""case"": ""Plural Inferential"",
+    ""inflection"": ""None""
+  }
+]}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+1. Utworzyć formularz w trybie projektu. 2. W oknie nawigacji ustawić się na folderze Sterujący. 3. Kliknąć prawym klawiszem myszy na folderze i wybrać Nowy -> Formularz ( tabela - > kwerenda).|"7. Nowy rok w firmie transportowej 7.1 Wprowadzenie Firma transportowa ""Wielki Transport"" w styczniu 2011 roku rozpoczęła nowy"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": [""człowiek"", ""człowieka"", ""człowiekiem"", ""o człowieku"", ""w sprawie człowieka""]}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {
+""matches"": []
+}"|" {""matches"": []}"
+" {
+  ""matches"": []
+}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": [
+  {
+    ""form"": ""człowiek"",
+    ""case"": ""Małgorzata Niemkiewicz, dyrektorka MOPR w Gdańsku"",
+    ""derived_form"": ""dyrektorka""
+  },
+  {
+    ""form"": ""człowiek"",
+    ""case"": ""- Dzięki Państwa aktywności i chęci podejmowania wyzwań, udaje się kompleksowo wspierać najsłabsze osoby także w najtrudniejszych momentach, z którymi wszyscy musimy się zmierzyć – mówi Małgorzata Niemkiewicz, dyrektorka MOPR w Gdańsku."",
+    ""derived_form"": ""dyrektorka""
+  },
+  {
+    ""form"": ""człowiek"",
+    ""case"": ""Dodajmy, że Dzień Pracownika Socjalnego 21 listopada jest obchodzony na mocy zapisu ustawy o pomocy społecznej, z 29 listopada 1990."",
+    ""derived_form"": ""Dzień""
+  }
+]}"
+" {""matches"": []}"|" {""matches"": [
+    {
+        ""form"": ""człowieka"",
+        ""case"": ""nominative"",
+        ""text"": ""Problem jest w naszej naturze i oczekiwaniach. Zamiast myśleć samodzielnie i walczyć o swoje większość z nas woli przyjąć bierną postawę w stylu „rząd powinien coś z tym zrobić""."",
+        ""position"": 36,
+        ""start"": 36,
+        ""end"": 37
+    },
+    {
+        ""form"": ""człowieka"",
+        ""case"": ""nominative"",
+        ""text"": ""Problem jest w naszej naturze i oczekiwaniach. Zamiast myśleć samodzielnie i walczyć o swoje większość z nas woli przyjąć bierną postawę w stylu „rząd powinien coś z tym zrobić""."",
+        ""position"": 41,
+        ""start"": 41,
+        ""end"": 42
+    },
+    {
+        ""form"": ""człowieka"",
+        ""case"": ""nominative"",
+        ""text"": ""Zamiast myśleć samodzielnie i walczyć o swoje większość z nas woli przyjąć bierną postawę w stylu „rząd powinien coś z tym zrobić""."",
+        ""position"": 35,
+        ""start"": 35,
+        ""end"": 36
+    },
+    {
+        ""form"": ""człowieka"",
+        ""case"": ""nominative"",
+        ""text"": ""Dajcie ludziom chleb i igrzyska, a przestaną się buntować."",
+        ""position"": 30,
+        ""start"": 30,
+        ""end"": 31
+    },
+    {
+        ""form"": ""człowiek"",
+        ""case"": ""nominative"",
+        ""text"": ""W głównej mierze dzieje się tak dlatego, że rządzący ukrywają przed nami wszelkiego rodzaju nakładane daniny jednocześnie zapewniając nam setki tematów zastępczych."",
+        ""position"": 23,
+        ""start"": 23,
+        ""end"": 24
+    },
+    {
+        ""form"": ""człowieka"",
+        ""case"": ""nominative"",
+        ""text"": ""rządzących"",
+        ""position"": 75,
+        ""start"": 75,
+        ""end"": 76
+    },
+    {
+        ""form"": ""człowiek"",
+        ""case"": ""nominative"",
+        ""text"": ""W głównej mierze dzieje się tak dlatego, że rządzący ukrywają przed nami wszelkiego rodzaju nakładane daniny jednocześnie zapewniając nam setki tematów zastępczych."",
+        ""position"": 20,
+        ""start"": 20,
+        ""end"": 21
+    },
+    {
+        ""form"": ""człowiek"",
+        ""case"": ""nominative"",
+        ""text"": ""Dajcie ludziom chleb i igrzyska, a przestaną się buntować."",
+        ""position"": 30,
+        ""start"": 30,
+        ""end"": 31
+    }
+]}"
+" {""matches"": []}"|" {""matches"": [""Do"", ""referendum"", ""poszło"", ""125"", ""tys. "", ""łodzian"", ""to"", ""dane"", ""z"", ""51"", ""komisji"", ""protokołów"", ""pięciu"", ""poses"", ""głosowanie"", ""by"", ""wystarczyłoby"", ""115"", ""tys."", ""głosów""]}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": [
+{
+""form"": ""człowieka"",
+""case"": ""nominative"",
+""text"": ""U nas zawsze najesz się do syta.""
+},
+{
+""form"": ""człowiek"",
+""case"": ""nominative"",
+""text"": ""Przygotowujemy tradycyjne domowe posiłki""
+},
+{
+""form"": ""człowieka"",
+""case"": ""nominative"",
+""text"": ""pizzę.""
+},
+{
+""form"": ""człowiek"",
+""case"": ""nominative"",
+""text"": ""Każdy znajdzie coś dla siebie.""
+},
+{
+""form"": ""człowieka"",
+""case"": ""nominative"",
+""text"": ""Każdego dnia przygotowujemy specjalne danie dnia w atrakcyjnej cenie.""
+},
+{
+""form"": ""człowiek"",
+""case"": ""nominative"",
+""text"": ""Zapraszamy do nas całe rodziny na pyszne obiady.""
+},
+{
+""form"": ""człowieka"",
+""case"": ""nominative"",
+""text"": ""Oferujemy również posiłki na dowóz,""
+},
+{
+""form"": ""człowiek"",
+""case"": ""nominative"",
+""text"": ""oraz organizujemy imprezy okolicznościowe.""
+},
+{
+""form"": ""człowieka"",
+""case"": ""nominative"",
+""text"": ""Jeśli jesteś zainteresowany skontaktuj się z nami!""
+},
+{
+""form"": ""człowiek"",
+""case"": ""nominative"",
+""text"": ""Piątkowska 87/1a,""
+},
+{
+""form"": ""człowieka"",
+""case"": ""nominative"",
+""text"": ""60-648 Poznań.""
+},
+{
+""form"": ""człowiek"",
+""case"": ""nominative"",
+""text"": ""Telefon: <phone>""
+},
+{
+""form"": ""człowiek"",
+""case"": ""nomicative"",
+""text"": ""Mapa dojazdu""
+},
+{
+""form"": ""człowieka"",
+""case"": ""nomicative"",
+""text"": ""Obserwuj nas na:""
+},
+{
+""form"": ""człowiek"",
+""case"": ""nomicative"",
+""text"": ""Gotówka, karta lub szybki przelew""
+},
+{
+""form"": ""człowiek"",
+""case"": ""nomicative"",
+""text"": ""Zamów online""
+},
+{
+""form"": ""człowiek"",
+""case"": ""nomicative"",
+""text"": ""Regulamin | Polityka prywatności | Zgody marketingowe""
+},
+{
+""form"": ""człowiek"",
+""case"": ""nomicative"",
+""text"": ""Zamówienia online""
+},
+{
+""form"": ""człowiek"",
+""case"": ""nomicative"",
+""text"": ""Uruchom zamówienia online w swojej restauracji!""
+}
+]
+};"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": [
+  {
+    ""inflected_form"": ""człowieka""
+  },
+  {
+    ""inflected_form"": ""człowieku""
+  }
+]}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": [{""inflected_form"": ""człowieka"", ""case"": ""acesitive"", ""original_text_location"": 25},
+ {""inflected_form"": ""człowieku"", ""case"": ""ogenitive"", ""original_text_location"": 38}]}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {
+  ""matches"": []
+}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": [
+    {
+        ""text"": ""I dlatego już po raz czwarty mam dla Was zestawienie wszystkich upominków, jakie znalazłem pod choinką."",
+        ""matches"": []
+    },
+    {
+        ""text"": ""To co? Chcecie zobaczyć moje prezenty? :)"",
+        ""matches"": []
+    },
+    {
+        ""text"": ""W sumie to mam tylko dwa posty w Wigilijny poranek i oto jeden z nich! Co my tu mamy..."",
+        ""matches"": []
+    },
+    {
+        ""text"": ""Już się bałem, że Mikołaj o mnie zapomniał, ale na szczęście przypomniał sobie i przyniósł co nieco! Zapraszam Was więc do mojego prezentowego unboxingu! :)"",
+        ""matches"": []
+    },
+    {
+        ""text"": ""Takie rzeczy tylko u Busta! Co prawda miałem go dodać jutro, ale stwierdziłem, że podzielę się nim z Wami już dzisiaj! :)"",
+        ""matches"": []
+    },
+    {
+        ""text"": ""A więc jesteśmy! Prezenty rozpakowane, a ja mam dla Was posta o tym co dostałem od Mikołaja."",
+        ""matches"": []
+    },
+    {
+        ""text"": ""Tym razem też nie mogło zabraknąć prezentów kosmetycznych! Zresztą..."",
+        ""matches"": []
+    },
+    {
+        ""text"": ""No dobrze, to lecimy z tym koksem! Prezenty rozpakowane, więc możemy przejść do tego co dostałem! Zresztą..."",
+        ""matches"": []
+    },
+    {
+        ""text"": ""Od Mikołaja dostaję zawsze skarpetki i słodycze, więc tym razem było podobnie. Oprócz tego dostałem jednak coś jeszcze..."",
+        ""matches"": []
+    },
+    {
+        ""text"": ""Zresztą zaraz sami się o tym przekonacie! Zapraszam Was więc do mojego kolejnego prezentowego unboxingu! :)"",
+        ""matches"": []
+    },
+    {
+        ""text"": ""Kosmetyki to coś co tygryski lubią najbardziej! Co prawda dalej nie mogę w to uwierzyć, ale Mikołaj przyniósł mi w tym roku zestaw startowy Semilac. Zresztą..."",
+        ""matches"": []
+    },
+    {
+        ""text"": ""W sumie to mam tylko dwa posty w Wigilijny poranek i oto jeden z nich! Co my tu mamy..."",
+        ""matches"": []
+    },
+    {
+        ""text"": ""To co? Chcecie zobaczyć moje prezenty? :)"",
+        ""matches"": []
+    },
+    {
+        ""text"": ""Już się bałem, że Mikołaj o mnie zapomniał, ale na szczęście przypomniał sobie i przyniósł co nieco! Zapraszam Was więc do mojego prezentowego unboxingu! :)"",
+        ""matches"": []
+    },
+    {
+        ""text"": ""A więc jesteśmy! Prezenty rozpakowane, a ja mam dla Was posta o tym co dostałem od Mikołaja."",
+        ""matches"": []
+    },
+    {
+        ""text"": ""Od Mikołaja dostaję zawsze skarpetki i słodycze, więc tym razem było podobnie. Oprócz tego dostałem jednak też coś jeszcze..."",
+        ""matches"": []
+    },
+    {
+        ""text"": ""Zresztą zaraz sami się o tym przekonacie! Zapraszam Was więc do mojego kolejnego prezentowego unboxingu! :)"",
+        ""matches"": []
+    },
+    {
+        ""text"": ""Kosmetyki to coś co tygryski lubią najbardziej! Co prawda dalej nie mogę w to uwierzyć, ale Mikołaj przyniósł mi w tym roku zestaw startowy Semilac. Zresztą..."",
+        ""matches"": []
+    },"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": [
+    {
+        ""word"": ""człowiek"",
+        ""inflected_form"": [
+            {
+                ""inflection_type"": ""cased"",
+                ""case"": ""nominative"",
+                ""number"": ""singular"",
+                ""match"": ""Szkoła Podstawowa w Zahutyniu""
+            },
+            {
+                ""inflection_type"": ""cased"",
+                ""case"": ""genitive"",
+                ""match"": ""Szkoły Podstawowej w Zahutyniu""
+            }
+        ]
+    }
+]}"
+" {""matches"": []}"|" {""matches"": [{""inflected_form"": ""człowieka""}, {""inflected_form"": ""człowieku""}, {""inflected_form"": ""człowiekiem""}, {""inflected_form"": ""człowiekami""}, {""inflected_form"": ""człowiekach""}, {""inflected_form"": ""człowiekach""}, {""inflected_form"": ""ludziach""}]}"
+" {
+  ""matches"": []
+}"|" {""matches"": []}
+
+No matches found."
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {
+""matches"": [
+""Luiz"",
+""David Luiz"",
+""Benfica"",
+""40 mln euro"",
+""25 mln euro + Drenthe"",
+""Uniwersalność"",
+""Ramos"",
+""Prawa i środek"",
+""Luiz"",
+""Środek i lewa""
+]
+}"
+" {
+  ""matches"": []
+}"|" {
+    ""matches"": [
+        ""człowiek"",
+        ""ludzie"",
+        ""osoby""
+    ]
+}"
+" {""matches"": []}"|" {""matches"": [
+  {
+    ""form"": ""człowieka"",
+    ""case"": ""dopełniacz""
+  },
+  {
+    ""form"": ""człowieku"",
+    ""case"": ""narzędnik""
+  }
+]}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": [
+    {
+        ""case"": ""Narodowa Wystawa Zwierząt Hodowlanych"",
+        ""inflected_form"": ""Narodowa Wystawa Zwierząt Hodowlanych""
+    },
+    {
+        ""case"": ""bydło rasy mlecznej"",
+        ""inflected_form"": ""Bydło Ras Mlecznych""
+    },
+    {
+        ""case"": ""bydło rasy mięsnej"",
+        ""inflected_form"": ""Bydło Ras Mięsnych""
+    },
+    {
+        ""case"": ""owce"",
+        ""inflected_form"": ""Owce""
+    },
+    {
+        ""case"": ""kozy"",
+        ""inflected_form"": ""Kozy""
+    },
+    {
+        ""case"": ""konce"",
+        ""inflected_form"": ""Konice""
+    },
+    {
+        ""case"": ""kuce szetlandzkie"",
+        ""inflected_form"": ""Kucy Szetlandzkich""
+    },
+    {
+        ""case"": ""drób"",
+        ""inflected_form"": ""Drobiu""
+    },
+    {
+        ""case"": ""zwierzęta futerkowe"",
+        ""inflected_form"": ""Zwierząt Futerkowych""
+    },
+    {
+        ""case"": ""rasy rodzime"",
+        ""inflected_form"": ""Ras Rodzimych""
+    }
+]}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": [
+  ""człowieka"",
+  ""ludziach"",
+  ""przypadku""
+ ]}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": [{""text"": ""O laptopach"", ""type"": ""list""}]}
+
+This text contains mentions of:
+- Laptops
+
+The JSON object represents a list of matches found in the input text. In this case, the only match is the mention of ""laptops""."|" {""matches"": [
+{
+""text"": ""Nazywam się Katarzyna Nowak i jestem studentką trzeciego roku psychologii na Uniwersytecie Warszawskim. Od dziecka interesuję się literaturą, filmem oraz sportem, a w szczególności tenisem ziemnym."",
+""matches"": []
+},
+{
+""text"": ""W mojej ofercie znajdują się meble tapicerowane, stoły rozkładane, narożniki do salonu, krzesła nowoczesne, fotele oraz pufy w bardzo atrakcyjnych cenach. Współpracuję z renomowanymi producentami mebli."",
+""matches"": []
+},
+{
+""text"": ""W procesie kreacji graficznej dla firm i instytucji dążę do tego, aby identyfikacja wizualna była spójna z DNA Twojej marki. W ten sposób logo, papier firmowy czy też opakowania Twoich produktów - wszystkie elementy wizerunku Twojej firmy będą odpowiednio rozpoznawalne i podtrzymywać prestiż marki."",
+""matches"": []
+},
+{
+""text"": ""W moim sklepie internetowym znajdziesz kosmetyki naturalne, produkty zero waste oraz organiczne. Wspieram polskie marki i wszystkie produkty dostępne w ofercie pochodzą z Polski."",
+""matches"": []
+},
+{
+""text"": ""Odnowione meble drewniane to idealny sposób, aby nadać drugie życie starym przedmiotom i zaoszczędzić pieniądze. Oferujemy wysokiej jakości produkty z duszą."",
+""matches"": []
+},
+{
+""text"": ""W naszym sklepie internetowym znajdziesz modne spodnie damskie, sukienki na co dzień i wiele innych elementów garderoby. Oferujemy produkty wysokiej jakości od polskich producentów."",
+""matches"": []
+},
+{
+""text"": ""Od ponad 10 lat organizuję festyny, pikniki, dożynki, bankiety i inne imprezy firmowe. Dzięki moim usługom Twoja firma zyska niepowtarzalną oprawę."",
+""matches"": []
+},
+{
+""text"": ""Witaj na blogu parentingowym! Mój blog to miejsce, w którym poruszam tematykę macierzyństwa i ojcostwa. Znajdziesz tutaj teksty dotyczące zdrowia psychicznego i fizycznego dzieci, radzenia sobie z problemami emocjonalnymi i organizacją codzienności."",
+""matches"": []
+},
+{
+""text"": ""Wybierając lampy w stylu industrialnym do swojego domu lub biura zyskujesz nowoczesne oświetlenie, które pasuje do wielu różnych aranżacji."",
+""matches"": []
+},
+{
+""text"": ""Witaj na moim blogu finansowym! Jako ekspert w dziedzinie finansów chciałbym podzielić się z Tobą swoją wiedzą i doświadczeniem. Znajdziesz tutaj porady dotyczące inwestowania, oszczędzania, planowania emerytalnego i wiele więcej."",
+""matches"": []
+},
+{
+""text"": ""Oferujemy designerskie meble do salonu, jadalni, sypialni oraz biura. Nasze produkty są wykonane z materiałów najwyższej jakości i charakteryzują się nowoczesnym wzornictwem."",
+""matches"": []
+},
+{
+""text"": ""Od ponad 5 lat zajmuję się projektowaniem stron internetowych. Moje usługi obejmują tworzenie responsywnych i estetycznych witryn, które są zoptymalizowane pod kątem SEO."",
+""matches"": []
+},
+{
+""text"": ""W moim sklepie internetowym znajdziesz ubrania dla puszystych kobiet, dostępne w dużych rozmiarach i atrakcyjnych cenach. Oferujemy sukienki na co dzień, do pracy i na specjalne okazje."",
+""matches"": []
+},
+{
+""text"": ""Od 3 lat działam w branży nieruchomości premium. W mojej ofercie znajdują się apartamenty, domy, rezydencje oraz wille z basenami."",
+""matches"": []
+},
+{
+""text"": ""Oferujemy designerskie meble tapicerowane do salonu i jadalni, które charakteryzują się nowoczesnym designem i wysoką jakością wykonania. W naszym sklepie internetowym znajdziesz różne modele kanap, narożników i foteli."",
+""matches"": []
+},
+{
+""text"": ""Chcesz zorganizować niezapomniany wieczór panieński? Zorganizuj imprezę na łodzi! To oryginalny pomysł, który zapewni Ci i Twoim przyjaciółkom mnóstwo atrakcji."",
+""matches"": []
+},
+{
+""text"": ""Chcesz odświeżyć swoje wnętrze? Postaw na meble loftowe! To modne rozwiązanie, które idealnie pasuje do nowoczesnych aranżacji."",
+""matches"": []
+},
+{
+""text"": ""Jeśli szukasz designerskich krzeseł tapicerowanych do swojego domu lub biura, to nasza oferta jest skierowana właśnie do Ciebie. Oferujemy produkty wysokiej jakości."",
+""matches"": []
+},
+{
+""text"": ""Oferta mojej kancelarii prawnej obejmuje m.in. prawo cywilne, gospodarcze, administracyjne i karne. Jako doświadczony adwokat zapewniam indywidualne podejście do każdego klienta."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich krzeseł biurowych, które będą wygodne i stylowe? W naszym sklepie internetowym znajdziesz różne modele, które idealnie pasują do nowoczesnych aranżacji."",
+""matches"": []
+},
+{
+""text"": ""Zapraszamy do zapoznania się z ofertą wynajmu dmuchańców na imprezy firmowe i prywatne. W naszej ofercie znajdują się różne modele, które idealnie pasują do każdego wieku."",
+""matches"": []
+},
+{
+""text"": ""Witaj na moim blogu finansowym! Jestem ekspertem w dziedzinie kredytów hipotecznych i chętnie podzielę się z Tobą swoją wiedzą. Znajdziesz tutaj porady dotyczące wyboru najlepszego kredytu, negocjacji z bankami oraz oszczędzania."",
+""matches"": []
+},
+{
+""text"": ""W naszym sklepie internetowym znajdziesz designerskie meble do jadalni i salonu. Oferujemy produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Chcesz odnowić swoje meble ogrodowe? W naszym sklepie internetowym znajdziesz designerskie stoły i krzesła, które idealnie pasują do każdego stylu."",
+""matches"": []
+},
+{
+""text"": ""Zapraszamy na niezapomniany wieczór panieński w stylu glamour! Zorganizuj imprezę marzeń i baw się do białego rana z Twoimi przyjaciółkami."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli tapicerowanych do salonu i jadalni? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""W mojej ofercie znajdują się designerskie meble do salonu, jadalni i sypialni. Oferuję produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Od lat działam w branży nieruchomości premium. W mojej ofercie znajdują się apartamenty, domy, rezydencje oraz wille z basenami."",
+""matches"": []
+},
+{
+""text"": ""Chcesz odnowić swoje meble biurowe? Zorganizuj imprezę firmową na łodzi i baw się do białego rana z Twoimi współpracownikami! To oryginalny pomysł, który zapewni Ci i Twoim pracownikom mnóstwo atrakcji."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli do salonu? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli do salonu? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Zorganizuj imprezę firmową na łodzi! To oryginalny pomysł, który zapewni Ci i Twoim pracownikom mnóstwo atrakcji."",
+""matches"": []
+},
+{
+""text"": ""W mojej ofercie znajdują się designerskie meble tapicerowane do salonu i jadalni. Oferuję produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Chcesz odnowić swoje meble ogrodowe? Zorganizuj imprezę firmową na łodzi! To oryginalny pomysł, który zapewni Ci i Twoim pracownikom mnóstwo atrakcji."",
+""matches"": []
+},
+{
+""text"": ""Witaj na moim blogu finansowym! Jestem ekspertem w dziedzinie kredytów hipotecznych i chętnie podzielę się z Tobą swoją wiedzą. Znajdziesz tutaj porady dotyczące wyboru najlepszego kredytu, negocjacji z bankami oraz oszczędzania."",
+""matches"": []
+},
+{
+""text"": ""Od lat działam w branży nieruchomości premium. W mojej ofercie znajdują się apartamenty, domy, rezydencje oraz wille z basenami."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli tapicerowanych do salonu i jadalni? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Odnowione meble ogrodowe to doskonały sposób, aby nadać Twojej przestrzeni świeży wygląd! W naszej ofercie znajdziesz designerskie krzesła i stoły, które idealnie pasują do każdego stylu."",
+""matches"": []
+},
+{
+""text"": ""Chcesz odnowić swoje meble biurowe? Zorganizuj imprezę firmową na łodzi! To oryginalny pomysł, który zapewni Ci i Twoim współpracownikom mnóstwo atrakcji."",
+""matches"": []
+},
+{
+""text"": ""W mojej ofercie znajdują się designerskie meble tapicerowane do salonu, jadalni i sypialni. Oferuję produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""W naszej ofercie znajdują się designerskie meble do salonu, jadalni i sypialni. Oferujemy produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Chcesz odnowić swoje meble biurowe? Zorganizuj imprezę firmową na łodzi! To oryginalny pomysł, który zapewni Ci i Twoim współpracownikom mnóstwo atrakcji."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli do salonu? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Zorganizuj imprezę firmową na łodzi! To oryginalny pomysł, który zapewni Ci i Twoim współpracownikom mnóstwo atrakcji."",
+""matches"": []
+},
+{
+""text"": ""Chcesz odnowić swoje meble tapicerowane? Zorganizuj imprezę firmową na łodzi! To oryginalny pomysł, który zapewni Ci i Twoim współpracownikom mnóstwo atrakcji."",
+""matches"": []
+},
+{
+""text"": ""Witaj na moim blogu finansowym! Jestem ekspertem w dziedzinie kredytów hipotecznych i chętnie podzielę się z Tobą swoją wiedzą. Znajdziesz tutaj porady dotyczące wyboru najlepszego kredytu, negocjacji z bankami oraz oszczędzania."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli tapicerowanych do salonu i jadalni? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Chcesz odnowić swoje meble biurowe? Zorganizuj imprezę firmową na łodzi! To oryginalny pomysł, który zapewni Ci i Twoim współpracownikom mnóstwo atrakcji."",
+""matches"": []
+},
+{
+""text"": ""W mojej ofercie znajdują się designerskie meble tapicerowane do salonu, jadalni i sypialni. Oferuję produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli tapicerowanych do salonu i jadalni? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli do salonu? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Chcesz odnowić swoje meble tapicerowane? Zorganizuj imprezę firmową na łodzi! To oryginalny pomysł, który zapewni Ci i Twoim współpracownikom mnóstwo atrakcji."",
+""matches"": []
+},
+{
+""text"": ""Witaj na moim blogu finansowym! Jestem ekspertem w dziedzinie kredytów hipotecznych i chętnie podzielę się z Tobą swoją wiedzą. Znajdziesz tutaj porady dotyczące wyboru najlepszego kredytu, negocjacji z bankami oraz oszczędzania."",
+""matches"": []
+},
+{
+""text"": ""Od lat działam w branży nieruchomości premium. W mojej ofercie znajdują się apartamenty, domy, rezydencje oraz wille z basenami."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli tapicerowanych do salonu i jadalni? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Chcesz odnowić swoje meble biurowe? Zorganizuj imprezę firmową na łodzi! To oryginalny pomysł, który zapewni Ci i Twoim współpracownikom mnóstwo atrakcji."",
+""matches"": []
+},
+{
+""text"": ""W mojej ofercie znajdują się designerskie meble tapicerowane do salonu, jadalni i sypialni. Oferuję produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli tapicerowanych do salonu? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Chcesz odnowić swoje meble biurowe? Zorganizuj imprezę firmową na łodzi! To oryginalny pomysł, który zapewni Ci i Twoim współpracownikom mnóstwo atrakcji."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli do salonu? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""W mojej ofercie znajdują się designerskie meble tapicerowane do salonu, jadalni i sypialni. Oferuję produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli tapicerowanych do salonu? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Chcesz odnowić swoje meble biurowe? Zorganizuj imprezę firmową na łodzi! To oryginalny pomysł, który zapewni Ci i Twoim współpracownikom mnóstwo atrakcji."",
+""matches"": []
+},
+{
+""text"": ""Witaj na moim blogu finansowym! Jestem ekspertem w dziedzinie kredytów hipotecznych i chętnie podzielę się z Tobą swoją wiedzą. Znajdziesz tutaj porady dotyczące wyboru najlepszego kredytu, negocjacji z bankami oraz oszczędzania."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli tapicerowanych do salonu i jadalni? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Chcesz odnowić swoje meble biurowe? Zorganizuj imprezę firmową na łodzi! To oryginalny pomysł, który zapewni Ci i Twoim współpracownikom mnóstwo atrakcji."",
+""matches"": []
+},
+{
+""text"": ""W mojej ofercie znajdują się designerskie meble tapicerowane do salonu, jadalni i sypialni. Oferuję produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli tapicerowanych do salonu? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Chcesz odnowić swoje meble biurowe? Zorganizuj imprezę firmową na łodzi! To oryginalny pomysł, który zapewni Ci i Twoim współpracownikom mnóstwo atrakcji."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli do salonu? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""W mojej ofercie znajdują się designerskie meble tapicerowane do salonu, jadalni i sypialni. Oferuję produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli tapicerowanych do salonu? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Chcesz odnowić swoje meble biurowe? Zorganizuj imprezę firmową na łodzi! To oryginalny pomysł, który zapewni Ci i Twoim współpracownikom mnóstwo atrakcji."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli tapicerowanych do salonu? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Chcesz odnowić swoje meble biurowe? Zorganizuj imprezę firmową na łodzi! To oryginalny pomysł, który zapewni Ci i Twoim współpracownikom mnóstwo atrakcji."",
+""matches"": []
+},
+{
+""text"": ""W mojej ofercie znajdują się designerskie meble tapicerowane do salonu, jadalni i sypialni. Oferuję produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Poszukujesz designerskich mebli tapicerowanych do salonu? W naszej ofercie znajdziesz produkty wykonane z wysokiej jakości materiałów i charakteryzujące się nowoczesnym designem."",
+""matches"": []
+},
+{
+""text"": ""Chcesz odnowić swoje meble biurowe? Zorganizuj imprez"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": [
+    {
+        ""form"": ""śpiewanie"",
+        ""case"": ""nominative"",
+        ""original_word"": ""człowiek""
+    },
+    {
+        ""form"": ""śpiewanie"",
+        ""case"": ""accusative"",
+        ""original_word"": ""człowieka""
+    }
+]}"
+" {""matches"": []}"|" {""matches"": []}"
+" {
+  ""matches"": [
+    {
+      ""location"": ""Polsce"",
+      ""text"": ""Pracownicy i związkowcy apelują o zawieszenie zakazu handlu w niedziele na czas stanu zagrożenia epidemicznego oraz w okresie 180 dni po jego odwołaniu. Chcą też, by incydentalnie zezwolić na handel 27 grudnia br.""
+    }
+  ]
+}"|" {
+  ""matches"": [
+    {
+      ""word"": ""człowiek"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""człowieka"",
+          ""człowiecze""
+        ]
+      }
+    },
+    {
+      ""word"": ""pracodawcy"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""pracodawcę"",
+          ""pracodawcom""
+        ]
+      }
+    },
+    {
+      ""word"": ""związków"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""związkowcom""
+        ]
+      }
+    },
+    {
+      ""word"": ""zawieszeniu"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""zawieszeniu""
+        ]
+      }
+    },
+    {
+      ""word"": ""decyzji"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""decyzji""
+        ]
+      }
+    },
+    {
+      ""word"": ""pracodawcom"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""pracodawcom""
+        ]
+      }
+    },
+    {
+      ""word"": ""zachętą"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""zachętą""
+        ]
+      }
+    },
+    {
+      ""word"": ""pandemii"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""pandemii""
+        ]
+      }
+    },
+    {
+      ""word"": ""dezercji"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""dezercji""
+        ]
+      }
+    },
+    {
+      ""word"": ""niedzieli"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""niedzieli""
+        ]
+      }
+    },
+    {
+      ""word"": ""zakupy"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""zakupów""
+        ]
+      }
+    },
+    {
+      ""word"": ""świąt"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""świąt""
+        ]
+      }
+    },
+    {
+      ""word"": ""niedzieli"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""niedzieli""
+        ]
+      }
+    },
+    {
+      ""word"": ""decyzjami"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""decyzjami""
+        ]
+      }
+    },
+    {
+      ""word"": ""wizerunek"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""wizerunku""
+        ]
+      }
+    },
+    {
+      ""word"": ""dezaprobata"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""dezaprobata""
+        ]
+      }
+    },
+    {
+      ""word"": ""postulatów"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""postulatach""
+        ]
+      }
+    },
+    {
+      ""word"": ""dezorganizacji"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""dezorganizacji""
+        ]
+      }
+    },
+    {
+      ""word"": ""reżimu"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""reżimie""
+        ]
+      }
+    },
+    {
+      ""word"": ""prognozach"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""prognozę""
+        ]
+      }
+    },
+    {
+      ""word"": ""izolacji"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""izolacjach""
+        ]
+      }
+    },
+    {
+      ""word"": ""zlecanej"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""zlecone""
+        ]
+      }
+    },
+    {
+      ""word"": ""przydatności"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""przydatność""
+        ]
+      }
+    },
+    {
+      ""word"": ""zakupy"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""zakupom""
+        ]
+      }
+    },
+    {
+      ""word"": ""niedzielnego"",
+      ""inflectionForm"": {
+        ""case"": ""nominative"",
+        ""derivedForm"": [
+          ""niedzielnego""
+        ]
+      }
+    }
+  ]
+}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": [
+    ""człowiek"",
+    ""człowieka"",
+    ""człowieku"",
+    ""o człowieku"",
+    ""dla człowieka""
+]}"
+" {""matches"": []}"|" {""matches"": []}"
+ Yes|" I have translated the text for you, but I noticed some errors in grammar and vocabulary. Here's the corrected version:
+
+Title: Geo-System Wentilation System
+Subtitle: Innovative Solution to Improve Indoor Air Quality
+
+Introduction:
+The Geo-System Wentilation System is an advanced wentilation system designed to improve indoor air quality and provide a comfortable environment for occupants. This system utilizes the latest technology to ensure optimal comfort and energy efficiency.
+
+Key Components:
+1. Geo-System GWC ( Ground Warm Water Change ) System:
+The Geo-System GWC is a plytic ground-source heat pump that extracts heat from the soil to provide warmth and cooling during summer months. This system is highly efficient, providing up to 95% of the necessary heating and cooling for the building.
+2. MISTRAL MAX:
+MISTRAL MAX is a multi-functional unit containing a heat pump, a cold plate heat exchanger, and a ventilation system. It is designed to work seamlessly with the Geo-System GWC, providing controlled airflow and optimal temperature for the building.
+3. Rozdzielaczowy System Kanałów Dystrybucji Powietrza:
+The rozdzielaczowy system of duct distribution allows for precise control of airflow throughout the building. This ensures that each room receives the appropriate amount of fresh, filtered air.
+
+Benefits:
+1. Energy Efficiency:
+By utilizing the Geo-System GWC and MISTRAL MAX, occupants can enjoy a comfortable indoor environment with minimal energy consumption. The system's efficiency reduces the need for additional heating and cooling sources, resulting in significant cost savings.
+2. Improved Indoor Air Quality:
+The Geo-System Wentilation System ensures that air quality remains optimal throughout the building. By continuously removing carbon dioxide and replenishing with fresh, clean air, occupants can breathe easily and maintain good health.
+3. Comfortable Environment:
+With precise control of temperature and humidity, the Geo-System Wentilation System creates a comfortable environment that meets individual needs. This ensures that all residents can enjoy a peaceful and relaxing atmosphere indoors.
+
+Conclusion:
+The Geo-System Wentilation System is an ideal solution for those seeking to improve indoor air quality and achieve energy efficiency in their homes. By utilizing the latest technology, this system provides unparalleled comfort and convenience for occupants."
+" {""matches"": []}"|" {""matches"": [
+{
+""form"": ""Mianownik"",
+""inflectedForm"": ""człowieka""
+},
+{
+""form"": ""Dopełniacz"",
+""inflectedForm"": ""człowieka""
+},
+{
+""form"": ""Celownik"",
+""inflectedForm"": ""człowiekowi""
+},
+{
+""form"": ""Biernik"",
+""inflectedForm"": ""człowieka""
+},
+{
+""form"": ""Nominatyw"",
+""inflectedForm"": ""człowiek""
+}]}"
+" {
+""matches"": [
+{
+""text"": ""Koncert Charytatywny dla Stowarzyszenia Terapii Przez Sztukę \""Katarsis\"""",
+""length"": 34
+}],
+""total_length"": 34,
+""type"": ""matches""
+}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": [
+    ""człowiek""
+]}"
+" {
+  ""matches"": []
+}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}"
+" {
+  ""matches"": [
+  {
+   ""phone_number"": ""5009786"",
+   ""format"": ""+48 5<phone>O""
+  },
+   {
+    ""phone_number"": ""+48 61 29 31 789"",
+    ""format"": ""-537-65-78-9""
+  },
+   {
+    ""phone_number"": ""5009785"",
+    ""format"": ""+48 5<phone>O""
+  },
+   {
+    ""phone_number"": ""5009772"",
+    ""format"": ""+48 5<phone>673 O""
+  }
+ ]"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": []}
+
+The given text does not contain the Polish noun ""człowiek"" in any inflected form."
+" {""matches"": []}"|" {""matches"": []}"
+" {""matches"": []}"|" {""matches"": [
+    {
+        ""form"": ""człowieka"",
+        ""case"": ""Mianownik"",
+        ""text"": ""Aneta na oddziale położniczym!""
+    },
+    {
+        ""form"": ""człowieka"",
+        ""case"": ""Dopełniacz"",
+        ""text"": ""Aneta na oddziale położniczym!""
+    },
+    {
+        ""form"": ""człowiekach"",
+        ""case"": ""Nominative plural"",
+        ""text"": """"
+    },
+    {
+        ""form"": ""człowieka"",
+        ""case"": ""Celownik"",
+        ""text"": ""Aneta na oddziale położniczym!""
+    },
+    {
+        ""form"": ""o człowieku"",
+        ""case"": ""Nominative dative"",
+        ""text"": """"
+    }
+]}"

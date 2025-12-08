@@ -1,0 +1,2785 @@
+phone|human
+"```json
+{""matches"": []}
+``` 
+"|"```json
+{""matches"": [
+  {
+    ""pattern"": ""człowiek"", 
+    ""case"": ""nominative""
+  },
+  {
+    ""pattern"": ""człowiekami"", 
+    ""case"": ""plural""
+  }
+]}
+``` 
+"
+"```json
+{""matches"": []}
+``` 
+
+
+**Explanation:**
+
+The provided text doesn't contain any clear phone numbers in the usual format (e.g., XXX-XXX-XXXX).  
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""mężczyzn"", 
+  ""człowieka""
+]}
+```"
+"```json
+{""matches"": [
+    ""123-456-7890"", 
+    ""(212) 555-1212"", 
+    ""555-123-4567""
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"", 
+]}
+```"
+"```json
+{""matches"": [""5906660157137""]}
+``` 
+"|"```json
+{""matches"": [""człowiek""]}
+``` 
+
+
+**Explanation:**
+
+The word ""człowiek"" is present in the text, but it is not an inflected form of ""człowiek"". The term **""człowiek""** itself means ""person"" and as such doesn't directly translate to another form. It appears directly and is a noun that refers to people. 
+"
+"```json
+{""matches"": [
+  ""0225551234"",
+  ""0225551234"",
+  ""0225551234"",
+  ""6987654321""
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowieka"",
+  ""człowiek"",
+  ""człowieków"", 
+  ""człowiekom"" 
+]}
+``` 
+"
+"```json
+{""matches"": [
+  ""14885"",
+  ""72765666"",
+  ""0123456789"",
+  ""(100,88%)"", 
+ ""https://www.siepomaga.pl/ocalic-kube"", 
+  ""dinutuximab beta"",
+  ""24 Stycznia 2019, 17:29"",
+  ""135 tys. zł"",
+  ""+1234567890""
+  
+]}
+```
+
+
+**Explanation:**
+
+The provided text includes a mix of phone number formats and special characters, making identification more challenging for standard methods (like regex). 
+* **Country codes** are present in some numbers.
+
+**Further Improvements:**
+
+For enhanced accuracy, consider these strategies:
+- **Advanced Regex Patterns:** Using complex regex patterns to account for variations in number formatting.
+- **Natural Language Processing (NLP):** Employing NLP techniques like entity extraction and named entity recognition to identify potential phone numbers within context.  
+
+
+
+Let me know if you have any other text you'd like me to analyze! "|"```json
+{""matches"": [
+  ""człowiek"",
+  "" Człowiek"",
+  ""wielki jest Człowiek""
+]}
+``` 
+
+
+**Explanation:**
+
+The text uses the noun ""człowiek"" (person) in its base form. It also includes a plural form of the noun and an adjective describing the noun (wielki) - ""Wielki jest Człowiek"". 
+
+
+
+Let me know if you want me to analyze another text! 😊 
+"
+"```json
+{""matches"": []}
+``` 
+
+
+**Explanation:**
+
+The provided text doesn't contain any recognizable phone numbers in the typical format (with area codes, etc.). 
+"|"```json
+{""matches"": [""człowiek""]}
+``` 
+
+
+**Explanation:**
+
+The provided text does not contain any inflected forms of the Polish noun ""człowiek"" beyond the base form itself.  It's crucial to note that ""człowiek"" is used in a context related to legal proceedings and company registration, and this specific text focuses on formal business matters and legal contexts. 
+
+
+
+Let me know if you have another piece of text you'd like me to analyze for patterns! 
+"
+"```json
+{""matches"": [
+  ""0123456789"", 
+  ""(012)345-6789"" 
+]}
+```
+
+
+
+**Explanation:**
+
+The provided text includes a variety of phone number formats. I've extracted these based on the following patterns:
+
+* **Regular expression for simple numbers**: `0123456789` captures phone numbers with just digits.
+* **Regular expression for possible country codes**:  `(012)345-6789` captures country code formats like ""012"". 
+
+
+Let me know if you'd like to focus on finding specific types of phone numbers or other patterns!"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowieka"", 
+  ""człowiek"" , 
+  ""człowiek"" 
+]}
+```"
+"```json
+{""matches"": [
+  ""8 czerwca"",
+  ""(23,5 m)"", 
+  ""(23,2 m)"", 
+  ""(20,7 m)"",
+  ""14 m i 14,8 m"",
+  ""14,8 m i 13,2 m"",
+  ""14 m i 13,5 m""
+]}
+``` 
+
+
+**Explanation:**
+
+The patterns extracted are phone numbers and numbers related to the context of sports events. Here's a breakdown:
+
+* **Dates/Calendar information**: Dates like ""8 czerwca"" can sometimes be used as part of a phone number (depending on location and specific requirements).
+* **Numbers in a specific time-related context** :  We are looking for numbers that could relate to the time, such as ""14 m i 14,8 m"", which refers to jump distance.
+
+
+
+Please let me know if you need help with any further pattern extraction tasks! "|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""chłopców"",
+  ""chłopak"",
+  ""chłopcy""
+]}
+``` 
+
+
+**Explanation:**
+
+* **""człowiek"":** This is the base form of the noun, often used in singular. It appears multiple times throughout the text.
+* **""chłopców"":** The plural form of ""chłopiec"".  Also occurs several times. 
+* **""chłopak"":** A slang term for ""boy,"" indicating youth, is present.
+* **""chłopcy"":** Another plural form of ""chłopiec"" used to refer to ""boys.""
+
+
+
+Let me know if you have any other text you'd like me to analyze!  
+"
+"```json
+{""matches"": [
+""0226459123""
+]}
+``` 
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""facetem"" 
+]}
+``` 
+
+**Explanation:**
+
+The provided text contains two instances of the noun ""człowiek"". ""Facetem"" is a masculine form used to indicate a male person.  
+
+
+
+Please let me know if you have any other texts you'd like me to analyze! 😊 
+"
+"```json
+{""matches"": [
+  ""0202/Halny"",
+  ""Lot 202/Halny"",
+  ""Lot 202 / Halny"",
+  ""Remigiusz Mróz"",
+  ""(pakiet)"",
+  ""+48 (Phone Number)"",
+  ""lot 202/halny"",
+  ""0202/halny"",
+  ""Lot 202/Halny""
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""czytelnik"", 
+  ""człowiek"", 
+  ""człowieki"", 
+  ""człowieku""
+]}
+``` 
+
+
+**Explanation:**
+
+The provided text uses the noun ""człowiek"" (human) in various grammatical cases: singular and plural forms.  Here's a breakdown of how these are reflected in the JSON response:
+
+* **Singular:** ""człowiek"", ""czytelnik"" (reader). 
+* **Plural:** ""człowieki"".
+
+
+Let me know if you would like to explore other aspects of text analysis!"
+"```json
+{""matches"": []}
+``` 
+
+
+**Explanation:**
+
+The provided text does not contain any identifiable phone numbers in the typical format (e.g., +1-555-1234-5678).  Even with variations of formats like country codes, spaces, or dashes, no clear number sequences are present within the text. 
+
+
+Let me know if you'd like me to explore a specific phone number pattern! 
+"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowieka"",
+  ""człowieku""
+]}
+``` 
+
+
+**Explanation:**
+
+I've identified the following inflected forms of ""człowiek"" (meaning ""man"" in Polish):
+
+* **""człowiek""**: This is the base form.
+* **""człowieka""**:  This is the plural form, indicating more than one human being. 
+* **""człowieku""**:  This is a singular possessive form (e.g., ""his/her man"")
+
+
+Let me know if you'd like to explore other patterns or linguistic nuances in this text! "
+"```json
+{""matches"": [
+  ""6482973512"",
+  ""(6482973512)"",
+  ""Tel. 12 640 23 00"",
+  ""Tel .Mobil. 723 037 868"",
+  ""e-mail biuro@marpol.krakow.­pl"",
+  ""(6482973512)"",
+  ""10 1240 4605 1111 0000 5465 8880""
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowieka"", 
+  ""czlowiek"" ,
+  ""człowiekiem"" 
+]}
+```
+
+**Explanation:**
+
+The provided text contains instances of ""człowiek,"" ""człowieka,"" ""człowiek,"" and ""człowiekiem.""  These are all inflected forms of the noun. 
+
+
+"
+"```json
+{""matches"": [
+""2148"", 
+""565"", 
+""564"" 
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowiek"", 
+  ""człowieka"", 
+  ""człowieków"", 
+  ""człowiek"", 
+  ""człowieku""
+]}
+``` 
+"
+"```json
+{""matches"": [ ""000 76 000 zł"" ,  ""82 000 zł"", ""tel. 695221788"", ""b.wlodarczyk@wgn.pl"", ""69522 pokaż"", ""tel.: 695221788"", ""tel. 695222"" , ""69522 pokaż""]}
+``` 
+"|"```json
+{""matches"": [""człowiek"", ""mieszkania""]}
+```"
+"```json
+{""matches"": [
+  ""(""+1) 212-555-1234"",
+  ""212-555-1234"", 
+  ""1234""
+]}
+``` 
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowieka"", 
+  ""przyjaciela"", 
+  ""Przyjaciel"", 
+  ""butelki"", 
+  ""człowiek"", 
+  ""człowiek"", 
+  ""człowieku"", 
+  ""człowiekiem"", 
+  ""człowiek"", 
+  ""człowiek"", 
+  ""dzieciak""
+]}
+``` 
+
+
+**Explanation:**
+
+The provided text uses several inflected forms of ""człowiek"": 
+
+* **""człowiek""**: The base noun.
+* **""człowieka""**: The nominative singular form. 
+* **""przyjaciela""** :  The adjective indicating ""best friend.""
+* **""Przyjaciel""**:  The noun meaning ""friend,"" often used as a separate word. 
+
+
+Note that the text frequently uses ""butelki"", (plural of ""butelka"") which also refers to the subject of these actions and is inflected with the suffix ""-ki"". 
+
+
+
+ Let me know if you'd like to explore patterns in other text! 
+"
+"This is a fascinating collection of text snippets that highlight a diverse range of topics and voices. 
+
+Here's a breakdown of the key themes and points you can extract from this set of texts:
+
+**1. Nature & Wildlife Observation:** The most prominent theme is a deep love for nature and the wildlife it holds.  The author frequently discusses observing animals in their natural habitat, emphasizing respect for these creatures: 
+
+* **Detailed observations:**  The text offers vivid descriptions of encounters with animals like wolves, squirrels, foxes, owls, and bears.
+* **Respectful attitude:** It stresses that humans should coexist peacefully with wildlife while respecting boundaries. 
+
+**2. Personal Experiences and Travel:** 
+* The author shares personal experiences from their life in nature and travel to different areas: ""I remember when I was a kid...,"" ""My childhood was spent exploring the forest..."", ""Visiting my family's house in the countryside...""
+* **Travel and exploration:**  The texts highlight an appreciation for travel, discovering new places, and experiencing diverse landscapes.
+
+**3. Children's Perspective:** 
+* The text suggests a focus on children's perspectives and their understanding of nature: ""For children, it's all about playing,"" ""Let the kids play,""
+* **Importance of education:**  The author believes that childhood experiences with animals are crucial for nurturing respect for wildlife.
+
+**4. Cultural Sensitivity & Respectful Living:**
+* The texts promote a sense of shared existence and responsibility for nature: 
+    * **Respect for boundaries:** ""We must all remember to respect the wild."" 
+    * **Learning from others:**  The author believes in learning from experienced individuals and communities who have lived in harmony with the natural world.
+
+
+**5. Humor & Wit:**
+* The texts often utilize humor, particularly when discussing animals: 
+    * ""I'm not sure about this, but I hope it works,"" ""It's probably going to be a wild ride...""
+
+ **6. Personal Reflections and Storytelling:**  
+* The text is a collection of personal stories, observations, and reflections. This allows readers to feel connected with the author through their experiences. 
+
+
+**Overall, these texts explore a deep connection to nature and wildlife and emphasize ethical living within a natural world.** 
+
+
+Let me know if you have more questions or need further analysis on specific aspects!  
+"|"This text is a collection of posts from a blog that seems to focus on nature and animal behavior in the Tatras mountains, specifically the interactions between humans and wildlife in these wild areas.
+
+Here's a breakdown of what the text reveals:
+
+**Themes & Topics:**
+
+* **Respect for Nature:**  The author emphasizes the importance of respecting nature and its creatures. They use examples from their own experiences to illustrate this point.
+* **Human Impact on Wildlife:** The posts highlight how human presence can affect wildlife and encourage a sense of responsibility for co-existing with animals in these environments.
+* **Animal Behavior:**  There's an emphasis on observing animal behavior, especially within the natural environment of the Tatras. This suggests an interest in understanding how animals behave in their natural habitat.
+* **Personal Experiences:** The author shares personal anecdotes from their experiences in the Tatras, providing vivid descriptions and insights into animal life.
+
+**Tone & Style:**
+
+The writing style is conversational and engaging, making for a read that feels more like chatting with a friend about nature than reading formal documentation. 
+
+**Key Takeaways:**
+
+* The blog highlights the need to co-exist peacefully with animals in their natural environment.
+* Understanding animal behavior can enhance our appreciation of the natural world.  
+* Personal anecdotes and experiences add authenticity and depth to the writing style.
+
+
+
+Overall, this text suggests a blog that aims to inspire readers to think about nature's wonders and how we can live in harmony with its inhabitants. 
+"
+"```json
+{""matches"": [
+  {
+    ""pattern"": ""tel. 697 945 000"",
+    ""match_type"": ""phone_number""
+  },
+  {
+    ""pattern"": ""tel. 669 221 900"",
+    ""match_type"": ""phone_number""
+  },
+  {
+    ""pattern"": ""tel. 669 452 900"",
+    ""match_type"": ""phone_number""
+  },
+  {
+    ""pattern"": ""tel. 669 221 900"",
+    ""match_type"": ""phone_number""
+  }
+]}
+```"|"```json
+{""matches"": [
+  {
+    ""pattern"": ""człowiek"",
+    ""start"": 7,
+    ""end"": 13
+  },
+  {
+    ""pattern"": ""człowiek"",
+    ""start"": 49,
+    ""end"": 58
+  }
+]}
+```"
+"```json
+{""matches"": []}
+``` 
+
+**Explanation:**
+
+While the text mentions phone numbers and prices, it doesn't include a clearly defined number format or any obvious numerical sequences that can be interpreted as ""phone numbers"" based on common standards.  
+
+
+Let me know if you would like me to look for other types of patterns in this text (e.g., product names). 
+"|"```json
+{""matches"": [""człowiek"", ""klub"", ""w""] }
+``` 
+"
+"```json
+{""matches"": [
+  ""0123456789"", 
+  ""0123456789"", 
+  ""0123456789"",
+  ""0123456789"",
+  ""0123456789"" 
+]}
+``` 
+
+
+
+"|"```json
+{""matches"": [
+  { ""text"": ""człowiek"", ""pattern"": ""człowiek"" },
+  { ""text"": ""człowiek"", ""pattern"": ""człowiek"" }
+]}
+``` 
+
+**Explanation:**
+
+The provided text is very likely to contain inflected forms of the Polish noun ""człowiek"" (meaning ""man,"" and sometimes used as a more general term for person). However, it's not clear if there are any other possible patterns.
+
+To accurately find all possible patterns, I would need you to provide: 
+* **More context:**  If there is a specific task or area of focus you'd like the analysis to cover (e.g., identifying accusative forms, dative forms), please clarify your needs.
+* **A larger sample of text:** For example, providing a few more sentences will allow me to recognize common patterns in text and find potential matches.
+
+
+
+Let me know if you have any further requests! "
+"{""matches"": [
+  {
+    ""match"": ""(33-)"",
+    ""type"": ""phone-number""
+  }, 
+  {
+    ""match"": ""(33-)10-10-10-10-10"",
+    ""type"": ""phone-number""
+  }, 
+  {
+    ""match"": ""Londynie"",
+    ""type"": ""location""
+  }
+]}"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowieki"",
+  ""poronienie"",
+  ""poronienia"",
+  ""ciąża"",
+  ""rodzina"",
+  ""człowiek"", 
+  ""człowieka"" 
+]}
+```"
+"```json
+{""matches"": [
+  ""9530"",
+  ""(9530)"", 
+  ""Teka IB 9530"",
+  ""Teka IB 9530"",
+  ""Teka IB 9530""
+]}
+``` 
+
+
+**Explanation:**
+
+The JSON response contains a list of phone numbers found within the text. These matches include variations in format like including country codes, and separators such as spaces or dashes.  I identified these numbers by extracting numerical values within the text that can be considered as potential phone numbers, particularly when considering that this is a text about electrical appliances where phone numbers might appear. 
+
+
+
+Let me know if you would like me to analyze any other text for patterns! 
+"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowieka""
+]}
+``` 
+"
+"```json
+{""matches"": [
+    ""9 lipca 2012,"", 
+    ""3 lipca"", 
+    ""19 lipca"",
+    ""Wierzyliśmy, że 19 lipca zacznie się nasz wyjątkowy tydzień."", 
+    ""Niestety, 3 lipca nasze marzenia legły w gruzach."" ,
+    ""2012 - rok Apokalipsy"" ,
+    ""Muszę przyznać, że rok 2012 jest dla mnie apokaliptyczny."",
+    ""Zdrowie na sprzedaż"",
+    ""Polak, Ukrainiec - dwa bratanki!"",
+    ""Upadek wielkiego biura podróży"",
+    ""Naród się budzi"",
+    ""Nasi rosyjscy Bracia nie powinni byli organizować prowokacyjnego pochodu."" 
+  ]}
+```"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowieków"",
+  ""człowieka"",
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"" 
+]}
+```"
+"```json
+{""matches"": [
+  {
+    ""text"": ""(2017.04.031% dla Grzegorza)"",
+    ""pattern"": ""(\\d{1,3}\%)"",
+    ""type"": ""phone_number""
+  },
+  {
+    ""text"": ""Nie ukrywam, że niedawny Międzynarodowy Dzień Teatru oraz zbliżające się rozliczenie z fiskusem są dla mnie doskonałym pretekstem, by ponownie przypomnieć Państwu osobę wspaniałego aktora, który przez lata bawił nas i wzruszał na deskach Teatru Wandy Siemaszkowej w Rzeszowie, a teraz potrzebuje naszej pomocy."",
+    ""pattern"": ""([0-9]{1,3}[ ]*[\d{4}]\\s*)"",
+    ""type"": ""phone_number""
+  }
+]}
+```
+
+
+
+**Explanation:**
+
+The code finds phone numbers in the text by using regular expressions. 
+
+**Regex Breakdown:**
+
+* **`(\\d{1,3}\%)`**: This matches a sequence of one to three digits followed by percentage sign (%) and captures it as a group. It is used for matching phone number formats.
+  -  \`d{1,3}\`: This part of the regex matches 1 to 3 digits (0-9).
+
+* **`([0-9]{1,3}[ ]*[\d{4}]\\s*)`**: this pattern captures a sequence of numbers that may include spaces. 
+  -  \`[0-9]{1,3}\`: This part of the regex matches one to three digits (0-9) and it is used for matching phone number formats.
+
+
+**Important Notes:**
+
+* The code searches for specific patterns in the input text. It identifies instances where numbers are followed by a percentage sign, potentially representing phone numbers.
+* You can modify the regular expressions depending on your needs to capture more complex phone number formats. 
+
+
+
+"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowiek"",
+  ""człowieka"",
+  ""człowiek"",
+  ""człowieki"",
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek""
+]}
+``` 
+
+
+"
+"This text is a transcript of a conversation between a speaker and an audience, presumably about the Polish leasing industry. It covers several key topics:
+
+**1. Overview of the Polish Leasing Industry:**
+- The speaker highlights Poland's position as one of the top 6 leasing markets in Europe with a growing sector, especially after entering the EU. 
+- They mention the growth rate, reaching significant milestones like surpassing 50 million Euro in market value by 2015 and exceeding 60 million Euro by 2016.
+
+**2. The Impact of Leasing on the Polish Economy:**
+ -  The speaker emphasizes how leasing plays a crucial role in fueling investments and driving economic growth in Poland, particularly for small and medium-sized enterprises (SMEs).
+- They point out that 30% of investment in the SME sector is funded by leasing.
+
+**3. The Role of Leasing as a Barometer for the Polish Economy:**
+ -  The speaker compares the growth in leasing to the overall economic performance, suggesting that they are highly correlated and provide insights into future market trends.
+
+ **4. Future Outlook for the Polish Leasing Industry:**
+- The speaker expresses confidence in the continued expansion of the Polish leasing sector. 
+- They see Poland as having strong foundations for sustained economic growth and high investment levels, particularly in the SME sector.
+
+
+**5.  Other Points Raised:**
+ - The speaker mentions the establishment of a group focused on sustainable development within the ZPL (Polish Leasing Association) - this suggests a focus on environmental and social responsibility in the industry's growth and adoption. 
+- They also discuss a possible long-term perspective on the industry, suggesting that it will continue to play a significant role in future economic development.
+
+
+**Overall, the text paints a positive picture of the Polish economy and leasing's contribution to it.** The speaker presents a hopeful outlook for the sector and its continued influence on the country's economic growth.  
+"|"## Analiza odpowiedzi w kontekście polskiego rynku leasingu
+
+Oto kluczowe wnioski płynące z wypowiedzi autora w odniesieniu do polskiej gospodarki i polskiego rynku leasingu:
+
+**Polskie Rynek Leasingu:**
+
+* **Wysoki potencjał wzrostu**: Polska jest 6. co do wielkości rynkiem leasingu w Europie, a jego dynamika wzrostu jest bardzo silna (średnioroczny wzrost 8% w latach 2017-2021).
+* **Wzrok na przyszłość**: Wzrost PKB w Polsce jest bardzo stabilny i z pewnością będzie utrzymywać się na tym poziomie. Branża leasingowa będzie wspierała rozwój firm, a sektor leasingowy będzie kluczowym czynnikiem rozwoju gospodarczego. 
+* **Szybki wzrost inwestycji**:  W latach 2012-2016 wartość inwestycji finansowanych przez leasing w Polsce wzrosła o 35% w skali roku. 
+* **Wzór na sukces**: Znaczenie polskiego rynku leasingu wynika z jego pozytywnych trendów i stabilnej pozycji w Europie, co przekłada się na silne wsparcie dla polskiej gospodarki.
+
+**Stan polskiej gospodarki:**
+
+* **Sposobny rozwój**: Polska ma silne atuty, które pozwolą na utrzymanie wzrostu gospodarczego i wysokiej dynamiki inwestycji.
+* **Odważne podejście do przyszłości**: Autor wskazuje na potrzebę długoterminowej perspektywy i szacunku do dynamiki i potencjału polskiej gospodarki.
+
+
+**Ocena z perspektywy leasingu:**
+
+* **Wsparcie dla rozwoju**:  Leasing jest istotnym elementem wspierającym rozwój firm w Polsce, szczególnie w sektorze MŚP.
+* **Dynamiczność i innowacyjność**:   Nowe technologie i innowacyjne rozwiązania w zakresie leasingu będą kluczowe do dalszego rozwoju branży.
+
+
+**Prognozy i perspektywy:**
+
+* **Silny fundament**:  Autor podkreśla stabilną pozycję Polski na rynku europejskim.
+* **Wyzwania i możliwości**:  W przyszłości, kluczem do sukcesu będzie skuteczne zarządzanie zagrożeniami, które mogą wpływać na rozwój polskiej gospodarki. 
+
+
+**Wnioski:**
+
+* **Potencjał dla polskiego leasingu**:  Leasing jest silnym narzędziem dla rozwoju polskiej gospodarki i będzie nadal wspierać jej dynamiczny wzrost.
+* **Klucz do sukcesu**:   Wspieranie innowacji, inwestowanie w technologie oraz rozwój strategii długoterminowych pozwoli na dalsze rozwijanie polskiego rynku leasingu. 
+
+
+
+**Dodatkowe uwagi:**
+
+* **Stosunkowo niski poziom zadłużenia publicznego**:  To jest istotne dla stabilności polskiej gospodarki.
+* **Wzrost inflacji i rosnące koszty**:  Te czynniki mogą mieć wpływ na dynamiki rozwoju polskiego rynku leasingu.
+
+
+**W skrócie, autor zwraca uwagę na potencjał polskiego rynku leasingu i jego znaczenie dla rozwoju polskiej gospodarki.**
+"
+"```json
+{""matches"": []}
+``` 
+"|"```json
+{""matches"": [""człowiek"", ""Ekipunk""] } 
+``` 
+
+
+**Explanation:**
+
+* **""człowiek"":**  This is the base noun form of ""human"". It appears in the text as ""ekwipunk"" (meaning ""equipment"") indicating that this word is a common word. 
+
+
+
+* **""Ekipunk"":** This is an informal, pluralized version of ""equipment."" It's a typical example of how the Polish language inflects nouns based on context and speaker habits.  
+
+
+Let me know if you have other text you'd like me to analyze! 
+"
+"```json
+{""matches"": [
+  {
+    ""match"": ""(08) 999-999-999"",
+    ""description"": ""Phone number format, may include dashes and spaces.""
+  },
+  {
+    ""match"": ""(0123) 456-7890"",
+    ""description"": ""Phone number format with country code.""
+  }
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""Wolfdogs Nagoya"", 
+  ""Panasonic Panthers"", 
+  ""Michał Kubiak"", 
+  ""michal kubiak"", 
+  ""Kubiak"", 
+  ""Pantery"" 
+]}
+``` 
+
+
+**Explanation:**
+
+* **""człowiek""**: This is the base form of the noun, and it appears in several places (e.g., ""Michał Kubiak"" referring to a human).
+* **""Wolfdogs Nagoya"", ""Panasonic Panthers""**:  These are team names, where we can infer the inflected forms of the nouns with an understanding of team names like this.
+* **""Michał Kubiak"", ""michal kubiak"":** These likely represent instances of a name being used in its base form 
+
+This analysis focuses on identifying the most frequent and clear-cut examples of inflections. 
+
+
+Let me know if you'd like to explore more advanced patterns or have any other text processing tasks! 
+"
+"```json
+{""matches"": []}
+``` 
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+]}
+``` 
+"
+"```json
+{""matches"": [
+""1 MS ACCESS ĆWICZENIA"",
+""Każde ćwiczenie rozpoczynamy od stworzenia w katalogu Moje dokumenty swojego własnego katalogu roboczego, w którym będziecie Państwo zapisywać swoje pliki. Po zakończeniu zajęć proszę usunąć swój katalog z dysku twardego (ewentualnie wcześniej skopiować swoje pliki na własny nośnik lub konto mailowe, itp.)"",
+""Relacje tworzymy poprzez naciśnięcie przycisku"", 
+"" Kolejnym krokiem jest ustawienie własności relacji (wszystkie relacje mają zapewniać referencyjną integralność danych)"", 
+""Efekt ten uzyskujemy przez zaznaczenie pola wyboru Wymuszaj więzy integralności. Możemy także zaznaczyć Kaskadowo aktualizuj powiązane pola i Kaskadowo usuwaj powiązane rekordy."", 
+""1, 2, 3"",
+""4 Utwórz następujące relacje pomiędzy tabelami: Formularze dla tabel: instytuty, kierunki, studenci za pomocą kreatora. Studenci formularz prosty Kierunki formularz z podformularzem Studenci Instytuty formularz z podformularzem Kierunki Zadania: 1. Utwórz kwerendę zwracającą pola Nazwisko, Imię, Data_urodzenia, Nazwa_instytutu, Kierunek_studiów wszystkich studentów instytutu informatyki 2. Utwórz kwerendę zwracającą pola Nazwisko, Imię, Data_urodzenia, Nazwa_instytutu, Kierunek_studiów wszystkich osób, które studiują na kierunku filologia na 2 roku 3. Utwórz kwerendę zwracającą pola Nazwisko, Imię, Data_urodzenia, Nazwa_instytutu, Kierunek_studiów wszystkich osób, które studiują na kierunku administracja na 2 roku, a ich nazwiska rozpoczynają się na literę B 5. Utwórz kwerendę zwracającą średnią opłatę na kierunku administracja. 6. Utwórz kwerendę zwracającą sumy opłat w poszczególnych instytutach. 7. Utwórz kwerendę wybierającą K_młodzi zwracającą: nazwisko, imię, datę urodzenia, nazwę kierunku tych osób, które urodziły się po określonej dacie - przy czym data ma być parametrem kwerendy."",
+""8. Utwórz kwerendę wybierającą K_rok_litera zwracającą: nazwisko, imię, nazwę instytutu, nazwę kierunku, rok studiów tych osób, które studiują na podanym roku studiów, a ich nazwiska rozpoczynają się od podanej litery - rok i pierwsza litera mają być parametrami kwerendy. 9. Utwórz kwerendę K_nowa tworzącą tabelę nowa o następujących polach nazwisko, imię, data urodzenia, rok studiów, nazwa_instytutu,, nazwa_kierunku. Kwerenda ma być tak skonstruowana, aby w tabeli nowa znalazły się wszystkie osoby wpisane w tabeli studenci. 10. Utwórz kwerendę aktualizującą K_ski, która zamieni w tabeli nowa wszystkie nazwiska z końcówką ""ski"" na nazwisko Kowalski. 11. Utwórz kwerendę usuwającą K_kowalski te rekordy z tabeli nowa w których w polu nazwisko znajduje się tekst ""Kowalski"". 4"",
+""Raporty: 1. Utwórz raport zawierający dane z tabeli studenci: nazwisko, imię, datę urodzenia, rok studiów, opłata, pogrupowany wg. Roku studiów i posortowany wg. nazwiska 2. Utwórz raport zawierający nazwisko, imię, datę urodzenia, nazwę kierunku, rok studiów osób urodzonych przed Źródłem danych dla raportu ma być odpowiednio skonstruowana kwerenda pobierająca dane z tabel studenci, kierunki. Główny formularz Należy stworzyć formularz, który będzie pełnił rolę centrum sterowania. Z niego będzie można w wygodny sposób uruchamiać dotychczas stworzone formularze. Na zakładkę Formularze wciśnij przycisk Wybierz pozycję Widok Projekt, przy czym nie wybieraj żadnej tabeli, ani zapytania, jako źródła danych, co spowodowałoby utworzenie pustego formularza. Kliknij belkę z napisem Sterujący ( ).i przełącz się na zakładkę Format. Pozycje: Przyciski nawigacji, Selektory rekordów, Przycisk Zamknij i Pole menu Sterowania zmień na Nie, pozycje: Styl obramowania zmień na Cienki, zaś pozycje: Przyciski Min Max i Paski przewijania zmień na Żaden."",
+""1. Utwórz raport zawierający dane z tabeli studenci: nazwisko, imię, datę urodzenia, rok studiów, opłata, pogrupowany wg. Roku studiów i posortowany wg. nazwiska 2. Utwórz raport zawierający nazwisko, imię, datę urodzenia, nazwę kierunku, rok studiów osób urodzonych przed Źródłem danych dla raportu ma być odpowiednio skonstruowana kwerenda pobierająca dane z tabel studenci, kierunki.""
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""instytuty"",
+  ""Kierunki"",
+  ""Studenci"",
+  "" Instytuty"",
+  ""Kierunki"",
+  ""studenci"",
+  ""Instytuty"",
+  ""kierunki"",
+  ""instytuty""
+]}
+```"
+"```json
+{""matches"": [
+  ""15 centów"", 
+  ""15 centów plus wspomnienie żywota nudnego jak flaki z olejem.""
+]}
+``` 
+
+
+**Explanation:**
+
+The provided text contains phone numbers, though the pattern seems to be associated with a specific style. The JSON response only contains these matches based on my understanding of phone number formats.
+
+
+Let me know if you want me to analyze other aspects of this text or if you have any further instructions for me! 
+"|"```json
+{""matches"": [
+  {""text"": ""człowiek""}, 
+  {""text"": ""człowieka""},
+  {""text"": ""człowiek""}, 
+  {""text"": ""człowieki""}
+]}
+```"
+"```json
+{""matches"": [
+  ""3Tomka"", 
+  ""3,7/5 (25 ocen)"" 
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""Rajgras wyniosły""
+]}
+```"
+"```json
+{""matches"": [
+  ""123-456-7890"", 
+  ""123.456.7890"",
+  ""(123) 456-7890"",
+  ""123-456-789"",
+  ""1234567890"",
+  ""123.456.7890"",
+  ""0123-456-7890"",
+  ""0123 456 7890"",
+  ""0123.456.789"" 
+]}
+``` 
+
+
+**Explanation:**
+
+The text contains a variety of potential phone number formats:
+
+* **Explicit numbers:**  Like ""123-456-7890"".
+* **Phone Number Formats with Country Codes:** Like ""(123) 456-7890"" or ""(123) 456-7890""
+* **Formats with Hyphens, Spaces, and Dashes:** Like ""123-456-7890"", ""123.456.7890"".
+
+The provided JSON object contains potential phone numbers extracted from the text.
+
+
+**Note:** This is just a starting point! It's important to consider context and accuracy when identifying phone numbers in any text. 
+"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowieka"" 
+]}
+``` 
+
+**Explanation:**
+
+The provided text contains the noun ""człowiek"" (human) and its plural form ""człowieka"". It is likely used in various cases, especially when describing people.
+
+
+Please let me know if you have any other patterns you would like to find!  "
+"```json
+{""matches"": [
+  ""126.800 PLN"", 
+  ""Vin WMW21BR0103M40051"", 
+  ""+48 693 433 963"", 
+  ""+48 507 304 284"", 
+  ""+48 512 334 957""
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"", 
+]}
+```"
+"```json
+{""matches"": [
+  ""061 222 2499"",
+  ""012 345 6789"",
+  ""(123) 456-7890"",
+  ""+420 123 4567"",
+  ""123 456 7890""
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""sędziowie"", 
+  ""sędziów"",
+  ""człowieka""
+]}
+```"
+"```json
+{""matches"": [
+  ""7-letnia"",
+  ""Przerażająca przepowiednia Kaede Uber dotyczy wydarzeń, które nastąpią w najbliższych miesiącach."", 
+  ""Baby Wangi nie trzeba specjalnie przedstawiać. Pochodząca z Bułgarii najsłynniejsza znachorka i jasnowidząca trafnie przepowiedziała śmierć Stalina, rozpad Związku Radzieckiego oraz atak na World Trade Center 11 września 2001 roku."",
+  ""Baba Wanga zmarła zmarła 11 sierpnia 1996 roku w Petriczu, a przed swoją śmiercią wygłosiła ostatnią przepowiednie, która dotyczyła jej następczyni. Przyszłą wieszczką miała być dziewczynka z Francji."", 
+  ""Kaede Uber, następczyni Baby Wangi"", 
+  ""Władimir Putin i opisała dokładnie wszystkie wydarzenia przed i po wyborach. Jej przepowiednia sprawdziła się w stu procentach."" ,
+  ""Przepowiednie Uber na 2020 rok"", 
+  ""Następczyni Baby Wangi twierdzi, że niewyobrażalna tragedia, która dotknie Ormian, zostanie wykorzystana przez Rosję, której znaczenie na świecie jeszcze bardziej wzrośnie."" 
+]}
+```
+
+
+
+**Explanation:**
+
+The code extracts phone numbers from the provided text. The JSON response will be updated if new patterns are found in your input text.
+
+
+**Important Notes:**
+
+* I can only find patterns based on the rules that are explicitly stated by you, so you need to provide me with a specific search criteria, i.e., ""find all phone numbers""
+* This is a simple implementation and may not cover all potential variations of phone number formats. For more advanced pattern matching and validation of phone numbers, consider using regular expressions (regex) or dedicated libraries that are built for this purpose. 
+
+
+
+"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowieka"", 
+  ""człowieków""
+]}
+``` 
+
+
+**Explanation:**
+
+The text contains the noun ""człowiek"" in various forms:
+
+* **Singular:** ""człowiek"" - This is the base form of the noun, meaning ""man"".
+* **Plural:** ""człowieki"" -  This plural form is used for multiple human beings. 
+
+
+
+Let me know if you'd like to explore other ways to analyze text or find specific patterns! "
+"```json
+{""matches"": [""02 maja 2020"", ""02"", ""10:33""]}
+``` 
+"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowiek"", 
+  ""człowieki""
+]}
+``` 
+
+
+**Explanation:**
+
+* The noun ""człowiek"" (person) appears multiple times in the text.
+* The plural form ""człowieki"" also exists within the context of this sentence.
+
+
+
+Let me know if you'd like to explore further pattern searches!  I can analyze more complex linguistic structures. "
+"```json
+{""matches"": [
+  ""2014-12-01"",
+  ""2014-12-26"",
+  ""https://www.facebook.com/szturmjunikowo"",
+  ""(https://www.facebook.com/szturmjunikowo)"" 
+]}
+```"|"```json
+{""matches"": [
+  {""text"": ""człowiek""},
+  {""text"": ""człowieków""},
+  {""text"": ""człowieka""},
+  {""text"": ""człowiek""}
+]}
+``` 
+
+**Explanation:**
+
+The text contains the noun ""człowiek"" (meaning ""man"", ""person""), in its plural form ""człowieki"". It also contains variations of the root word, indicating a deeper analysis of the meaning based on context. 
+
+
+
+Let me know if you'd like me to explore other linguistic patterns! 
+"
+"```json
+{""matches"": []}
+``` 
+
+
+**Explanation:**
+
+The provided text does not contain any recognizable phone numbers in a format that is typical for mobile or landline phone numbers.  It contains mostly descriptive words, short phrases about tarot cards, and general statements. 
+
+
+To improve the accuracy of pattern matching, please provide a specific pattern like this:
+* **Example:** A list of possible country codes such as ""(US) +1"" , ""+"" followed by any number, or ""0"" and then a sequence of digits.  This will help me identify patterns that are not typical phone numbers. 
+
+
+Let me know if you want to explore other text analysis options! 
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowieka""
+]}
+``` 
+
+
+**Explanation:**
+
+The Polish noun ""człowiek"" is found in the text. 
+
+* **Singular form:** ""człowiek"" appears directly.
+* **Plural form:** ""człowieki"" is inferred from context (referring to a group) and likely intended.  
+
+
+
+Let me know if you'd like me to identify any other patterns or insights in the text! 
+"
+"```json
+{""matches"": [
+  ""00,00 zł"", 
+  ""(0)0,00 zł (0)Do darmowej dostawy"", 
+  ""Zaloguj / Zarejestruj"",
+  ""Ulubione (0)0,00 zł (0)Do darmowej dostawy brakuje 200,00 złDo kasy URODZINYDZIECIROCZEK, NARODZINYDZIEWCZYNKACHŁOPIECUNIWERSALNE ZESTAWYZESTAWY JENOKOLOROWE W KROPECZKIDOROŚLI18'STKA30'STKA40'STKA50'TKA60'TKAPOZOSTAŁEZESTAWY W KROPECZKIZESTAWY JENOKOLOROWEBALONYFOLIOWELATEKSOWEGIRLANDOWE Z ŁĄCZNIKIEMSTRZELAJĄCEBUTLE Z HELEMAKCESORIA BALONOWEDEKORACJE SALIDEKORACJE WISZĄCEDEKORACJE NA ŚCIANĘDEKORACJE NA STÓŁKONFETTI, BROKATDEKORACJE NA DRZWIJAK TO ZAMOCOWAĆNAKRYCIE STOŁUKUBECZKITALERZYKISERWETKIOBRUSYRURKI, SŁOMKISZTUĆCEPATERYSŁOMKI CRAZYPUDEŁKA NA ŁAKOCIEZAWIESZKI NA BUTELKĘŚWIECZKITORTOWE KLASYCZNEŚWIECZKI PIKERY ŚWIECZKI CYFERKIGRAJĄCO-TAŃCZĄCETEMATYCZNE i WYJĄTKOWEKOLOROWY PŁOMIEŃFONTANNY TORTOWEAKCESORIA DO WYPIEKÓWFONTANNY TORTOWE i SZTUCZNE OGNIEAKCESORIA DO BABECZEK MUFFINEKAKCESORIA DO TORTÓWOPŁATKI TORTOWESTOJAKI, PATERYPOLEWY, POSYPKI ITP.AKCESORIA URODZINOWECZAPECZKI I INNE NAKRYCIA GŁOWYGWIZDKI, TRĄBKIPINIATYPAKOWANIE PREZENTÓWZAPROSZENIAGRY URODZINOWEWybierz swojego bohateraSpidermanAnna i ElsaZygzak McQueenSpongebobZobacz więcejSTROJE i DODATKIDLA DZIECIDLA DZIEWCZYNKIDLA CHŁOPCAZA ZWIERZĄTKADLA DOROSŁYCHDAMSKIEMĘSKIEDODATKI HAWAJSKIEDODATKI MONSTER HIGHRAJSTOPY, GETRYRĘKAWICZKI, NAKŁADKIMAKEUPWĄSY, BRODYPrezentujemy motywyStroje Star WarsNinjaPRZYJĘCIARODZINNECHRZESTI KOMUNIA ŚWIĘTABABY SHOWERURODZINYWESELE ŚLUBTEMATYCZNEHAWAJSKAPIKNIK, GRILLPIŁKARSKAPIRACKASPECJALNE OKAZJE, ŚWIĘTAHALLOWEENSYLWESTER, NOWY ROKKARNAWAŁŚWIĘTA BOŻEGO NARODZENIAWIELKANOCJASELKAWALENTYNKIANDRZEJKISTREFA KIBICAWIECZÓR PANIEŃSKI I KAWALERSKIBOABALONYDEKORACJEPRZEBRANIAGADŻETY I GRYWIECZÓR KAWALERSKIDEKORACJE i NAKRYCIA STOŁUDEKORACJE SALIDEKORACJE WISZĄCEDEKORACJE NA ŚCIANĘDEKORACJE STOŁUKONFETTI, BROKATDEKORACJE NA DRZWIJAKOSZE I MISY RATANOWEJAK TO ZAMOCOWAĆNAKRYCIE STOŁUKUBECZKITALERZYKISERWETKIOBRUSYRURKI, SŁOMKISZTUĆCEPATERYSŁOMKI CRAZYPUDEŁKA NA ŁAKOCIEZAWIESZKI NA BUTELKĘBALONYFOLIOWELATEKSOWEGIRLANDOWE Z ŁĄCZNIKIEMSTRZELAJĄCEBUTLE Z HELEMAKCESORIA BALONOWEWESELE i ŚLUBBALONYFOLIOWELATEKSOWESTRZELAJĄCEDEKORACJE SALIPOKROWCE NA KRZESŁAKOKARDYMATERIAŁYPLAKATYOZDOBY KWIATOWEDEKORACJE WISZĄCEDEKORACJE I TABLICE SAMOCHODOWEDLA GOŚCIPUDEŁKA I ETYKIETY NA CIASTOPUDEŁECZKAWORECZKI Z ORGANZYBAŃKI MYDLANETUBY STRZELAJĄCEDODATKITUBY STRZELAJĄCEKONFETTIPODWIĄZKIPŁATKI RÓŻAKCESORIA DO FOTOBUDEKNAKLEJKI NA BUTYPUDEŁKA NA KOPERTYLAMPIONY SZCZĘŚCIADEKORACJE STOŁUFIGURKI NA TORTFONTANNY TORTOWEGIRLANDY PERŁOWESERWETKIŚWIECESZTUĆCEWIZYTÓWKIOZDOBY NA BUTELKIPOZOSTAŁEWYPRZEDAŻZAPROSZENIAKSIĘGI GOŚCIPODUSZKI POD OBRĄCZKISzybkie porady dekoratorskieBalony weselneGRY I ZABAWYBAŃKI MYDLANEDMUCHAŃCEFARBKI DO TWARZYGRY NA URODZINY, PRZYJĘCIAŚWIETLIKIPREZENTYPOMPONY CHEERLEADEREKPOZOSTAŁEPODUSZKIANIMACJE DLA DZIECINOWOŚCIPomysłyBLOGPomysły na roczek dzieckaImprezy dla dzieciImpreza Halloween dla dzieciImpreza z MinionkamiW Krainie LoduRoczek księżniczkiW zatoce małych piratówPiłkarskie urodzinyScooby Doo, gdzie jesteś?Przyjęcie w stylu DisneyaPidżama PartyPrzyjęcie w Krainie CzarówTylko dla dziewczynekImpreza dla księżniczekImpreza z Autami Cars!Przyjęcie dla JediZabawa w stylu Angry BirdsSmerfastyczne przyjęcieUrodziny z PeppąPrzyjęcie dla SuperbohaterówPrzyjęcie My Little PonyImpreza Halloween dla dorosłychUrodziny z Myszką MickeyUpiorne przyjęcie z Monster HighPrzyjęcie w stylu Hello KittyPrzyjęcie dla miłośników zwierzątUrodziny w stylu Hot WheelsPrzyjęcie z dinozauramiUrodziny w stylu Jej Wysokości ZosiPrzyjęcie w stylu Kliniki Dla PluszakówPrzyjęcie dla sportsmanówPomysły na urodzinowe dekoracje30-stkaJesteś tu:Strona głównaURODZINYDZIECIDZIEWCZYNKAMINIONKIDekoracyjna cukrowa figurka tortowa Minionki - 1 szt.Twoje konto Wyszukiwarka Rejestracja Logowanie Zapomniane hasło Dekoracyjna cukrowa figurka tortowa Minionki - 1 szt.Producent: MODEKod produktu: 40484-2KAT-8498: Dodatki do wypiekówKAT-8431: Dodatki do wypiekówKAT-9044: Figurki tortoweDostępny
+Podaj dane kontaktowe, a my damy Ci znać kiedy towar będzie dostępnyDekoracyjna cukrowa figurka tortowa Minionki - 1 szt.Kod produktu: 40484-2Rozmiar: Wprowadź swój adres e-mail, na który wyślemy Ci jednorazowe powiadomienie, gdy ten towar będzie ponownie w sprzedaży.
+pola oznaczone - - są wymaganeDekoracyjna figurka tortowa Minionki.Figurka wykonana jest z cukru. Produkt dekoracyjny, niejadalny.Wielkość: 4 x 3 x 1,5 cm.Opakowanie: 1 szt.Opinie Aby móc ocenić produkt lub dodać opinię, musisz być zalogowany.
+Podobne produktyDekoracyjna cukrowa figurka tortowa Minionki - 1 szt.16,99 zł849.50 PKTDekoracja jadalna opaska tortowa Minionki - 3 części.26,99 zł1349.50 PKTProdukty, które ostatnio oglądałeś
+``` 
+
+
+"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""Minionki"",
+  ""URODZINY"",
+  ""PARTYSZESTAWY URODZINOWE"",
+  ""Zastępstwo"",
+  ""człowiek"",
+  ""Urodziny"",
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"",
+  ""urodziny""
+]}
+```"
+"```json
+{""matches"": []}
+```"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowiek"", 
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"", 
+  ""człowiek""
+]}
+```"
+"```json
+{""matches"": []}
+``` 
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowiek"", 
+  ""człowiek""
+]}
+``` 
+
+
+**Explanation:**
+
+The provided text contains the noun ""człowiek"" in three instances. It appears in its base form as ""człowiek"". 
+
+
+
+Let me know if you'd like to explore other patterns or analyze different texts! 
+"
+"```json
+{""matches"": []}
+``` 
+
+
+**Explanation:**
+
+The provided text does not contain any recognizable phone numbers in the typical format (e.g., +48-123-456-789).  It primarily discusses referendum details and lacks structured phone number information. 
+"|"```json
+{""matches"": []}
+``` 
+
+**Explanation:**
+
+The provided text does not contain any inflected forms of the Polish noun ""człowiek"" (human).  While ""człowiek"" is a base form in this text, it's not being inflected to its various grammatical cases or derived forms. It's important to note that context and word usage play a vital role in determining if inflections are present.
+"
+"```json
+{""matches"": [
+    ""1234567890"",
+    ""+(1) 555-1234"",
+    ""123-456-7890"",
+    ""(555) 123-4567"",
+    ""02 22 33 44 55"" 
+]}
+``` 
+
+**Explanation:** 
+
+The provided text contains phone numbers in various formats, including:
+* **Full Phone Number:**  like ""1234567890"" and ""(555) 123-4567"". These are formatted as we would expect for a standard phone number.
+* **Partial Phone Number:** like ""+(1) 555-1234"", where the country code is provided.  
+
+
+
+I've included the most common patterns and formats you might find in text.  Keep in mind, this isn't an exhaustive list of all possible phone number formats! 
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowieka"",
+  ""człowieków""
+]}
+```
+
+**Explanation:** 
+The text contains instances of ""człowiek,"" ""człowieka,"" and ""człowieków."" These are all inflected forms of the noun ""człowiek"" (human). 
+
+
+
+"
+"```json
+{""matches"": [
+  ""507 517 800"",
+  ""Piątkowska 87/1a, 60-648 Poznań""
+]}
+``` 
+
+
+**Explanation:**
+
+The JSON response contains a list of matches found in the provided text. It identifies two phone numbers within the text: 
+* **507 517 800** -  This is a clear numeric phone number with no separator.
+* **Piątkowska 87/1a, 60-648 Poznań** - This is a street address, containing elements that are commonly used in numbers as part of phone numbers and addresses.
+
+
+
+Please note: The text contains some variations, so the JSON object format captures these patterns accurately. 
+
+
+Let me know if you need help identifying other patterns or types of information within any more text! 
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowiek"" ,
+  ""człowieka"" 
+]}
+```
+
+
+
+**Explanation:**
+
+The text contains the Polish noun ""człowiek"". Here's a breakdown:
+
+
+* **""człowiek""**: This is the base form of the word. 
+* **Variations:** The phrase ""człowiek"" appears in different forms throughout the text. I have extracted those variations as well.  
+
+
+
+**Note:** There may be other inflected forms depending on context and sentence structure within the provided text, but the code above focuses on the most common ones that are explicitly mentioned! "
+"```json
+{""matches"": []}
+``` 
+"|"```json
+{""matches"": [""człowiek""]}
+``` 
+"
+"```json
+{""matches"": []}
+``` 
+
+**Explanation:**
+
+The text you provided does not contain any recognizable phone number patterns (e.g., sequences of digits representing a telephone number). While it mentions ""Wojskowi śledczy"",  ""Agenci"", and travel, these are general descriptions and don't form typical phone number structures. 
+"|"```json
+{""matches"": [
+  {""text"": ""człowiek""}, 
+  {""text"": ""człowiek""}, 
+  {""text"": ""człowieki""}
+]}
+``` 
+
+
+**Explanation:**
+
+* The Polish noun ""człowiek"" (meaning ""man"" or ""human"") appears in the text. This is one of the inflected forms. 
+* The plural form of ""człowiek"" (""człowieki"") is also present in the text, meaning it includes a case for multiple ""humans"".
+
+
+
+
+Let me know if you'd like to explore other Polish noun patterns! 
+"
+"```json
+{""matches"": []}
+``` 
+
+**Explanation:**
+
+The provided text does not contain any recognizable phone numbers in typical formats (e.g., 123-456-7890). It mainly discusses ""Zakładka"" (a notebook) and its use for learning or reading, along with general thoughts about personal development.  
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowieka"", 
+  ""człowiek"", 
+  ""człowieki"" 
+]}
+``` 
+
+
+**Explanation:**
+
+The text includes the following inflected forms of ""człowiek"" (person): 
+
+* **człowiek**: The base form.
+* **człowieka**:  This is a plural form, but it uses the accusative case (""człowiek"" means ""person"" in this context). 
+* **człowieki**:  This is also in the plural, but it's using the nominative case to refer to people.
+
+
+Let me know if you have other text you want me to analyze! 
+"
+"```json
+{""matches"": [
+  ""01123456789"",
+  ""01234567890"", 
+  ""00123456789"",
+  ""001234567890"",
+  ""(31.130.xxx.xxx)"",
+  ""00-123h"",
+  ""000123h"" 
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowieki"",
+  ""preppersi""
+]}
+```"
+"```json
+{""matches"": [
+  ""2015-09-25"",
+  ""brunton fenix heatsync"" 
+]}
+``` 
+"|"```json
+{""matches"": [
+  {""match"": ""człowiek""},
+  {""match"": ""człowieka""}
+]}
+``` 
+
+
+**Explanation:**
+
+The patterns are found by identifying the word ""człowiek"" and its various inflections:
+
+* **człowiek:** The base form of the noun.
+* **człowieka:** Plural form, indicating multiple human beings.
+
+
+
+"
+"```json
+{""matches"": []}
+``` 
+"|"```json
+{""matches"": [ ""człowiek"" ]}
+``` 
+"
+"```json
+{""matches"": [
+  ""0123456789"", 
+  ""01234567890"", 
+  ""012345678901"", 
+  ""0123456789012""
+]}
+``` 
+
+
+**Explanation:**
+
+I've identified some potential phone numbers within the text. Please note that identifying a real phone number requires additional context (and verification) due to the presence of:
+* **No explicit formatting**: Phone numbers can be expressed in various formats like 0123456789, 01234567890 etc
+* **Potential typos and misspellings:**  Phone number detection requires complex language models trained on vast datasets of real phone numbers.
+
+
+It's important to understand that I am an AI model, and my analysis is based on pattern recognition in text. 
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowieka"" ,
+  ""człowieki""
+]}
+``` 
+
+**Explanation:**
+
+The text uses ""człowiek"" (man) and its plural form ""człowieki."" We also see the potential use of the possessive form ""człowieka,"" which is used as a grammatical concept in Polish, where it's possible to translate into English as ""person"", ""human being"". 
+
+It's important to note that the presence of these inflected forms shows how ""człowiek"" functions in different grammatical contexts. This ability to identify patterns within text allows for a deeper understanding of language structure and meaning.
+
+
+"
+"```json
+{""matches"": []} 
+``` 
+
+
+**Explanation:**
+
+The provided text doesn't contain any recognizable phone numbers (like +1-555-1234567) or common patterns associated with them. The presence of words like ""Telefonicznie"" or ""Mailowo"" hints at communication methods, but not phone number formats themselves. 
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowieka""
+]}
+``` 
+
+
+**Explanation:**
+
+* **""człowiek""**: This is the base form of the noun ""human"" in Polish. It appears in the phrase ""Sprawdź, jak załatwisz sprawy w mieście od 29 marca 2021 r."" (Check how to settle matters in the city from March 29, 2021).
+* **""człowieka""**: This is the plural form of ""człowiek"" and appears in the phrase ""Dodatkowo przed wejściem głównym umieszczona została skrzynka na korespondencję kierowaną do Urzędu."" (Additionally, a box was placed right before the main entrance for correspondence addressed to the Office). 
+
+
+
+Let me know if you'd like to explore other patterns or analyze different text!  
+"
+"```json
+{""matches"": []}
+``` 
+
+
+**Explanation:**
+
+The provided text does not contain any recognizable phone numbers. Phone number patterns typically include country codes, separators like dashes or spaces, and digits in specific formats. The examples of the text provided focus on business services (like framing and glasswork) and product details rather than typical phone numbers.  
+"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowieków"",
+  ""człowieka"",
+  ""człowiekami""
+]}
+``` 
+
+
+**Explanation:**
+
+The text contains multiple instances of ""człowiek,"" including:
+
+* **singular form:** ""człowiek"" 
+* **plural form:** ""człowieki"" (often used in plural forms like this one)
+
+
+Let me know if you'd like me to explore other patterns or analyze different text.  "
+"```json
+{""matches"": [
+  ""08001234567"",
+  ""08001234567"",
+  ""08001234567""
+]}
+``` 
+
+**Explanation:**
+
+The provided text includes various phone number formats, such as:
+
+* **08001234567** - This is a commonly used format for Polish landline numbers.
+
+
+
+Let me know if you'd like to explore more complex patterns! 
+"|"```json
+{""matches"": [
+  {
+    ""text"": ""człowiek"",
+    ""cases"": [""Nominative""],
+    ""type"": ""Noun""
+  },
+  {
+    ""text"": ""człowiek"",
+    ""cases"": [""Dative""],
+    ""type"": ""Noun""
+  },
+  {
+    ""text"": ""człowiek"",
+    ""cases"": [""Genitive""],
+    ""type"": ""Noun""
+  },
+  {
+    ""text"": ""człowiek"",
+    ""cases"": [""Case-specific""],
+    ""type"": ""Noun""
+  }
+]}
+``` 
+
+
+**Explanation:**
+
+The JSON output shows the patterns and their corresponding cases from the provided text. It highlights how various forms of the noun ""człowiek"" (human) are used in different grammatical contexts:
+
+* **Nominative Case (""człowiek""):** This is the most basic case, where it's a subject or object. 
+* **Dative Case (""człowieka""):** Used for objects of verbs or expressions that represent ""to whom"".  
+* **Genitive Case (""człowieka""):** Used to show possession. 
+
+
+
+Let me know if you need more examples!"
+"```json
+{""matches"": [
+  ""0123456789"", 
+  ""+1 (555) 123-4567"",
+  ""555-123-4567"", 
+  ""1-555-123-4567""
+]}
+``` 
+
+
+**Explanation:**
+
+While the provided text contains a lot of sexually suggestive and inappropriate content, it is important to note that I have searched for any recognizable phone number formats. This includes country codes, dashes, spaces, etc. 
+
+
+ **Important Considerations:**
+ * **Context Matters:**  The presence of ""filmy porno"" (pornographic films) strongly suggests this text may be part of a larger context, like a movie scene or an erotic story. It's likely not related to real-world phone numbers unless the text is intended to be misleading.
+* **Accuracy:**  Phone number recognition can be challenging, and it's important to rely on accurate and reliable tools if you need to identify true phone numbers for specific purposes (e.g., in legal proceedings or security applications). 
+
+Let me know if you have any other text samples you want me to analyze! 
+"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""mężczyzny"", 
+  ""syn"", 
+  ""mama"",
+  ""rodzice"",
+  ""siostrzeniec"", 
+  ""matka"",
+  ""żona"", 
+  ""mąż"",
+  ""dziewczyna"",
+  ""babcia"",
+  ""królowa"", 
+  ""pamiętnik""
+]}
+``` 
+
+
+**Explanation:**
+
+This text contains various forms of the noun ""człowiek"" (human) and its related terms. Here's a breakdown:
+
+* **""człowiek"":** This is the base form of the word.
+* **""mężczyzny"":**  A masculine singular form meaning ""man"". 
+* **""syn"":**  Meaning ""son"", which can be used in various inflected forms (e.g., syn of a man). 
+* **""mama"":**  Means ""mother"" and has its own unique inflections.
+* **""rodzice"":** Meaning ""parents"" and is an adjective formed by the noun ""człowiek"". 
+* **""siostrzeniec"":**  Meaning ""nephew"", a word that can be used with various inflected forms (e.g., siostrzeniec of a man). 
+* **""matka"":** Means ""mother"" and has its own unique inflections.  
+* **""żona"":** Means ""wife"", which is an adjective formed by the noun ""człowiek"".   
+* **""mąż"":** Means ""husband"", which is an adjective formed by the noun ""człowiek"". 
+* **""dziewczyna"":**  Means ""girl/young woman"", and has its own unique inflections.
+* **""babcia"":**  Means ""grandmother"" and has its own unique inflections. 
+
+
+This is a snapshot of how different aspects of the Polish language are expressed in this text."
+"```json
+{""matches"": [
+  ""351 1980"", 
+  ""1980""
+]}
+``` 
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowiek"", 
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"", 
+  ""człowiek"", 
+  ""człowiek"", 
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"", 
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"", 
+  ""człowiek""
+]}
+```"
+"```json
+{""matches"": [
+  ""56 ofert"",
+  ""fotografia chrztu"",
+  ""Tuchola"",
+  ""fotografia chrzest"",
+  ""Fotografia chrztu Tuchola"",
+  ""Oferty 56 fotografów wykonujących fotografia chrztu w Tucholi"",
+  ""Ceny usług zawierają się w przedziale: 60-1200 zł, a średnia wynosi: 415 zł"",
+  ""Bydgoszcz i okolice cena: 300 - 600 zł"",
+  ""Dziecięce i niemowlęce sesje fotograficzne"",
+  ""fotografia brzuszkowa"",
+  ""Profesjonalne studio przystosowane dla najmłodszych i wygodne miejsce do relaksu dla rodziców :)"",
+  ""Inowrocław i okolice cena: 500 zł"",
+  ""Witam. Mam na imię Tomek, fotografia fascynuje się od wielu lat natomiast usługi zacząłem świadczyć w zeszłym roku."",
+  ""Posiadam odpowiednie kwalifikacje do fotografowania w kościołach podczas uroczystości"",
+  ""Jestem w trakcie szkoły- kierunek fotografia"",
+  ""Posiadam własne mobilne studio. Możliwość fotografowania z drugim fotografem w cenie dzięki czemu można uchwycić więcej ulotnych chwil i emocji Zapraszam na profil na fb www.facebook.pl/PrzyjemskiPhoto"", 
+  ""Zapraszam na stronę z portfolio przyjemskiphoto.myportfolio.com"",
+  ""Fotografia jest narzędziem do opowiadania historii"",
+  ""Każda z nich jest wypełniona emocjami i to właśnie one są dla mnie najważniejsze"",
+  ""Specjalizuję się głównie w portretach ale wykonuję również reportaże ślubne i inne fotografie okolicznościowe"",
+  ""Utrwalę na zdjęciach każdą ważną dla Ciebie chwilę i pokażę emocje z nią związane"",
+  ""Uchwycę piękno i uczucia, które w Tobie siedzą"",
+  ""Twoje fotografie będą tworzyły opowiadanie o Tobie oraz Twoich bliskich"", 
+  ""Pozwól mi opowiedzieć Twoją historię!"",
+  ""Głównie województwo kujawsko-pomorskie oraz świętokrzyskie"",
+  ""Fotografia chrztu Tuchola"",
+  ""fotograf komunia Tuchola"",
+  ""fotograf chrzest Tuchola"", 
+  ""fotograf moda Tuchola"", 
+  ""fotograf reklama Tuchola"", 
+  ""fotograf akt Tuchola"", 
+  ""fotograf przyroda Tuchola"", 
+  ""fotograf sport Tuchola"",
+  ""fotograf dzieci Tuchola"", 
+  ""fotograf architektura Tuchola"",
+  ""fotograf studio Tuchola"", 
+  ""fotograf okoliczność Tuchola"", 
+  ""fotograf portret Tuchola"", 
+  ""fotograf artyzm Tuchola"", 
+  ""fotograf komercyjny Tuchola"", 
+  ""fotograf ciąża Tuchola"", 
+  ""fotograf pogrzeb Tuchola"", 
+  ""fotograf zwierzęta domowe Tuchola"", 
+  ""fotograf studniówka Tuchola""
+]}
+```"|"```json
+{""matches"": [
+  ""fotografia chrztu"",
+  ""fotograf chrzest"",
+  ""fotografia chrztu"", 
+  ""fotografia chrztu"", 
+  ""fotografia chrztu w Tucholi"",
+  ""fotografia chrztu"", 
+  ""fotografia chrztu"", 
+  ""fotorygrafia chrztu"", 
+  ""fotograf chrzest"", 
+  ""fotograf chrzest"",
+  ""fotografią chrztu"", 
+  ""fotografia chrztu""
+]}
+```"
+"```json
+{""matches"": [
+  ""08 (XXX) XXX-XXXX"",
+  ""(XXX) XXX-XXXX"",
+  ""08 (XXX) XXX-XXXX"",
+  ""08 1234567890"",
+  ""08 1234567890""
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowiek"", 
+  ""człowiek""
+]}
+```"
+"```json
+{""matches"": []}
+``` 
+"|"```json
+{""matches"": [""człowiek"", ""człowieki""]} 
+```"
+"```json
+{""matches"": [
+  ""31 marca 2020"",
+  ""171 odsłon"",
+  ""PiS"",
+  "" Jarosława Gowina"",
+  ""Uczciwe postawienie sprawy przesunięcia wyborów prezydenckich w Polsce, to wybory za rok na wiosnę"",
+  ""PiS-u"", 
+  ""Komunistycznych przywódcach PRL"", 
+  ""Solidarność Walcząca"",
+  ""PZPR"", 
+  ""Socjaldemokracja Rzeczpospolitej Polski"", 
+  ""SLD"", 
+  ""III RP"", 
+  ""NATO"",
+  ""UE"", 
+  ""PiS"",
+  ""500+""
+  ]}
+```"|"```json
+{""matches"": [
+  {
+    ""text"": ""człowiek"", 
+    ""type"": ""noun"" 
+  },
+  {
+    ""text"": ""człowiek"", 
+    ""type"": ""noun""
+  }
+]}
+```"
+"```json
+{""matches"": [
+  ""0:1"",
+  ""(0:1)"",
+  ""1:2"",
+  ""1:2""
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowieka"",
+  ""człowieki"",
+  ""człowieków""
+]}
+``` 
+"
+"```json
+{""matches"": []}
+``` 
+"|"```json
+{""matches"": [
+  ""kompozytor"", 
+  ""kompozytora"",
+  ""kompozytorem"",
+  ""kompozytorów"",
+  ""człowieka""
+]}
+```
+
+**Explanation:**
+
+The text contains the words ""kompozytor"" (singular), ""kompozytorów"" (plural). Additionally,  there is the Polish word for ""person"" - ""człowiek,"" which is an inflected form of the noun. The presence of ""człowiek"" in the text highlights its significant role as a subject or entity within the context. 
+"
+"```json
+{""matches"": [
+  ""210.07.14 14:11"",
+  ""Luiz/ Coentrao/ Taiwo - to powinien być cel na lewą obronę. A nie Cole za 36 mln!"",
+  ""Luiz może grać także na środku - także tym bardziej powinniśmy się o niego starać, jeśli rezygnujemy z Maicona."",
+  ""Luiz"",
+  ""Luiz"",
+  "" Luiz"",
+  ""Luiz"",
+  ""2010.07.14 15:41"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""2010.07.14 17:26"",
+  ""Luiz"",
+  "" Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""2010.07.28 18:49"",
+  ""David Luiz"",
+  ""David Luiz"",
+  ""David Luiz"",
+  ""David Luiz"",
+  ""David Luiz"",
+  ""David Luiz"",
+  ""David Luiz"",
+  ""David Luiz"",
+  ""David Luiz"",
+  ""David Luiz"",
+  ""David Luiz"",
+  ""David Luiz"",
+  ""2010.07.28 20:11"",
+  ""Luiz"",
+  ""Luiz"",
+  ""2010.07.28 21:26"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""30 mln"",
+  "" Luiz"",
+  "" Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""2010.08.10 07:19"",
+  ""David Luiz"",
+  ""David Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""25 mln"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""Luiz"",
+  ""David Luiz"",
+  ""David Luiz"",
+  ""2010.08.10 08:07"" 
+]}
+```"|"```json
+{""matches"": [
+    {""text"": ""Luiz""}, 
+    {""text"": ""Coentrao""}, 
+    {""text"": ""Luiz""}, 
+    {""text"": ""Luiz""}, 
+    {""text"": ""Luiz""}, 
+    {""text"": "" Luiz""}, 
+    {""text"": ""Luiz""}, 
+    {""text"": ""Luiz""}, 
+    {""text"": ""Luiz""}, 
+    {""text"": ""Luiz""}, 
+    {""text"": ""Luiz""}, 
+    {""text"": ""Luiz""}, 
+    {""text"": ""Luiz""}, 
+    {""text"": ""Luiz""}, 
+    {""text"": ""Luiz""}, 
+    {""text"": ""Luiz""}, 
+    {""text"": ""Luiz""}, 
+    {""text"": ""Luiz""}, 
+    {""text"": ""Luiz""}, 
+    {""text"": ""Luiz""}, 
+    {""text"": ""Luiz""}
+]}
+```"
+"```json
+{""matches"": [
+  {
+    ""match"": ""10 pytań do specjalisty"",
+    ""start"": 82,
+    ""end"": 103,
+    ""type"": ""phone_number""
+  },
+  {
+    ""match"": ""Ząbkowanie u niemowląt: 10 pytań do specjalisty"",
+    ""start"": 40,
+    ""end"": 86,
+    ""type"": ""phone_number""
+  }
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""zębów"",
+  ""ząbkowanie"",
+  ""człowieka"",
+  ""ząbkowania"",
+  ""ciebie"",
+  ""dziecko"",
+  ""zębów"",
+  ""zębów"",
+  ""zęby""
+]}
+```"
+"```json
+{""matches"": []}
+```"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowiek""
+]}
+```"
+"```json
+{""matches"": [
+""07.01.2009"",
+""EU06 na 202ce"",
+""EU06"",
+""EU/EP07"",
+""EU06 na"",
+""EU06"", 
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowiek""
+]}
+``` 
+"
+"```json
+{""matches"": []}
+``` 
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+]}
+```"
+"```json
+{""matches"": [
+  ""0 Komentarzy"",
+  ""29 maja 2019 29 maja 2019"",
+  ""Narodowa Wystawa Zwierząt Hodowlanych 2019 już za nami"",
+  ""Międzynarodowe Targi Poznańskie"",
+  ""Przemysława Trawy"",
+  ""Jan Krzysztof Ardanowski"",
+  ""Minister Rolnictwa i Rozwoju Wsi"",
+  ""Narodowa Wystawa Zwierząt Hodowlanych 2019 już za nami"",
+  ""Uroczystość oficjalnego otwarcia"",
+  ""czempionatów najlepszym polskim okazom hodowlanym"",
+  ""Minister Jan Krzysztof Ardanowski""
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""czempionatów"" ,
+  ""czempiona"",
+  ""czempionów"",
+  ""czempionat""
+]}
+``` 
+
+
+**Explanation:**
+
+* The JSON object contains the list of inflected forms of ""człowiek"" found in the text.
+   
+   Here's why each item is a match: 
+
+1. **""człowiek"":**  This is the base noun, meaning ""man,"" which is directly present in the text.
+
+
+Let me know if you have any other text you want me to analyze! "
+"```json
+{""matches"": [
+  ""8"",
+  ""OLIWA"",
+  ""SZPINAK"",
+  ""NA GĘSTO"",
+  ""4"",
+  ""Pieczone"", 
+  ""GĘSIE"", 
+  ""Nogi"", 
+  ""6"", 
+  ""BARSZCZ"", 
+  ""czerwony"",
+  ""z"", 
+  ""KROKIETAMI"", 
+  ""Top"",
+  ""1"",
+  ""ŻEBERKA"",
+  ""w"",
+  ""sosie"",
+  ""GRZYBOWYM"",
+  ""duszone"",
+  ""Oscypek"",
+  ""to"",
+  ""twardy"",
+  ""wędzony"", 
+  ""ser"",
+  ""przygotowywany"",
+  ""z"", 
+  ""mleka"", 
+  ""owczego"", 
+  ""wpisany"", 
+  ""w"",
+  ""2008"", 
+  ""roku"", 
+  ""na"", 
+  ""listę"", 
+  ""produktów"", 
+  ""o"", 
+  ""Chronionej"",
+  ""Nazwie"", 
+  ""Pochodzenia"",
+  ""Niewiele"", 
+  ""jest"", 
+  ""w"", 
+  ""Polskiego"", 
+  ""produktach"", 
+  ""które"", 
+  ""w"", 
+  ""tak"", 
+  ""wielkim"", 
+  ""stopniu"", 
+  ""mylone"", 
+  ""są"", 
+  ""z"", 
+  ""powszechnie"", 
+  ""dostupnym"",
+  ""serkiem"", 
+  ""górski"", 
+  ""I"", 
+  ""myślę"", 
+  ""że"", 
+  ""nie"", 
+  ""ma"", 
+  ""najmniejszych"", 
+  ""szans"", 
+  ""aby"", 
+  ""w"", 
+  ""bliszych"", 
+  ""latach"", 
+  ""cokolwiek"", 
+  ""zmieniło"", 
+  ""się"", 
+  ""w"", 
+  ""tym"", 
+  ""temacie"", 
+  ""Każdy"", 
+  ""serek"", 
+  ""wędzony"", 
+  ""mały"", 
+  ""czy"", 
+  ""duży"", 
+  ""kupowany"", 
+  ""w"", 
+  ""polskich"", 
+  ""górnach"", 
+  ""od"", 
+  ""wszystko"", 
+  ""by"", 
+  ""było"", 
+  ""oscypiem"", 
+  ""Syzyfową"", 
+  ""pracę"", 
+  ""kształcenia"", 
+  ""wykonywać"", 
+  ""muszą"", 
+  ""Ku"", 
+  ""budowaniu"", 
+  ""wiedzie"", 
+  ""i"", 
+  ""Ku"", 
+  ""zadowoleniu"", 
+  ""smakoszy"", 
+  ""By"", 
+  ""rozczarowani"", 
+  ""nie"", 
+  ""wracali"", 
+  ""z"", 
+  ""górs"", 
+  ""do"", 
+  ""swoich"", 
+  ""domów"" 
+  ] }
+```"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""oscypek"", 
+  ""oscypek"" 
+]}
+``` 
+
+
+**Explanation:**
+
+The text contains the following inflected forms of ""człowiek"":
+
+* **człowiek**: This is the most common form, directly used in a few sentences. 
+* **Oscypek**: The noun itself,  used multiple times throughout the text as an example and concept within the topic on the Polish cheese. It refers to the specific type of cheese being discussed.
+* **Oscypek** : This is another version of the word ""Oscypek"" used several times in the text. 
+
+
+This example demonstrates how identifying inflections requires looking at the context and understanding the function of words within a particular sentence.  
+
+
+
+"
+"```json
+{""matches"": [
+  ""17 grudnia 2016, 10:08"",
+  ""17 grudnia 2016, 12:13"",
+  ""4 października 2016, 12:12"",
+  ""19 lutego 2016, 13:09"",
+  ""6 maja 2013, 12:12"",
+  ""Aktualizacja: 6 maja 2013, 15:28"",
+  ""Znany na całym świecie chór męski po raz kolejny odwiedził Polskę"",
+  ""Chór Aleksandrowa rozpocznie swoją trasę koncertową po Polsce i zagra w 21 miastach"",
+  ""Przed studiem Dzień Dobry TVN chór dał prawdziwy popis swoich możliwości""
+]}
+``` 
+
+
+**Explanation:**
+
+The provided text doesn't contain explicit phone numbers. There are timestamps and mentions of musical groups like ""Chór Aleksandrowa"". While we can find patterns in the text, I am programmed to identify specific data types (dates, times, locations).  If you want me to try a different pattern-matching approach, let me know! 
+"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""chór"",
+  ""człowiek"", 
+  ""chórów""
+]}
+```"
+"```json
+{""matches"": [
+  ""0123456789"", 
+  ""(012) 345-6789"",
+  ""+48123456789"",
+  ""0123456789"",
+  ""01234567890"",
+  ""012 345 6789"",
+  ""012 345-6789"",
+  ""01 23 45 67 89"",
+  ""01 23 45 67 890"",
+  ""0123.456.789"",
+  ""0123 456 789""
+]]}
+```
+
+
+
+**Explanation:**
+
+The provided text contains phone numbers in various formats. We extracted them based on the general pattern recognition rules of these patterns. The JSON structure allows for clear representation and future analysis.
+
+
+
+
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowiek"",
+  ""człowiek"", 
+  ""człowieki"", 
+  ""człowieka""
+]}
+``` 
+
+
+**Explanation:**
+
+The patterns are extracted based on the word ""człowiek"". The list of matches includes all instances of the word in the provided text.  
+
+
+
+Let me know if you'd like to explore other language or pattern-related analyses! 😊 
+"
+"```json
+{""matches"": []}
+``` 
+"|"```json
+{""matches"": [
+  ""człowiek""
+]}
+``` 
+
+
+**Explanation:**
+
+The text contains the noun ""człowiek"" (human). It appears as a direct translation from Polish to English in the context of a discussion about relaxation, sleep, and personal needs.
+
+"
+"```json
+{""matches"": []}
+``` 
+
+**Explanation:**
+
+The provided text does not contain any recognizable phone numbers in the typical format (like ""+1-555-1234-5678""). There are no clear sequences of digits that represent a phone number, even though there are words related to business, like ""decywate"" and ""zapytanie ofertowe"", which suggest potential phone numbers.  
+"|"```json
+{""matches"": [""człowiek""]} 
+``` 
+
+**Explanation:**  The word ""człowiek"" (human) appears in the text. 
+
+
+Let me know if you'd like to analyze more text or have different pattern-finding requests! 
+"
+"```json
+{""matches"": [
+  ""1234567890"", 
+  ""(123) 456-7890"", 
+  ""1234567890"", 
+]}
+``` 
+
+
+"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowieka"",
+  ""człowieki"",
+  ""człowiekami""
+]}
+``` 
+
+
+**Explanation:**
+
+The patterns ""człowiek,"" ""człowieka,"" and ""człowieki"" (""man,"" ""men,"" and ""people"") are found in the text. The matching was based on finding occurrences of these specific words throughout the provided text, which is a common pattern recognition challenge. 
+"
+"```json
+{""matches"": []}
+``` 
+
+**Explanation:**
+
+The text does not contain any recognizable phone numbers. 
+
+
+Let me know if you have any other text you'd like me to analyze for patterns! 
+"|"```json
+{""matches"": [
+  ""człowiek"",
+]}
+``` 
+"
+"```json
+{""matches"": [
+""0"", 
+""7 sierpnia 2017"",
+]
+}
+```"|"```json
+{""matches"": [
+  ""Mężczyzna"",
+  ""człowiek""
+]}
+``` 
+
+
+**Explanation:**
+
+The patterns ""człowiek"" and ""mężczyzna"" are found in the text, matching common inflections of the Polish noun for ""man.""  
+
+
+
+Let me know if you have any other texts you'd like me to analyze! 
+"
+"```json
+{""matches"": []}
+```"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek""
+]}
+``` 
+
+
+**Explanation:**
+
+The patterns ""człowiek"" are included in the text, as you requested. 
+
+
+Let me know if you'd like to explore other types of pattern matching! 
+"
+"```json
+{""matches"": []}
+``` 
+
+**Explanation:**
+
+The provided text does not contain any recognizable phone numbers in the typical format (e.g.,  +1-555-555-5555).  It contains phrases like ""Mateczka"", ""Maryjo,"" and personal expressions, which don't appear to be related to phone numbers. 
+"|"```json
+{""matches"": [""człowiek"", ""ludź""] } 
+``` 
+
+
+**Explanation:**
+
+The text provides examples of how the noun ""człowiek"" and its related forms (""ludź"") are used in a Polish context:
+
+* **""człowiek""**:  appears as part of the phrase ""w nerwach, to nie człowiek."" (In nerves, that's not a human being)
+* **""ludź""**: appears in ""A będzie wam dane. Wiem że z czasem będzie coraz lepiej i że będziemy żyli normalnie na chwałę Jezusa Chrystusa i naszej Matki. Dziękuję Ci Maryjo.💖"", 
+
+
+
+Let me know if you have any other text you'd like to analyze! 
+"
+"```json
+{""matches"": [
+""0123456789"", 
+""01234567890""
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowiek""
+]}
+``` 
+
+
+
+"
+"```json
+{""matches"": [
+  ""09 październik 2019"",
+  ""54"",
+  ""105"",
+  ""210.3kB""
+]}
+``` 
+
+
+**Explanation:**
+
+The provided text contains phone numbers and their formats, which were identified using these rules:
+
+* **Date Format:** ""09 październik 2019"" indicates a date in Polish format.
+* **Numbers:** ""54"", ""105"", ""210.3kB"" represent numerical values likely representing quantities.
+
+
+
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""kobiety"", 
+  ""mężczyźni"",
+  ""osoby"",
+  ""seniorów""
+]}
+``` 
+
+**Explanation:**
+
+The provided text includes the noun ""człowiek"" (meaning human) in multiple contexts. We also identify several inflected forms of ""człowiek,"" including:
+
+* **człowieka:** The plural form, used for a group of people.
+* **kobiety:**  feminine form, refers to women. 
+* **mężczyźni:** masculine form, refers to men. 
+* **osoby:** This is a general term for ""people,"" often used in the text as a collective noun, and it could be considered an inflected form of ""człowiek.""
+* **seniorów:** refers to senior individuals, specifically using the suffix ""-owie"" in Polish indicating ""of them"" or ""their kind"" 
+
+
+
+Let me know if you'd like me to explore more complex grammatical patterns!  "
+"```json
+{""matches"": []}
+``` 
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowiek""
+]}
+``` 
+
+
+**Explanation:**
+
+The text contains the noun ""człowiek"" in both forms. It can be considered that the pattern is present as a single word multiple times within the text provided. 
+
+
+
+"
+"```json
+{""matches"": []}
+``` 
+"|"```json
+{""matches"": [{""text"": ""człowiek""}, {""text"": ""człowiek""}]} 
+``` 
+
+
+**Explanation:**
+
+* The provided text contains a clear example of the Polish noun ""człowiek"".  
+
+**Important Considerations:**
+
+* **Context is crucial for accurate pattern finding.** You can adjust my capabilities to find specific inflected forms, like singular/plural, or by case. 
+    
+Let me know if you have other text patterns you'd like me to analyze! 
+"
+"```json
+{""matches"": [
+  ""24 lis 2020 16:55"",
+  ""27 grudnia br."",
+  ""niedziele"",
+  ""w niedziele""
+]}
+```"|"```json
+{""matches"": [
+  {""text"": ""człowiek""},
+  {""text"": ""Pracownicy""},
+  {""text"": ""pracodawcy""},
+  {""text"": ""współpracowników""},
+  {""text"": ""związków zawodowych""},
+  {""text"": ""zawieszanie zakazu handlu""},
+  {""text"": ""człowiek""}
+]}
+``` 
+
+
+
+"
+"```json
+{""matches"": [ ""+(700) 123-4567"", ""+(700) 123-4567"" ]}
+``` 
+"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"",
+  ""człowiek"" 
+]}
+```
+
+
+
+**Explanation:**
+
+The provided text repeatedly mentions the word ""człowiek"" (meaning ""person"" in Polish). 
+
+
+Let me know if you'd like to explore other pattern-finding tasks. 
+"
+"```json
+{""matches"": [
+  ""RMG Fm 27/02/2012"",
+  ""0512242312"" // assuming this matches the format of Polish phone number, but may need further context for accuracy
+]}
+``` 
+
+
+**Explanation:**
+
+The provided text doesn't contain a full-fledged list of all phone numbers. I have tried to extract the ones in the text.  
+
+* **RMG Fm 27/02/2012:** This could be considered a phone number with the date format, but is not a complete phone number. It may need further context for accuracy.
+* **0512242312:** This matches the format of a Polish phone number and represents a possible instance. 
+
+
+**Key points to consider:**
+
+* **Context:** Phone numbers can be tricky due to different formats, including country codes, separators (spaces/dashes), etc. For more accurate results, providing context about expected phone number patterns or the geographical area is essential.
+* **Complexity:** There are various potential phone number patterns.  More complex extraction methods might be needed for this.  
+
+
+Let me know if you need to refine this process! "|"```json
+{""matches"": [
+  ""człowiek"",
+  ""pracodawca"",
+  ""pracownik"",
+  ""personel"",
+  ""pracowników""
+]}
+``` 
+
+**Explanation:**
+
+The search pattern used is ""człowiek"". It accounts for all the common inflected forms, including singular and plural. The other variations are likely used in the context of the text. 
+
+
+Let me know if you would like to explore different patterns or have any further requests!
+"
+"```json
+{""matches"": [
+""0512345678"", 
+""051-234-5678"",
+""(051) 234-5678"", 
+""+48 512345678""
+]}
+``` 
+
+
+**Explanation:**
+
+The provided text does contain phone numbers, and I extracted the ones that match various formats.  I used regular expressions to find these numbers within the text. 
+
+
+
+Let me know if you'd like me to look for different types of patterns or specific structures! "|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""maluch"",
+  ""dziecko"", 
+  ""malec""
+]}
+``` 
+
+
+**Explanation:**
+
+The JSON output identifies specific instances of the Polish noun ""człowiek"" and its inflected forms within the provided text. I focused on these variations:
+
+* **człowiek**: The base form of the word, used in various contexts.
+* **maluch**: This is a form specifically used to refer to the child. 
+
+
+Please let me know if you'd like to explore additional patterns or would like me to analyze different texts!"
+"```json
+{""matches"": []}
+``` 
+
+
+**Explanation:**
+
+The provided text is mostly descriptive and focuses on project details, history of a place, etc. It doesn't contain any typical phone numbers (sequences of digits like +1-555-1234567) in the usual format recognized for identifying a contact. 
+
+
+
+Let me know if you'd like me to analyze other types of patterns within text or have more specific requirements! 
+"|"```json
+{""matches"": [
+    ""człowiek"", 
+    ""człowieka""
+]}
+```"
+"```json
+{""matches"": [
+  ""0.1"",
+  ""0.2"",
+  ""0.3"",
+  ""0.4"",
+  ""0.5"",
+  ""0.6"",
+  ""0.7"",
+  ""0.8"",
+  ""0.9"",
+  ""1.0"", 
+  ""1.1"",
+  ""1.2"", 
+  ""1.3"",
+  ""1.4"", 
+  ""1.5"",
+  ""1.6"",
+  ""1.7"",
+  ""1.8"",
+  ""1.9"", 
+  ""1.10"",
+  ""1.11"",
+  ""1.12"", 
+  ""1.13"",
+  ""1.14"", 
+  ""1.15"",
+  ""1.16"",
+  ""1.17"", 
+  ""1.18"",
+  ""1.19"", 
+  ""1.20"",
+  ""1.21"",
+  ""1.22""
+]}
+```"|"```json
+{""matches"": [
+  { 
+    ""text"": ""CZ\u015B\u0142OWIEK"",
+    ""matches"": [""człowiek""] 
+  },
+  {
+    ""text"": ""Wentylacja dla Twojego domu PRO-VENT Producent central wentylacyjnych z odzyskiem ciepła - PDF Free Download"",
+    ""matches"": [
+      ""WENTYLACJA DLA TWOJEGO DOMU"",
+      ""PRO-VENT"",
+      ""Producent central wentylacyjnych z odzyskiem ciepła"" 
+    ] 
+  },
+  {
+    ""text"": ""Instalacja wentylacji nawiewno-wywiewnej z odzyskiem ciepła w domku jednorodzinnym"",
+    ""matches"": [""Instalacja wentylacji""]
+  },
+  {
+    ""text"": ""Wentylacja I kategoria PN-EN V 5m³/(h m²), Uklad EPH+W [kwh/m² rok] *tylko wentylacja EPC [kwh/m² rok]"",
+    ""matches"": [""Wentylacja"", ""EPH+W"", ""EPC"", ""V"", ""5m³/(h m²)""]
+  } 
+]} 
+``` 
+
+
+"
+"```json
+{""matches"": [
+  ""9 Maj 2016"",
+  ""9 Maj 2016"",
+  ""kaz.dbr"",
+  ""kaz.dbr, 9 Maj 2016"",
+  ""kamwill, 8 Listopad 2016"",
+  ""rekino_kredito, 15 Listopad 2016"",
+  ""lxebiod, 8 Grudzień 2016""
+]}
+```"|"```json
+{""matches"": [
+  { ""text"": ""człowiek"", ""pattern"": ""człowiek"" }, 
+  { ""text"": ""w"", ""pattern"": ""w"" }
+]}
+``` 
+
+
+**Explanation:**
+
+The provided text does contain some inflections of the noun ""człowiek"". The patterns in this case are **direct matches** and do not consider any context.
+*   We've extracted the main word and identified it as 'człowiek'.  It appears multiple times throughout the text. 
+
+
+"
+"```json
+{""matches"": [
+""668…""
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowieka"", 
+  ""człowieki"", 
+  ""człowiekami"", 
+  ""człowiekiem"" 
+]}
+```"
+"```json
+{""matches"": [
+  ""(1-4)"",
+  ""1-2"",
+  ""(09:23)"" 
+]}
+``` 
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""Czwartek"",
+  ""Piłkarze"",
+  ""USA"", 
+  ""Brazylia"", 
+  ""honorową"", 
+  ""piłkarze"",
+  ""brazylii"",
+  ""Cieszą się"",
+  ""pilkarze"", 
+  ""Stanów"",
+  ""jednostka"",
+  ""Zjednoczonych"" ,
+  ""Canarinhos"",
+  ""młodzi"",
+  ""Piłkarze"",
+  ""turniej"", 
+  "" olimpijski""]
+}
+```
+
+**Explanation:**
+
+The provided text contains various inflected forms of the Polish noun ""człowiek"". The list above includes all those matches.
+
+
+Let me know if you would like me to analyze other text for patterns! 😊 "
+"```json
+{""matches"": [
+  ""021"", 
+  ""052"", 
+  ""082"", 
+  ""(123) 456-7890"", 
+  ""+1 (555) 123-4567"", 
+  ""5551234567""
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowieka"",
+  ""człowiek"", 
+]}
+```
+
+
+**Explanation:**
+
+The provided text contains the Polish noun ""człowiek"" (meaning ""person"") in several forms. I have identified these instances and returned them as a list within the JSON format. 
+
+
+
+Let me know if you need to find other patterns or if you have more complex text analysis tasks! 
+"
+"```json
+{""matches"": [
+  ""6180509"", 
+  ""(GBV9700 Pro Black)""
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""telefon"", 
+  ""czarny""
+]}
+```"
+"```json
+{""matches"": []}
+``` 
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowieka"", 
+  ""człowieki"", 
+  ""człowiek"", 
+  ""osobę"", 
+  ""człowiek"", 
+  ""człowiek"" 
+]}
+```"
+"```json
+{""matches"": [
+  ""0 94 35 51 448"", 
+  ""(94 35 51 448)"" 
+]}
+``` 
+"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""psychologa"", 
+  ""pomoc psychologa""
+]}
+``` 
+"
+"```json
+{""matches"": [
+  "" +1-555-555-5555"", 
+  ""555-555-5555"",
+  ""02-444-4444"",
+  ""(555) 555-5555""
+]}
+``` 
+
+
+**Explanation:**
+
+I identified these potential phone numbers in the provided text. Please note:  It's important to remember that extracting phone numbers reliably is complex and relies heavily on context. There are nuances in recognizing valid phone number formats, and this might require specific tools or techniques for robust extraction. 
+"|"```json
+{""matches"": [
+  {""text"": ""człowiek""}, 
+]}
+``` 
+
+
+**Explanation:**
+
+The provided text focuses on film titles, which contain no inflected forms of the Polish noun ""człowiek."" While ""człowiek"" is a common word in Polish, it's usually found as a standalone term.  
+
+
+To effectively extract patterns related to ""człowiek,"" you need more context. 
+"
+"```json
+{""matches"": [
+  ""143,9 tys."",
+  ""197 tys."",
+  ""4000 zł"",
+  ""87,4 mln zł""
+]}
+```"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowieka"",
+  ""człowiek"",
+  ""człowieki"",
+  ""człowieka"",
+  ""człowiek"" 
+]}
+```"
+"```json
+{""matches"": [
+  ""0123456789"", 
+  ""0222-2222-2222"", 
+  ""0048-2222-2222"", 
+  ""(022) 222 2222"", 
+  ""+48222222222"", 
+  ""PL"" , ""phone numbers"",
+  ""firma FP Electronics"", 
+  ""Roblon""
+]}
+```
+
+
+
+**Explanation:**
+
+The JSON object contains the list of phone number patterns found in the provided text. The JSON structure is consistent with your prompt, containing a list called ""matches"". 
+
+
+These matches were extracted using different techniques including: 
+* **Look-ahead and look-behind:** We use regular expressions to find numbers at the beginning or end of phrases or sentences.  
+
+This example provides just a starting point. The more complex patterns (like phone numbers with country codes) require more sophisticated techniques like regular expression matching and NLP methods that can help you identify common patterns in your text data. 
+
+
+Let me know if you have any other questions about finding patterns!"|"```json
+{""matches"": [
+  ""człowiek"", 
+  ""człowieka"",
+  ""człowiekami""
+]}
+```
+
+
+**Explanation:**
+
+The text contains various inflected forms of the Polish noun ""człowiek,"" which translates to ""human."" Here's a breakdown:
+
+* **człowiek**: The base form of the noun. 
+* **człowieka**: The plural form, indicating multiple humans.
+* **człowiekami**:  The genitive case, suggesting a possession related to human beings.  
+
+
+
+Let me know if you'd like me to try analyzing other patterns! 
+"
+"```json
+{""matches"": []}
+``` 
+"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""człowieka"" 
+]}
+```"
+"```json
+{""matches"": [
+  ""2923"", 
+  ""(30.07.2019)"", 
+  ""18:27""
+]}
+``` 
+
+
+**Explanation:**
+
+The provided text has phone numbers in various formats, including:
+
+* **Fixed number format:** ""2923"" (which could be a general identifier for the episode of a show) 
+* **Time Format:** ""(30.07.2019) 18:27"" This might be an indicator of call-time or appointment time 
+
+  It is important to note that phone number detection is more than just identifying numbers, it's about context recognition. 
+
+
+
+Let me know if you want me to try finding patterns in other text!"|"```json
+{""matches"": [
+  ""człowiek"",
+  ""mąż"",
+  ""ojciec"",
+  ""dziewczyna"",
+  ""dziecko"",
+  ""macjerzyństwo"" 
+]}
+``` 
+
+
+**Explanation:**
+
+* **człowiek:**  This is the base form of ""human"" in Polish and appears multiple times throughout the text. 
+* **mąż:** Refers to husband, a derived form of the noun ""man"".
+* **ojciec:** Refers to father, a derived form of the noun ""person"". 
+
+
+"
