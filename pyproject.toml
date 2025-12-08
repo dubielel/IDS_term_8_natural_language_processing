@@ -12,6 +12,7 @@ dependencies = [
     "numpy>=2.3.5",
     "ollama>=0.6.1",
     "pandas>=2.3.3",
+    "qdrant-client>=1.16.1",
     "rapidfuzz>=3.14.3",
     "regex>=2025.11.3",
     "requests>=2.32.5",
