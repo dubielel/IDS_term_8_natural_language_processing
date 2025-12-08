@@ -1,0 +1,1202 @@
+[
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.1,
+    "response_limit": 512,
+    "response": "",
+    "duration_seconds": 0.2905999159993371
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.1,
+    "response_limit": 1024,
+    "response": "",
+    "duration_seconds": 0.17451420900033554
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.1,
+    "response_limit": 2048,
+    "response": "",
+    "duration_seconds": 0.17607329100064817
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.3,
+    "response_limit": 512,
+    "response": "",
+    "duration_seconds": 0.1952326249993348
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.3,
+    "response_limit": 1024,
+    "response": "<|begin_query_id|>Q53074962<|end_query_id|>",
+    "duration_seconds": 0.5074803329989663
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.3,
+    "response_limit": 2048,
+    "response": "",
+    "duration_seconds": 0.19365941599971848
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.5,
+    "response_limit": 512,
+    "response": "",
+    "duration_seconds": 0.16963133299941546
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.5,
+    "response_limit": 1024,
+    "response": "",
+    "duration_seconds": 0.17441999999937252
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.5,
+    "response_limit": 2048,
+    "response": "",
+    "duration_seconds": 0.1733818329994392
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.7,
+    "response_limit": 512,
+    "response": "",
+    "duration_seconds": 0.17317949999778648
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.7,
+    "response_limit": 1024,
+    "response": "",
+    "duration_seconds": 0.17028920799930347
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.7,
+    "response_limit": 2048,
+    "response": "",
+    "duration_seconds": 0.16893462500229361
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 1.0,
+    "response_limit": 512,
+    "response": "",
+    "duration_seconds": 0.16763887500201236
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 1.0,
+    "response_limit": 1024,
+    "response": "",
+    "duration_seconds": 0.16650937499798601
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 1.0,
+    "response_limit": 2048,
+    "response": "<|begin_query_id|>Q517268093<|end_query_id|>",
+    "duration_seconds": 0.496917124997708
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.1,
+    "response_limit": 512,
+    "response": "",
+    "duration_seconds": 0.16448112500074785
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.1,
+    "response_limit": 1024,
+    "response": "",
+    "duration_seconds": 0.16317041699949186
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.1,
+    "response_limit": 2048,
+    "response": "",
+    "duration_seconds": 0.16449999999895226
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.3,
+    "response_limit": 512,
+    "response": "",
+    "duration_seconds": 0.1637738339995849
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.3,
+    "response_limit": 1024,
+    "response": "",
+    "duration_seconds": 0.16471020899916766
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.3,
+    "response_limit": 2048,
+    "response": "",
+    "duration_seconds": 0.16347054199650302
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.5,
+    "response_limit": 512,
+    "response": "",
+    "duration_seconds": 0.163531291000254
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.5,
+    "response_limit": 1024,
+    "response": "",
+    "duration_seconds": 0.16256520800016006
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.5,
+    "response_limit": 2048,
+    "response": "",
+    "duration_seconds": 0.16363812499912456
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.7,
+    "response_limit": 512,
+    "response": "",
+    "duration_seconds": 0.1620755410003767
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.7,
+    "response_limit": 1024,
+    "response": "<|begin_query_id|>Q502714863<|end_query_id|>",
+    "duration_seconds": 0.49422016700191307
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.7,
+    "response_limit": 2048,
+    "response": "<|begin_query_id|>Q5209637814<|end_query_id|>",
+    "duration_seconds": 0.5090777920013352
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 1.0,
+    "response_limit": 512,
+    "response": "",
+    "duration_seconds": 0.16349000000263914
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 1.0,
+    "response_limit": 1024,
+    "response": "",
+    "duration_seconds": 0.16271216699897195
+  },
+  {
+    "model": "SpeakLeash/bielik-1.5b-v3.0-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 1.0,
+    "response_limit": 2048,
+    "response": "",
+    "duration_seconds": 0.16316470799938543
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "CPU",
+    "temperature": 0.1,
+    "response_limit": 512,
+    "response": "Na Wawelu, g\u00f3rou w s\u0142o\u0144cu z\u0142otej, \nStaje Wawel, serce Krakowa w sercu.\nSmok ze strza\u0142k\u0105, z korpusem g\u0142adkim,\nWspiera kr\u00f3la, a historia wci\u0105\u017c \u017cywa.\n\nRzeka \u0142\u0105cz\u0105ca, d\u0142ugi czas przebija\u0142a,\nDo Wawelu przyci\u0105ga\u0142a, i serca \u0142\u0105czy\u0142a. \nNajpi\u0119kniejsze miejsce na Ziemi. \nKrakowskie Smoku Wawelskim - kr\u00f3lestwo w szeptaniu. \n\n\n",
+    "duration_seconds": 2.039757999998983
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "CPU",
+    "temperature": 0.1,
+    "response_limit": 1024,
+    "response": "Na Wawelu, w centrum miasta,\nWawelski Smok, majestatyczny wzrok.\nOd czas\u00f3w dawnych, legenda si\u0119 powiada,\nPisa\u0144ce i chwila, kr\u00f3lewsko w ogniu.\n\nSmakiem historii, barwy i d\u017awi\u0119k\u00f3w, \nNa szczytach wspomnie\u0144, tam jest moc. \nZiele\u0144, wiatru, a s\u0142o\u0144ca promie\u0144,\nKrakowa na tle g\u00f3r, pi\u0119kny, bezkonfliktowy sen.\n\nWiatr wskrzesza rytm dawnych czas\u00f3w,\nSmok Wawelski, w historii zapisany. \nNa wiatraku szeptaj\u0105 s\u0142owa dawne, \nLecz w jego oczach wci\u0105\u017c widzimy \u015bwiat. \n\n\n",
+    "duration_seconds": 2.5715721660017152
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "CPU",
+    "temperature": 0.1,
+    "response_limit": 2048,
+    "response": "Na Wawelu, na szczycie wznosi si\u0119, \nS\u0142o\u0144ce na niebie roz\u015bwietla, zieleni.\nSmok Wawelski, legenda i fascyna,\nW historii Polski, jego kszta\u0142t wci\u0105\u017c.\n\nZamek, w kt\u00f3rym kr\u00f3l mieszka\u0142 z bogactwem,\nTeraz muzeum, gdzie czas si\u0119 zatrzymuje. \nWiersze o Walach i wojnach zbrojnych, \nNa wizerunku smoka, historia si\u0119 zbudowa\u0142a.\n\nNowe generacje przygl\u0105daj\u0105 si\u0119, \nZ dalek\u0105 perspektywy, historii si\u0119 ufasz.\nSmok Wawelski na Wawelu, kr\u00f3lestwo w ramionach, \nW Krakowie - miasto pi\u0119kne i pe\u0142ne tajemnic.\n",
+    "duration_seconds": 2.571722458000295
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "CPU",
+    "temperature": 0.3,
+    "response_limit": 512,
+    "response": "Na wzg\u00f3rzu, w cieniu, majestatyczny,\nWawelski Smok, na tle miasta patrzy.\nOd stuleci stoj\u0105c, dumny i szlachetny,\nPrzesy\u0142a symbolik\u0119, histori\u0105 wzd\u0142u\u017c.\n\nG\u0142adka g\u0142owa, z kamienia pi\u0119kna, \nNa szczyt wy\u0142aniaj\u0105 si\u0119 wiatr i s\u0142o\u0144ce.\nW Wawelskim sercu, legenda \u017cywa, \nD\u0142uga opowie\u015b\u0107 o dawnych czasach. \n\nDzisiaj t\u0142umy zbieraj\u0105 si\u0119 na jego miejscu, \nP\u0142yn\u0105 tam historie, emocje, i ch\u00f3r. \nSmok Wawelski, mistrz widzenia i czucia, \nW Krakowie czuje si\u0119 jak kr\u00f3l, tak bogaty i pi\u0119kny.  \n\n\n",
+    "duration_seconds": 2.7506314999991446
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "CPU",
+    "temperature": 0.3,
+    "response_limit": 1024,
+    "response": "Na Wawelu, wysoko w g\u00f3rach zielonych,\nWachne silne i majestatyczne miasto.\nSmok Wawelski, symbol Krakowa's \u015bliczny,\nOd lat jego majestyczno\u015b\u0107 nie zmienie si\u0119.\n\nSzczyty wie\u017c\u00f3w, strze\u017ce go z dalek\u0105 odleg\u0142o\u015bci,\nD\u017awi\u0119kiem wiatru i dzwonk\u00f3w weso\u0142ych.\nW cieniu mrocznego, ale tajemniczego, dzia\u0142u,\nKrakowskie serce, zawsze w nim dostrzec. \n\n\n",
+    "duration_seconds": 1.879597000002832
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "CPU",
+    "temperature": 0.3,
+    "response_limit": 2048,
+    "response": "Na Wawelu, zielony szczyt,\nSmok Wawelski w ogniu zaszczyty.\nPi\u0119kny widok, historia chwieje si\u0119,\nW Krakowie, tam skarb w mgnieniu si\u0119.\n\nG\u00f3rze wznosz\u0105 si\u0119 do nieba, \nTym szlachetnym wzorem,\nA na szczycie, kr\u00f3l ukazuj\u0105cy,\nCz\u0142owiek si\u0119gaj\u0105c, d\u0105\u017c\u0105c do celu.\n\nWolno\u015b\u0107 i wiara w tym miejscu,\nW\u0105tpliwo\u015bci zostaj\u0105 zatarte.\nKrak\u00f3w, miasto legendy, \nSmok Wawelski, pi\u0119kny w sercu. \n\n\n",
+    "duration_seconds": 2.241597707998153
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "CPU",
+    "temperature": 0.5,
+    "response_limit": 512,
+    "response": "Na Wawelu, w krajobrazie g\u00f3rnym,\nW\u0142adz\u0119 w swoich ramionach wyczuwa\u0142. \nSmok Wawelski, legenda i mistrz, \nTwierdza z dusz\u0105, mistero z marze\u0144.\n\nZamek kr\u00f3l\u00f3w na rozkaz\u00f3w g\u0142osi,\nKr\u00f3lestwa w historii rozbudowy.\nNa wzg\u00f3rzu wie\u017ce majestatycznie, \nW Wawelu, serce Polski od zawsze.\n\nDzielny smok, w rytmie wiatru, \nPami\u0119\u0107 o dawnych czasach, z przechwytem.\nW Krakowie, na Wawelu, w sercach ludziach,\nLegenda i historia, w wiecznym blasku.\n\n\n",
+    "duration_seconds": 2.4689048750005895
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "CPU",
+    "temperature": 0.5,
+    "response_limit": 1024,
+    "response": "Na Wawelu, g\u00f3ruj\u0105cy cie\u0144,\nSmok Wawelski, mistyczny i cenn.\nZ kamienia wzniesiony z czas\u00f3w dawnych,\nJego g\u0142owa do nieba wznosi si\u0119 w sennym.\n\nW sercach Polak\u00f3w wci\u0105\u017c jego widok jest,\nOdwieczn\u0105 legend\u0105, niezwyk\u0142ym pi\u0119knem.\nKszta\u0142tem imponuj\u0105cym, w ogniu historii,\nPi\u0119kny symbol Krakowa, niezatarty. \n\n\n",
+    "duration_seconds": 1.6644017090002308
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "CPU",
+    "temperature": 0.5,
+    "response_limit": 2048,
+    "response": "Na Wawelu, w cieniu zielonych drzew,\nSt\u0105d widok na miasto, co si\u0119 rozlew.\nSmok Wawelski, symbol dzielno\u015bci i sprawiedliwo\u015bci, \nW rytmie historii, jego historia p\u0142ynie.\n\n\n",
+    "duration_seconds": 0.8636837500016554
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "CPU",
+    "temperature": 0.7,
+    "response_limit": 512,
+    "response": "Na Wawelu g\u00f3ra, w s\u0142o\u0144cu b\u0142yszczy,\nTam wznosi si\u0119 Smok, mistrz z czas\u00f3w dawnych.\nZamek kr\u00f3lewskiego, w niebie sk\u0142ania si\u0119,\nTym wygl\u0105d majestatyczny, na zawsze b\u0119dzie si\u0119 \u015bmia\u0107. \n\n \n",
+    "duration_seconds": 1.0615962920019228
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "CPU",
+    "temperature": 0.7,
+    "response_limit": 1024,
+    "response": "Na Wawelu, g\u00f3ra majestatyczna,\nSmuk\u0142y Wawel, serce Krakowa's \u015bmia\u0142!\nWiewi\u00f3rka w niebie, na wierzchu le\u015bny,\nTajemnica historyczna, do dzi\u015b rozgrzewa si\u0119.\n\n \n",
+    "duration_seconds": 1.0301800839988573
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "CPU",
+    "temperature": 0.7,
+    "response_limit": 2048,
+    "response": "Na Wawelu, wznosi si\u0119 Smok,\nTwarz z kamienia, wizja mistyczna.\nD\u017awi\u0119ki historii w jego uszach gromadzi,\nW Krakowie's serce, co w ogniu p\u0142onie. \n\n\n \n**Explanation:**\n\n* **Smok na Wawelu:** Directly references the \"Smok\" and its location on Wawel Hill.  \n* **Wizja mistyczna:** The Smok is a symbol of power and history - evoking a sense of awe and mystery.\n* **D\u017awi\u0119ki historii w jego uszach gromadzi:** This line implies that the Smok has heard many stories throughout the years, adding to its significance. \n* **W Krakowie's serce:**  \u201cHeart of Krakow\" connects the subject with the city itself.\n* **Ogniem p\u0142onie:**  The final line adds a dynamic imagery about the Smok\u2019s enduring presence and strength.\n\n\nLet me know if you'd like to explore other themes or styles for your poem! \n",
+    "duration_seconds": 3.4378471249983704
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "CPU",
+    "temperature": 1.0,
+    "response_limit": 512,
+    "response": "Na Wawelu wznosi si\u0119 misternie,\nSmok Wawelski, symbol miasta.\nD\u0142uga historia w ogniu p\u0142onie,\nW rytmie wiatru, zmys\u0142 w mrozie.\n\nSzczyt wiekowy, barwny i majestatyczny,\nElegancki smok, w gwiezdnej \u015bwietle.\nNa co dzie\u0144 i w nocy nieustannie patrzy,\nWspieraj\u0105c Krak\u00f3w, jego pi\u0119kno. \n\nPatrona miasta, w sercu historii,\nW Wawelu, w kr\u00f3lestwie, pe\u0142nym mocy.\nZ ka\u017cdym rokiem, w oczach p\u0142ynie,\nWolno\u015b\u0107 i nadzieja, w pi\u0119knym szale. \n\n\n",
+    "duration_seconds": 2.3793299999997544
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "CPU",
+    "temperature": 1.0,
+    "response_limit": 1024,
+    "response": "Na Wawelu, w\u015br\u00f3d zieleni wysoki,\nWawelski Smok, w majestatycznej krasie. \nStoi na tarasach, w sercu miasta, \nPrzez stulecia fascynuje i wita. \n\n\n",
+    "duration_seconds": 0.924298791000183
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "CPU",
+    "temperature": 1.0,
+    "response_limit": 2048,
+    "response": "Na szczycie Wawelu, wysoko w niebie,\nWiewi\u00f3rka, symbol Polski, na czele. \nSmok z kamienia w d\u0142oni, bogato w misterii,\nKrak\u00f3w w jego oczach, historia w ogniu.\n\n \n  \n",
+    "duration_seconds": 1.0143599580005684
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "GPU",
+    "temperature": 0.1,
+    "response_limit": 512,
+    "response": "Na Wawelu, w g\u00f3rach zielonych,\nSmuk\u0142y Smok, z\u0142oty na tle czerwonym.\nW cieniu wiekowy i bogaty historycznie, \nGwiazda Krakowa, niezwyk\u0142e widoki.\n\nZ malowniczych widok\u00f3w do strefy historycznej,\nKrak\u00f3w z bliska - kr\u00f3tki spacer w atmosferze magicznej.\nSztuka i pi\u0119kno - na Wawelu wspaniale, \nSmok Wawelski \u2013 symbol miasta, bezcenny!\n\n\n",
+    "duration_seconds": 1.7523187500009954
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "GPU",
+    "temperature": 0.1,
+    "response_limit": 1024,
+    "response": "Na Wawelu, w\u015br\u00f3d wzg\u00f3rz zielonych,\nWeso\u0142a historia w s\u0142o\u0144cu si\u0119 o\u017cywia.\nSmok Wawelski, symbol miasta, wschodzi, \nI na jego twarzy zbudowany jest wiatr.\n\nRze\u017aba w metalu, barwa i kszta\u0142t,\nOdkrywaj\u0105c dawny blask i mistrzowskie.\nZ ka\u017cdym dniem od wiek\u00f3w, w duszy go wnika, \nKrak\u00f3w wspomina o Smoku Wawelskim!\n\nW rytm historii, w blasku s\u0142onecznym,\nNa szczycie Wawelu, w g\u00f3rskiej krajobrazie. \nSmok Wawelski, niepowtarzalny widok,\nZjednoczony z histori\u0105, pi\u0119kno\u015b\u0107 niesko\u0144czona. \n\n\n",
+    "duration_seconds": 2.6910874169989256
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "GPU",
+    "temperature": 0.1,
+    "response_limit": 2048,
+    "response": "Na Wawelu, wznosi si\u0119 majestatycznie,\nSmok Wawelski, symbol Krakowa, w niebie.\nS\u0142o\u0144ce gra na blasku jego rz\u0119s\u00f3w,\nW historii Polski, jego legenda \u017cyje.\n\nZ dawnych czas\u00f3w, po\u015br\u00f3d wiek\u00f3w,\nZatrzymajmy si\u0119, by od razu zobaczy\u0107.\nGwiazda w blasku, majestatyczne,\nSmok Wawelski, na zawsze w pami\u0119ci. \n\n\n\n",
+    "duration_seconds": 1.6028717500012135
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "GPU",
+    "temperature": 0.3,
+    "response_limit": 512,
+    "response": "Na Wawelu, w krajobrazach szlachetnych,\nWazylem si\u0119 w Krakowie, g\u0142adka historia.\nW smoku z kamienia, majestatyczny,\nKrak\u00f3w kr\u00f3lewsk\u0105 legend\u0105 o\u017cywia.\n\n \n",
+    "duration_seconds": 0.8962039580001147
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "GPU",
+    "temperature": 0.3,
+    "response_limit": 1024,
+    "response": "Na Wawelu, g\u00f3rou wschodz\u0105c\u0105, \nSmakiem historii, wiatr otacza.\nSmok Wawelski, symbol dawnej mocy,\nW oczach widz\u00f3w - prawdziwy kr\u00f3lewsky.\n\nCzarny, b\u0142yszcz\u0105cy, z szpic\u00f3w udekorowany,\nStoi na placu, w rytmach dawnych. \nS\u0142aw\u0105 i legend\u0105 nasycony,\nKrakowski Smok Wawel - niezapomniany mistrz.\n\n\n",
+    "duration_seconds": 1.7047193329999573
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "GPU",
+    "temperature": 0.3,
+    "response_limit": 2048,
+    "response": "Na Wawelu, w g\u00f3rach zielonych,\nWawelski Smok, dumny i pi\u0119kny,\nZ wielkim majestatem weso\u0142y, \nI histori\u0119 w oczach niesprawiedliwego.\n\nW jego owi\u0119dach wiatr szarpie,\nNa dnie miasta, cichemu mroku,\nGwiazdami \u015bwiec\u0105c\u0105, barwna,\nTam, gdzie serce Krakowa, znowu si\u0119 budzi. \n\n\n",
+    "duration_seconds": 1.6365010419976898
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "GPU",
+    "temperature": 0.5,
+    "response_limit": 512,
+    "response": "Na Wawelu, w centrum miasta,\nStoi majestatyczny Smok Wawelski.\nZ czarnej bry\u0142y, w niebo wznosi si\u0119,\nW blasku s\u0142o\u0144ca, jego pi\u0119kno roz\u015bwietla.\n\nKrzykn\u0105c\u0105 histori\u0119 przekazuje,\nOd czas\u00f3w staro\u017cytnych do naszych dni.\nSzlachetno\u015b\u0107 i dum\u0105, barwa mistyczna, \nNa Wawelu Smok, w sercu miasta.\n\nW\u015br\u00f3d wie\u017c i kamieni majestatycznych,\nUczestniczy w historii, w rytmach krajobrazu.\nS\u0142aw\u0119 i legend\u0119 w sobie nosi,\nSmok Wawelski, symbol Krakowa. \n\n\n",
+    "duration_seconds": 2.362591375000193
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "GPU",
+    "temperature": 0.5,
+    "response_limit": 1024,
+    "response": "Na Wawelu, w s\u0142o\u0144cu, w blasku, \nW\u0142adca miasta, Smutek Wawelski.\nZamek stoi, jak stw\u00f3rcy czasu,\nSzale\u0144cza historia, bez ko\u0144ca i mroku.\n\nW cieniu kamiennych mur\u00f3w,\nGwiazdy od lat si\u0119 tam chowaj\u0105.\nPo\u015br\u00f3d wiek\u00f3w i historii, \nWawelskie serce w rytm wolno\u015bci.\n\nWiatr wibruje, fale tr\u0105c\u0105,\nSzept dziej\u00f3w, w ciszy nieustannie.\nSmok Wawelski z majestatem kr\u00f3luje,\nZamek na wzg\u00f3rzu, w sercu miasta. \n\n\n",
+    "duration_seconds": 2.323378542001592
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "GPU",
+    "temperature": 0.5,
+    "response_limit": 2048,
+    "response": "Na Wawelu, gdzie serce miasta bije,\nWiewi\u00f3rka w tle, z br\u0105zu i z\u0142ota szept.\nSmok Wawelski, symbol niezmiernej si\u0142y, \nOd stuleci w historii, u\u015bmiech dla wszystkich.\n\nZamek kr\u00f3lewski, czas\u00f3w dawnych szeptu,\nNa szczycie wie\u017cy, majestatyczny wygl\u0105d. \nW cieniu d\u017cungli, histori\u0119 przekazania, \nKrakowa si\u0119 k\u0142ania, w tej magicznej przestrzeni.\n\nLusterka b\u0142yszcz\u0105, s\u0142o\u0144ce \u015bwieci na twarzy, \nI Smok Wawelski, w rytm wiatru, ta\u0144cz\u0105cy.  \nHistoria w oczach, odtwarzaj\u0105c czas, \nW Krakowie na Wawelu, serce pi\u0119kna nieustannie. \n\n\n",
+    "duration_seconds": 2.836432000000059
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "GPU",
+    "temperature": 0.7,
+    "response_limit": 512,
+    "response": "Na Wawelu, w samym sercu miasta,\nStoi Smok, mistrz i symbol niezwyk\u0142y.\nW cieniu historii, w blasku s\u0142o\u0144ca,\nSzczytny wiatr bawi, na jego szczycie.\n\nOd wiek\u00f3w wznosi si\u0119 na b\u0142\u0119kitnym niebie,\nA w jego oczach wci\u0105\u017c widzisz ch\u0119\u0107 do \u017cycia.\nZ ka\u017cdym krokiem, serce oddech\u00f3w ucieka,\nW Wawelu kr\u00f3luje Smok, w wieczno\u015bci cichym \u015bpiewem. \n\n\n",
+    "duration_seconds": 1.8337557919985557
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "GPU",
+    "temperature": 0.7,
+    "response_limit": 1024,
+    "response": "Na Wawelu, w Krakowie, majestatyczny,\nWawelski Smok, kr\u00f3lewsk\u0105 histori\u0105 bacz,\nZ brzechw\u0105 cienia, g\u00f3ruje nad miastem,\nD\u017awi\u0119kiem legend, w sercach u\u015bmiechu i \u017calu.\n\nSzlachectwo kr\u00f3lewsko w ogniu ognia,\nW ogniu prze\u017cy\u0142o\u015bci, wolno\u015bci i mi\u0142o\u015bci,\nLubi\u0142y si\u0119 w jego oczach, a my \u015bmia\u0107 z niego,\nW Wawelskim Smoku, pi\u0119kno w ogniu, w sercu.\n\nOd dawna wiek, jego barwa niezmienna,\nW Krakowie, na Wawelu, mistero w gwie\u017adzie,\nZ ka\u017cdym dniem, legendy wzrastaj\u0105, \nSmok Wawelski, kr\u00f3lewskiej historii \u015blad.\n\n\n",
+    "duration_seconds": 2.8539990829995077
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "GPU",
+    "temperature": 0.7,
+    "response_limit": 2048,
+    "response": "Na Wawelu, w Krakowie's cmentarzu, \nStawia si\u0119 majestatyczny Smok.\nWznosi si\u0119 na szczyt wiek\u00f3w, \nW niebie kr\u00f3lewskiej legendy.\n\nG\u0142\u0119boko w sercu miasta le\u017cy,\nI otacza go historia.\nOd czas\u00f3w \u015brednich wiek\u00f3w, \nZbudowane z marze\u0144 i wiatru.\n\nSzkie\u0142 si\u0119 na d\u0142onie rzadkie,\nR\u00f3\u017cne kolory i kszta\u0142ty. \nW Wawelskim Smoku widoczne, \nUkazuj\u0105 barwy i rytmy.\n\n\n",
+    "duration_seconds": 2.1038655419979477
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "GPU",
+    "temperature": 1.0,
+    "response_limit": 512,
+    "response": "Na Wawelu, w tle krajobrazu,\nSwoim majestatem kr\u00f3tki sen.\nSmok Wawelski, symbol miasta,\nWspomina czas dawno miniony.\n\nTym widokiem serca wita si\u0119, \nUsta i oczy b\u0142yszcz\u0105 z rado\u015bci.\nOd stuleci nieustannie stoj\u0105,\nI wznosz\u0105 si\u0119 do nieba w zgodzie.\n\nW cieniu wiatru na szczytach,\nWidok g\u00f3ral\u00f3w na rozpatrzeniu.\nW\u0142adze, bogactwo, histori\u0119 przekazywa\u0107, \nW Wawelu, w Krakowie, to jest magiczne.\n\n \n",
+    "duration_seconds": 2.2363894160007476
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "GPU",
+    "temperature": 1.0,
+    "response_limit": 1024,
+    "response": "Na Wawelu, w s\u0142o\u0144cu b\u0142yszcz\u0105cym,\nSmok Wawelski wznosi si\u0119 w g\u00f3rze,\nZ wiatru i historii d\u0142ugi \u015blad,\nW jego oczach widzimy \u015bwiat ukaza\u0107.\n\nGmach kr\u00f3lewskiej w\u0142adzy, majestatyczny,\nPo\u0142udniowej strony krajobrazu, pi\u0119kny,\nA w jego g\u0142owie wci\u0105\u017c tajemnice skryte,\nS\u0142aw\u0119 pokoleniach przekazuj\u0105.\n\nNa szczycie, s\u0142o\u0144cem b\u0142yszcz\u0105ce pier\u015bcienie,\nSzczeg\u00f3lnie pi\u0119knym, oskar\u017ca\u0107 niepo\u015blednie,\nW cieniu historycznych opowie\u015bci,\nKrak\u00f3w w sercu, Wawel w blasku. \n\n\n\n",
+    "duration_seconds": 2.4549074999995355
+  },
+  {
+    "model": "gemma2:2b",
+    "device": "GPU",
+    "temperature": 1.0,
+    "response_limit": 2048,
+    "response": "Na Wawelu, w sercu miasta,\nSmok stoi, mistyczny, majestatyczny. \nW\u0142adza kr\u00f3lewsk\u0105 od wiek\u00f3w nosi, \nA historia jego wci\u0105\u017c \u017cywa.\n\nCiemne oczy, z wiatru unosz\u0105ce,\nSzepty dawnych czas\u00f3w na jego twarzy. \nOgniu wznios\u0142e, nad krajem rozp\u0142ywaj\u0105, \nSmok Wawelski, symbol Polski, kt\u00f3ry nigdy nie umiera.\n\nWeso\u0142e dzieci i tury\u015bci wracaj\u0105,\nW cieniu smoka, rado\u015b\u0107 ich wzrasta.\nKrak\u00f3w, miasto, gdzie historie si\u0119 zdarzaj\u0105, \nSmoczy monument w samym sercu miasta.  \n\n\n\n",
+    "duration_seconds": 2.4106485420015815
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "CPU",
+    "temperature": 0.1,
+    "response_limit": 512,
+    "response": " W ciemnej jaskini pod Wawelem,\nmieszka\u0142 smok, co w p\u0142omieniach spa\u0142.\nLecz biada temu, kto go zmierza\u0142,\ngdy zion\u0105\u0142 ogniem i szczerzy\u0142 k\u0142y.\n\nDzi\u015b Krak\u00f3w bezpieczny jest ca\u0142y,\ndzi\u0119ki junaczkom, co dawno temu \u017cyli.\nOni wielkiego smoka pokonali\ni odwag\u0105 sw\u0105 legend\u0119 stworzyli.",
+    "duration_seconds": 12.45972533299937
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "CPU",
+    "temperature": 0.1,
+    "response_limit": 1024,
+    "response": " W jaskini pod Wawelem,\nmieszka\u0142 Smok Wawelski ca\u0142e lata.\nOgniem zielem podsyca\u0142,\nognistym oddechem przera\u017ca\u0142.\n\nLecz legenda m\u00f3wi szeptem,\n\u017ce raz mi\u0142o\u015b\u0107 pokona\u0142a met\u0119.\nPanna z chartami przyby\u0142a,\nSmoka ujarzmi\u0142a i \u017cyli d\u0142ugo i szcz\u0119\u015bliwie.",
+    "duration_seconds": 6.560876917003043
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "CPU",
+    "temperature": 0.1,
+    "response_limit": 2048,
+    "response": " W jaskini na wawelskim wzg\u00f3rzu,\nZa dawnych czas\u00f3w, \u017cy\u0142 Krakowski Smok.\nPotw\u00f3r ognisty i srogi,\nPlu\u0142 ogniem oraz po\u017cera\u0142 dzieci.\n\nMieszka\u0144cy Krakowa si\u0119 bali,\nI ofiar Madejowe nosili.\nLecz pewnego m\u0105dry szewczyk\nZ owczej sk\u00f3ry Smoka zabi\u0142.\n\nWielki patriotyzm i honor,\nCechowa\u0142 tamtego czasu ludzi;\nBohaterski czyn niejednego,\nPrzez histori\u0119 nasz\u0105 zostanie.\n\nDzi\u015b Krakowski Smok to symbol,\nMiasta co wielko\u015bci\u0105 s\u0142ynie;\nPami\u0119\u0107 o Nim nigdy nie zginie,\nW sercach krakowian na wieki wryje.",
+    "duration_seconds": 13.217676750002283
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "CPU",
+    "temperature": 0.3,
+    "response_limit": 512,
+    "response": " W jaskini na Wawelu mieszka\u0142 smok,\nOgromny to by\u0142a zuchwa\u0142a bestia;\nPorywa\u0142 barany, g\u0119si i owce,\nZjada\u0142 te\u017c rumaki z p\u00f3l w promienistym s\u0142o\u0144cu.\n\nWreszcie Krak\u00f3w cierpliwo\u015b\u0107 straci\u0142,\nPoselstwo do smoka skomponowa\u0142:\n\"Smoku, dostojny w\u0142adco\", rzecze im\u0107 pan;\n\"Porzu\u0107 sw\u00f3j \u017cywot grabie\u017ccy i bandyto!\"\n\nLecz z\u0142y zwierz gardzi\u0142 prawem i lud\u017ami,\nW paszcz\u0119ce mia\u0142 ju\u017c drzemi\u0105c\u0105 ofiar\u0119;\nJednak zjawisko niezwyk\u0142e si\u0119 sta\u0142o:\nDziewica pi\u0119kna jak r\u00f3\u017cy kwiat.",
+    "duration_seconds": 12.772944082997128
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "CPU",
+    "temperature": 0.3,
+    "response_limit": 1024,
+    "response": " W jaskini pod Wawelem,\nmieszka\u0142 Smok Wawelski ca\u0142e wieki.\nOgniem zielem podsyca\u0142,\nognistym oddechem wszystkich przera\u017conych dzieci.\n\nLecz raz spotka\u0142 dzielnego szewczyka,\nkt\u00f3ry sprytem Smoka pokona\u0142.\nBarana mu w paszcz\u0119 wetkn\u0105\u0142,\ni tym sposobem legend\u0119 o nim na zawsze rozpocz\u0105\u0142.",
+    "duration_seconds": 7.415923958000349
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "CPU",
+    "temperature": 0.3,
+    "response_limit": 2048,
+    "response": " W ciemnym lochu, gdzie mrok panuje,\nSpi bajeczny Smok Wawelski.\nCzeka na chwil\u0119 swego o\u017cywienia,\nBy zn\u00f3w mog\u0142a rozbrzmie\u0107 pie\u015b\u0144 zwyci\u0119stwa.\n\nW legendach Krakowa od wiek\u00f3w \u017cyje,\nPod Wawelem strzeg\u0105c skarby swe.\nS\u0142ycha\u0107 echo jego ryku i ognistego oddychania,\nPrzypominaj\u0105cego wybuch wulkanu gniewu.\n\nGdy spotka turyst\u0119 z dzieckiem male\u0144kim,\nPokazuje j\u0119zyk gro\u017any niczym miecz.\nLecz kiedy pada s\u0142odkie: \"Daj buziaka\",\nZapomina o tajemnicach swych pieczar.",
+    "duration_seconds": 12.269122125002468
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "CPU",
+    "temperature": 0.5,
+    "response_limit": 512,
+    "response": " W pa\u017adziernikowym \u015bwietle, smocze spojrzenie l\u015bni,\nZ jamy na Wawelu, pod Wawelem si\u0119 kryje.\nOdwa\u017cnych nie brakowa\u0142o, by stawi\u0107 mu czo\u0142a,\nLecz zawsze zwyci\u0119stwo i s\u0142awa w Krakowie przybywa\u0142a.",
+    "duration_seconds": 5.245008707999659
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "CPU",
+    "temperature": 0.5,
+    "response_limit": 1024,
+    "response": " W ciemnej jaskini mieszka\u0142 Smok,\nWielki stw\u00f3r, co ogniem zia\u0142 -\nLecz cho\u0107 ludzi ba\u0142 si\u0119 krok,\nZwierz\u0105t si\u0119 nie ba\u0142 wcale.\n\nD\u0142ugi \u0142eb, ostre z\u0119by mia\u0142,\nSk\u00f3ra gruba niczym pancerz,\nAle jedno serce mia\u0142 -\nTakie, co lito\u015b\u0107 zna\u0107 musi w desperacji.\n\nGdy us\u0142ysza\u0142 bajeczn\u0105 wie\u015b\u0107,\nO dziewczynie o z\u0142otym sercu,\nZrozumia\u0142 wtedy, \u017ce chce -\nPokaza\u0107, \u017ce w nim te\u017c jest ludzka rasa i uczucia.\n\nWi\u0119c po cichu si\u0119 wymkn\u0105\u0142 z jaskini,\nI poszed\u0142 na spotkanie swej bohaterki -\nA ona nie ba\u0142a si\u0119 wcale,\nGdy zobaczy\u0142a go, olbrzymiego.\n\n\"Nie b\u00f3j si\u0119\", rzek\u0142 do niej \u0142agodnie,\n\"Chc\u0119 tylko ogrza\u0107 si\u0119 od ciebie,\nTak mro\u017ano mi bez twojej pieszczoty -\nZimno w jaskini mieszkam samotnie\".\n\nWtedy serce dziewczyny zabi\u0142o \u017cywiej,\nI cho\u0107 Smok Wawelski by\u0142 nie byle kim -\nPoczu\u0142a lito\u015b\u0107 i ch\u0119\u0107 niesienia pomocy,\nJak ten stw\u00f3r m\u00f3g\u0142 by\u0107 samotny?\n\n\"Id\u017a ju\u017c\", powiedzia\u0142a wreszcie dziewczyna,\n\"Tw\u00f3j ogie\u0144 jest zimny jak l\u00f3d, nie ogrzeje mnie\".\nZrozumia\u0142 Smok Wawelski, \u017ce to koniec -\nLecz jego serce nape\u0142ni\u0142o si\u0119 dum\u0105 i rado\u015bci\u0105,\nWiedz\u0105c, \u017ce gdy spotka kogo\u015b z dobrym sercem,\nNie musi by\u0107 taki straszny, jak go maluj\u0105.",
+    "duration_seconds": 30.850349208001717
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "CPU",
+    "temperature": 0.5,
+    "response_limit": 2048,
+    "response": " Krak\u00f3w, s\u0142awny gr\u00f3d nad Wis\u0142\u0105,\nZ legendarnym stworem w tle,\nSmok Wawelski, gro\u017any olbrzym,\nOd lat strzeg\u0105cy tamtejszych den.\n\nW ciemnych jaskiniach, swych kryj\u00f3wkach,\nPorywa\u0142 byd\u0142o i ludzi ba\u0142,\nLecz dzielny szewczyk, sprytnej my\u015bli,\nOcali\u0142 miasto od jego gniewu.\n\nJego pazury rozszarpane,\nNa wulkanicznej skale spalone,\nDzi\u015b tylko wspomnienie zosta\u0142o,\nO Smoku Wawelskim, legendy chwa\u0142a.",
+    "duration_seconds": 10.564596790998621
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "CPU",
+    "temperature": 0.7,
+    "response_limit": 512,
+    "response": " W ciemnej jamie, gdzie mieszka\u0142 Smok,\nogromny stw\u00f3r, co w p\u0142omieniach znika\u0142,\nprzyby\u0142 dzielny szewczyk Skuba,\nz my\u015bl\u0105, jak pokona\u0107 z\u0142ego gada.\n\nChytry plan obmy\u015bli\u0142 junak,\npostanowi\u0142 owc\u0119 w p\u0142acht\u0119 sprytnie ubra\u0107,\nna kt\u00f3rej cze\u015b\u0107 niecierpliwa,\nw awanturze straci\u0142a sier\u015b\u0107 i runo.\n\nW labiryntach pieczary dumny potw\u00f3r,\npo\u0142kn\u0105\u0142 przyniesion\u0105 straw\u0119,\nlecz wnet zasn\u0105\u0142 w swej gor\u0105czce p\u0142omieni\u015bcie,\njakby niebieski mi\u00f3d z fermentu w brzuchu mia\u0142.\n\nGdy Skuba w bezpiecznej chwili,\nszyte kawa\u0142y swego dzie\u0142a odwi\u0105za\u0142,\np\u0119k\u0142 ogromny smoczy bok,\ni koniec przebieg\u0142ego stwora nasta\u0142.\n\nWawel pustki dozna\u0142 tej nocy,\nkiedy z\u0142y Smok po\u0142kni\u0119ty owc\u0105,\nodszed\u0142 na zawsze w ciemny gr\u00f3b,\na na jego mogile trawa i kwiaty ros\u0142y.",
+    "duration_seconds": 20.199420249999093
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "CPU",
+    "temperature": 0.7,
+    "response_limit": 1024,
+    "response": " W ciemnym lochu \u015bpi Smok Wawelski,\nStrasznym oddechem dmucha,\nZn\u00f3w zionie ogniem na Krakuski,\nLecz dzielny Szewczyk Sacha go ustrzeli.",
+    "duration_seconds": 3.7850413749984
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "CPU",
+    "temperature": 0.7,
+    "response_limit": 2048,
+    "response": " W jamach Krakowa, staro\u017cytnego grodu,\nSpiRANotszy\u017cy\u0142 grozny mistrz - smok.\nJego skrzyd\u0142a by\u0142y wielkie, rozpostarte,\nBy\u0142 silny, cho\u0107 z natury - z\u0142o\u015bliwy stw\u00f3r!\nPewnej nocy porwa\u0142 pi\u0119kna dziewic\u0119,\nCo przyprawi\u0142o mieszka\u0144c\u00f3w o wielki strach.\nBohater si\u0119 zjawi\u0142, by stoczy\u0107 z nim b\u00f3j,\nLecz na marne - pogromca odjecha\u0142 w sin\u0105 dal!\nA\u017c dzieci\u0119 przypomnia\u0142o sobie histori\u0119,\nZ kt\u00f3rej jasno wynika\u0142o: \"smok jest do kluski!\"\nTak m\u00f3wi\u0105c, cisn\u0119\u0142o w bestii paszcz\u0119k\u0119,\n Co sko\u0144czy\u0142o z gro\u017anym stworem - raz na zawsze!",
+    "duration_seconds": 13.949282375000621
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "CPU",
+    "temperature": 1.0,
+    "response_limit": 512,
+    "response": " W ciemnym lochu, gdzie mrok panuje,\nOgromny smok drzemie kontempluj\u0105c.\nW jego wn\u0119trzu p\u0142on\u0105 p\u0142omienie,\nLecz nie s\u0105 to ogniste wymiary.\n\nD\u0142uga paszcza zionie ospale,\nJakby chcia\u0142a obj\u0105\u0107 wie\u017c\u0119 Mariack\u0105.\nKopyta wstrz\u0105saj\u0105 posadzk\u0105,\nGdy olbrzym si\u0119 budzi tylko na chwilk\u0119.\n\nW blasku s\u0142o\u0144ca, co nie dociera,\nJego \u0142uski l\u015bni\u0105 szmaragdow\u0105 barw\u0105.\nSrebrzyste oczy \u015bledz\u0105 ka\u017cdy ruch,\nCzyhaj\u0105c na zdobycz niecierpliwie.\n\nWawelski smok w cieniu si\u0119 kryje,\nTajemnice swego istnienia skrz\u0119tnie chowa.\nJego legenda \u017cywa i wielka,\nJak Bazyliszek, przera\u017ca i fascynuje.",
+    "duration_seconds": 15.925284707998799
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "CPU",
+    "temperature": 1.0,
+    "response_limit": 1024,
+    "response": " W ciemnej jaskini mieszka\u0142 Smok,\nOgromny, ziej\u0105cy ogniem, potworny stw\u00f3r.\nLecz odwa\u017cny szewczyk zostawi\u0142 swe domki,\nBy zg\u0142adzi\u0107 go na zawsze, wspania\u0142y wyczyn!\nDzi\u015b pami\u0119tamy o nim, bajka nieprzemini,\nWawelski Smok - symbol Krakowa, dumny i mi\u0142y.",
+    "duration_seconds": 6.930151417000161
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "CPU",
+    "temperature": 1.0,
+    "response_limit": 2048,
+    "response": " W ciemnej jaskini mieszka\u0142 smok,\nKt\u00f3rego si\u0142a i wzrok budzi\u0142a trwog\u0119.\nPotw\u00f3r ognisty z paszcz\u0105 na boki rozdart\u0105,\nNie jednego \u015bmia\u0142ka ju\u017c poch\u0142on\u0119\u0142a czelu\u015b\u0107 jego gard\u0142a.\nA\u017c pewien szewczyk z Krakowa odwa\u017cy\u0142 si\u0119 stan\u0105\u0107 mu na drodze,\nI stworzy\u0142 prochow\u0105 bomb\u0119, kt\u00f3rej Smok nie m\u00f3g\u0142 si\u0119 oprze\u0107.\nEksploduj\u0105c w pieczarze, \u017cycie jego zako\u0144czy\u0142.\nWolny od strachu Krak\u00f3w zn\u00f3w \u015bmiechem rozbrzmiewa.",
+    "duration_seconds": 10.601271499999712
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "GPU",
+    "temperature": 0.1,
+    "response_limit": 512,
+    "response": " W ciemnym lochu, gdzie mrok panuje,\nZa\u017carzy\u0142a si\u0119 p\u0142omienna gardziel;\nStrach pad\u0142 na ludzi, w pop\u0142ochu chronili si\u0119 w domy.\n <<Dr\u017cyjcie! To Smok Wawelski!>> - odezwa\u0142 si\u0119 wreszcie kto\u015b odwa\u017cny.",
+    "duration_seconds": 5.169139041001472
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "GPU",
+    "temperature": 0.1,
+    "response_limit": 1024,
+    "response": " W jaskini pod Wawelem,\nmieszka\u0142 Smok Wawelski ca\u0142e lata.\nOgniem zielem podsyca\u0142,\nognistym oddechem \u015bwiat pora\u017ca\u0142.\n\nLecz przyszed\u0142 czasy koniec,\ndzielny szewczyk zaszachowa\u0142 kota.\nJego sk\u00f3ra wawelsk\u0105 posadzk\u0119,\nprzyozdabia, dumny symbol Krakowa.",
+    "duration_seconds": 6.744357332998334
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "GPU",
+    "temperature": 0.1,
+    "response_limit": 2048,
+    "response": " W jaskini pod Wawelem,\nmieszka\u0142 Smok Wawelski ca\u0142e lata.\nOgniem zion\u0105\u0142, p\u0142omienie wko\u0142o rozsiewa\u0142,\nlecz serce mia\u0142 \u0142agodne, cho\u0107 gro\u017ane oblicze.\n\nCzasem porywa\u0142 owce, lecz nigdy nikomu nie zaszkodzi\u0142,\na dzieci biega\u0142y wok\u00f3\u0142 jamy, rzucaj\u0105c kamieniami.\nZ czasem ludzie go polubili, staj\u0105c si\u0119 przyjaci\u00f3\u0142mi,\nteraz chroni miasto Krak\u00f3w, m\u0105drym rozumem o\u015bwieconym.",
+    "duration_seconds": 9.992041290999623
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "GPU",
+    "temperature": 0.3,
+    "response_limit": 512,
+    "response": " W jaskini pod Wawelem,\nmieszka\u0142 smok honorem znany;\nogniem oddycha\u0142, zioni\u0119ciem p\u0142on\u0105cy,\nnie jednego turysty zjad\u0142 do ostatniej kosteczki.\n\nLecz bohater si\u0119 znalaz\u0142,\nSzewczyk skromny i odwa\u017cny;\nzakl\u0119t\u0105 robot\u0105 Smoka pokona\u0142 chytry.\nI tak legenda w Krakowie,\npo dzi\u015b dzie\u0144 jest opowiadana.\nO dzielnym Szewczyku pami\u0119\u0107 na wieki zostanie.",
+    "duration_seconds": 8.909411042001011
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "GPU",
+    "temperature": 0.3,
+    "response_limit": 1024,
+    "response": " W jaskini na Wawelu mieszka\u0142\nSmok, co \u0142apami ziemi\u0119 trz\u0119sie.\nPotem ogniem swych p\u0142omieni\nOgnistym oddechem powiewa\u0142.\nW ko\u0144cu bohater si\u0119 zjawi\u0142\nI smoka wpl\u0105ta\u0142 w zasadzk\u0119,\nZ kt\u00f3rego szpon ob\u0142owi\u0142\nMiasto Krak\u00f3w \u017cywno\u015bci\u0105.",
+    "duration_seconds": 6.54225900000165
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "GPU",
+    "temperature": 0.3,
+    "response_limit": 2048,
+    "response": " W pa\u017adziernikowe wieczory,\nGdy mg\u0142a okrywa Krak\u00f3w,\nS\u0142ycha\u0107 d\u017awi\u0119k p\u0142omieni -\nTo Smok Wawelski zionie!\n\nJego legenda przetrwa\u0142a,\nWawelska ska\u0142a jego domem,\nOn strze\u017ce miasta wspania\u0142e,\nCho\u0107 czasem troch\u0119 z\u0142ym demonem!",
+    "duration_seconds": 5.877376374999585
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "GPU",
+    "temperature": 0.5,
+    "response_limit": 512,
+    "response": " W jaskini na Wawelu mieszka\u0142,\nSmok, co \u0142apami ziemi\u0119 trzepa\u0142.\nOgniem z paszczy swojej dmucha\u0142,\nTrupem ptactwa nape\u0142nia\u0142 koryto.\n\nA\u017c heroiczny Szewczyk przyby\u0142,\nM\u0105drym sposobem problem rozwi\u0105za\u0142.\nWypcha\u0142 barana siark\u0105 twardym,\nDo paszczy potwora go wrzuci\u0142. \n\nBestia barana po\u0142kn\u0119\u0142a,\nGor\u0105co w brzuchu swej paszcz\u0119ce czu\u0142a.\nTak siarka w nim zap\u0142on\u0119\u0142a,\nSmok z b\u00f3lu si\u0119 rozp\u0142yn\u0105\u0142 szpetnie.\n\nI od tego czasu legendy wiek,\nNie by\u0142o ju\u017c grozy na Krakowskim Rynku.\nDumny miasta symbol,\nSzewczyk swym czynem zas\u0142u\u017cy\u0142 na koron\u0119.",
+    "duration_seconds": 14.690344333001121
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "GPU",
+    "temperature": 0.5,
+    "response_limit": 1024,
+    "response": " W ciemnym lochu, gdzie mrok panuje,\nOgromny smok drzemie wyn\u0119dznia\u0142y.\nJego legenda, od wiek\u00f3w s\u0142ynie,\nW grocie na Wawelu, przy\u0107mionej i szarej.\n\nLecz w\u015br\u00f3d nocy, gdy ksi\u0119\u017cyc za\u015bwieci,\nI wiatru \u015bwist usypiaj\u0105c cicho,\nPrastary gad o wielkiej urodzie\nNa \u0142owy wyrusza, chytry i dziki.\n\nOn poluje na owce i byd\u0142o,\nPorywa dziewice pi\u0119kne jak r\u00f3\u017ce,\nLecz nigdy nie zazna spokoju,\nGdy\u017c nad jego losem ci\u0105\u017cy los.\n\nW ko\u0144cu, odwa\u017cny syn kr\u00f3lewski,\nZ lanc\u0105 i tarcz\u0105 staje do boju,\nBy pokona\u0107 smoka i zdoby\u0107 s\u0142aw\u0119,\nA Krak\u00f3w wolny od zagro\u017cenia zn\u00f3w si\u0119 stanie.\n\nTak \u015bpiewaj\u0105 bardowie na ulicach,\nO Smoku Wawelskim, co niegdy\u015b by\u0142 straszny,\nLecz dzi\u015b jego legenda przypomina,\nJak odwaga i m\u0119stwo tryumfuj\u0105.",
+    "duration_seconds": 19.509942417000275
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "GPU",
+    "temperature": 0.5,
+    "response_limit": 2048,
+    "response": " W ciemnym lochu, gdzie mrok panuje,\nLe\u017ca\u0142 smok, co si\u0142y straci\u0142.\nWielkiemu g\u0142odowi uleg\u0142,\nCzyhaj\u0105c na ksi\u0119\u017cniczk\u0119 Jan\u0119.\n\nLecz dzielny szewczyk z pomoc\u0105 przyszed\u0142,\nOwca t\u0142ustawa wybawieniem by\u0142a.\nZ piecu spad\u0142a i smoka zwiod\u0142a,\nW brzuchu mu p\u0119k\u0142a, koniec przygody by\u0142.\n\nJan\u0119 uratowa\u0142, zaraz po\u015blubi\u0142,\nKrak\u00f3w weselem wielkim winszowa\u0142.\nLegenda wieczna, co przypomina,\nO Smoku Wawelskim, co dzielny czyn uczyni\u0142.",
+    "duration_seconds": 11.355801708999934
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "GPU",
+    "temperature": 0.7,
+    "response_limit": 512,
+    "response": " W ciemnej jaskini pod Wawelem,\nmieszka\u0142 smok, co wion\u0105\u0142 stug\u0119bnym l\u0119kiem,\nlecz odwa\u017cny Szewczyk Dratewka\nposkromi\u0142 go pie\u015bni\u0105 i chlebem.",
+    "duration_seconds": 4.0017578749975655
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "GPU",
+    "temperature": 0.7,
+    "response_limit": 1024,
+    "response": " W ciemnej jaskini mieszka\u0142 raz Smok,\nWielki, ziej\u0105cy ogniem, potworny stw\u00f3r!\nPorywa\u0142 owce, pasterzy strachem napawa\u0142,\nZas\u0142aniaj\u0105c s\u0142o\u0144ce, cieniem okrywa\u0142 \u015bwiat.\nLecz odwa\u017cny szewczyk znalaz\u0142 spos\u00f3b na Smoka,\nZrobi\u0142 mu kaganiec z buta, kt\u00f3rym go ujarzmi\u0142!\nI cho\u0107 dzi\u015b Smok Wawelski tylko pomnikiem si\u0119 sta\u0142,\nPami\u0119tamy jego legend\u0119 i odwag\u0119 ma\u0142ego szewca, co zwyci\u0119\u017cy\u0142.",
+    "duration_seconds": 10.23643762500069
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "GPU",
+    "temperature": 0.7,
+    "response_limit": 2048,
+    "response": " W ciemnej jaskini mieszka\u0142 Smok,\nWielki, z\u0119baty i pot\u0119\u017cny;\nLecz cho\u0107 gro\u017any, nie by\u0142 tyranem,\nCz\u0119stowa\u0142 bowiem go\u015bci pysznym.\n\nDymu wype\u0142nia\u0142 grot\u0119 mn\u00f3stwo,\nOgromne ognisko rozpalony;\nTo on dawa\u0142 \u017cycie Wawelu,\nW kt\u00f3rym legenda wiecznie \u017cyje.\n\nZ czasem Smok straci\u0142 swe si\u0142y,\nCzarne k\u0142y star\u0142y si\u0119 i pochowane;\nLecz w jego sercu ogie\u0144 p\u0142on\u0105\u0142,\nDumny z historii swej i dzieci.\n\nLegendy mocy, dzisiaj ja\u015bniejesz,\nJak niegdy\u015b twe ogniste oddychanie;\nZ Wawelu strzeg\u0105c, na zawsze ju\u017c zostaniesz,\nW sercach Krakowa i Polski, pami\u0119tanie.",
+    "duration_seconds": 14.979316667002422
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "GPU",
+    "temperature": 1.0,
+    "response_limit": 512,
+    "response": " W grodzie Kraka, gdzie Wis\u0142a nurtem p\u0142ynie,\nMieszka\u0142 Smok Wawelski, s\u0142ynny i straszliwy;\nOn w p\u0142omieniach ognistych dzie\u0144 i noc drzema\u0142,\nA serca mieszka\u0144c\u00f3w l\u0119kiem napawa\u0142.\n\nLecz przyszed\u0142 bohater, szewczyk Skuba sprytny,\nI zgromadziwszy buty w kszta\u0142t sterty stertny,\nWype\u0142ni\u0142 Smok Wawelski brzuch wielorybem t\u0142ustym;\nI sko\u0144czy\u0142y si\u0119 dni grozy i niepokoju.",
+    "duration_seconds": 10.093355416996928
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "GPU",
+    "temperature": 1.0,
+    "response_limit": 1024,
+    "response": " W pa\u017adziernikowe wieczory,\ngdy mrok wok\u00f3\u0142 si\u0119 wije,\nOn z jamy swej wynurza rogat\u0105 g\u0142ow\u0119,\nto Krakowski Smok Wawelski - legendarny!",
+    "duration_seconds": 3.3768248750020575
+  },
+  {
+    "model": "SpeakLeash/bielik-7b-instruct-v0.1-gguf:Q8_0",
+    "device": "GPU",
+    "temperature": 1.0,
+    "response_limit": 2048,
+    "response": " W ciemnym lochu, gdzie Wise\u0142 mieszka,\nSpi\u0105cy Smok nie czeka s\u0142o\u0144ca.\nLecz gdy noc w pokrywk\u0119 stula,\nBudzi si\u0119 gro\u017any dra\u017cliwiec.\n\nGdy zobaczy z Kopca Krakusa,\nJu\u017c po\u015bpiesza na Traktatys.\nPotem w drzwiach Bazyliki znika,\nBy p\u00f3\u017aniej zn\u00f3w si\u0119 wy\u0142onka.",
+    "duration_seconds": 7.396431624998513
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "CPU",
+    "temperature": 0.1,
+    "response_limit": 512,
+    "response": "Na Wawelu stoi smok straszny,\nJego jedyne s\u0142owo to \"Brr\".\nKto\u015b go k\u0105pa\u0142, nie wiem sk\u0105d.\nZabierze z\u0119by i b\u0119dzie cicho.",
+    "duration_seconds": 5.465420792002988
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "CPU",
+    "temperature": 0.1,
+    "response_limit": 1024,
+    "response": "Krwisty smok na ska\u0142ach \u017cyje,\nWawel - jego zamkni\u0119te gniazdo.\nBia\u0142e skrzyd\u0142a, czerwona piecza\nSmoka nie ma si\u0119 nic do nikogo.",
+    "duration_seconds": 2.138590957998531
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "CPU",
+    "temperature": 0.1,
+    "response_limit": 2048,
+    "response": "Wawel, kamie\u0144 niebia\u0144ski,\nSmok strze\u017ce koron\u0119.\nC\u00f3rka Dunajca, Bia\u0142ego,\nNad rzek\u0105 \u0142\u0105cz\u0105c si\u0119 z ni\u0105.",
+    "duration_seconds": 1.8594071660008922
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "CPU",
+    "temperature": 0.3,
+    "response_limit": 512,
+    "response": "Na Wawelu le\u017cy smok\nZag\u0142ady nie boi si\u0119 sam,\nZwierz\u0119 legendy t\u0119giego szumu\nWidnieje na naszej banderze.",
+    "duration_seconds": 1.707043459002307
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "CPU",
+    "temperature": 0.3,
+    "response_limit": 1024,
+    "response": "Na szczycie zamku stoi Smok,\nKrwio\u017cercze stw\u00f3r z legend.\nJego posta\u0107 jest wyobra\u017ani\nsymbol kr\u00f3lewskiej chwa\u0142y.",
+    "duration_seconds": 1.6765574580022076
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "CPU",
+    "temperature": 0.3,
+    "response_limit": 2048,
+    "response": "Jedna strzala trafi\u0142a do niego w pier\u015b,\nKrwawienie to by\u0142 jego ostatni \u017cywot.\nWie\u017ca zrobi\u0142a mu dobr\u0105 przys\u0142ug\u0119,\nPop\u0142yn\u0105\u0142 na d\u00f3\u0142, i tak si\u0119 sko\u0144czy\u0142o.",
+    "duration_seconds": 2.4508329999989655
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "CPU",
+    "temperature": 0.5,
+    "response_limit": 512,
+    "response": "Wroc\u0142aw nie ma, to Krak\u00f3w dalej,\nSmok Wawelski, a mo\u017ce tylko jest?\nTo legendarny smok z mchu i gliny\ni kolorowe szaty na ciele pi\u0119knie.",
+    "duration_seconds": 2.005394249998062
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "CPU",
+    "temperature": 0.5,
+    "response_limit": 1024,
+    "response": "Wawel, kraina dawnych legend,\nSmok \u017cyje i zawsze b\u0119dzie tu,\nMiejsce go\u015bcinnego pradawny.\nNarody ulegaj\u0105 mu.",
+    "duration_seconds": 1.781563583001116
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "CPU",
+    "temperature": 0.5,
+    "response_limit": 2048,
+    "response": "Na Wawelu stoi, kto wie d\u0142ugo,\nSmok \u2013 symbol miasta, przekl\u0119ty.\nGdy gwa\u0142townie zaleje deszcze,\nWielk\u0105 wod\u0119 za nim \u015bci\u0105gaj\u0105.",
+    "duration_seconds": 2.0755535409989534
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "CPU",
+    "temperature": 0.7,
+    "response_limit": 512,
+    "response": "Na Wawelu siedzi Smok,\nDuch powsta\u0144, m\u0105\u017c godno\u015bci.\nLubi toalet\u0119 i k\u0105piel w morzu,\nA przy tym - nap\u00f3j z kieliszka.",
+    "duration_seconds": 1.8218506250013888
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "CPU",
+    "temperature": 0.7,
+    "response_limit": 1024,
+    "response": "Smok, kt\u00f3ry \u017cyje na wzg\u00f3rzu\nW niezmiennym stroju i wizerunku\nDzieli spo\u0142ecze\u0144stwo na dwa poddomy\nMi\u0142o\u015b\u0107 do tego symbolu jest jego honor.",
+    "duration_seconds": 2.1185494999990624
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "CPU",
+    "temperature": 0.7,
+    "response_limit": 2048,
+    "response": "Pomnik jest na Wawelu,\nwawelski smok, symbol miasta Krakowa.\nMiejsce to dla turyst\u00f3w,\nniezwykle popularne miejsce.",
+    "duration_seconds": 1.6320740840019425
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "CPU",
+    "temperature": 1.0,
+    "response_limit": 512,
+    "response": "Kamienny smok, przyroda sztuka,\nWawel to skarbiek, nie do zmy\u015blenia.\nKrak\u00f3w kochaj\u0105cy, zawsze go uwa\u017ca\nG\u00f3ra \u015bwiadkiem historii, niepoj\u0119ta.",
+    "duration_seconds": 2.416869915999996
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "CPU",
+    "temperature": 1.0,
+    "response_limit": 1024,
+    "response": "W Krakowie na Wawelu sta\u0142,\nzwana smokiem, kamie\u0144 marmurowy,\ndwa lata temu zrobi\u0142o mu si\u0119 gor\u0105co,\ni teraz jest to szklany kielich.",
+    "duration_seconds": 2.0807165000005625
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "CPU",
+    "temperature": 1.0,
+    "response_limit": 2048,
+    "response": "Tu jest, co chcia\u0142e\u015b:\n\nKr\u00f3lewna z mroku wychodzi\nZ Wawelu, gdzie noc\u0105 mieszka.\nSmok pot\u0119\u017cny, smok straszliwy,\nDlatego si\u0119 boj\u0119, dlatego.",
+    "duration_seconds": 2.189471000001504
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "GPU",
+    "temperature": 0.1,
+    "response_limit": 512,
+    "response": "Na Wawelu zbrojny smok wije,\nJego pot, przez lata, Krak\u00f3w o\u017cywa.\nTo symbol miasta, m\u0105dro\u015bci i si\u0142y,\nOd dawna jest symbolem Polski majestatu.",
+    "duration_seconds": 2.117309708999528
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "GPU",
+    "temperature": 0.1,
+    "response_limit": 1024,
+    "response": "Smok Wawelski\nna Wawelu \u017cyje\nw strzeg\u0142 miasta i ludzi,\nzalewa rzek\u0119 Wis\u0142\u0105.",
+    "duration_seconds": 1.4046364999994694
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "GPU",
+    "temperature": 0.1,
+    "response_limit": 2048,
+    "response": "Wawel, niebia\u0144sk\u0105 siedzib\u0119,\nMiejsce \u015bwiadectwa historii,\nSmok strze\u017ce go bez skrz\u0105tku,\nBoles\u0142aw i Jadwiga \u2013 tam \u017cyj\u0105.",
+    "duration_seconds": 2.0771664579988283
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "GPU",
+    "temperature": 0.3,
+    "response_limit": 512,
+    "response": "Wawel, smok straszliwy i wielki,\nOto marmurowy potw\u00f3r, jaki nas gapi.\nSiedzi na szczycie zamku stary,\nB\u0119d\u0105c symbolem krakowskiego miasta z histori\u0105.",
+    "duration_seconds": 2.3743354580001323
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "GPU",
+    "temperature": 0.3,
+    "response_limit": 1024,
+    "response": "Krakowska stolica,\nSmok Wawelski straszy tu.\nOgie\u0144 i p\u0142omienie\nWawelu opalaj\u0105.",
+    "duration_seconds": 1.3609280830023636
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "GPU",
+    "temperature": 0.3,
+    "response_limit": 2048,
+    "response": "Na Wawelu stoi potw\u00f3r,\nSzlachetny, ale niebezpieczny.\nZabija, kradnie i boli ludzi,\nSmok to symbol Kr\u00f3lestwa Polskiego.",
+    "duration_seconds": 1.8550691250020463
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "GPU",
+    "temperature": 0.5,
+    "response_limit": 512,
+    "response": "Krwawe serce Smoka widzia\u0142,\nRyby, kt\u00f3re w Wis\u0142\u0119 skrad\u0142y si\u0119 do niego.\nZ kolan jego str\u0105cone zosta\u0142o cia\u0142o,\nCzy z g\u0142owy usuni\u0119ta sztuka zosta\u0142a?",
+    "duration_seconds": 2.1501680000001215
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "GPU",
+    "temperature": 0.5,
+    "response_limit": 1024,
+    "response": "Smok Wawelski zalewa miasto,\nLudzi wstrzymuje jego gromady ruch.\nGdy si\u0119 niepokoi, a niebo pali,\nDzie\u0144 i noc budzi strach.",
+    "duration_seconds": 1.930985791997955
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "GPU",
+    "temperature": 0.5,
+    "response_limit": 2048,
+    "response": "Kr\u00f3lewski smok, kt\u00f3rego imi\u0119\nTo zawsze by\u0142o krwiem naszym krew,\nDla mi\u0142o\u015bci ludzi w nim \u017cyje,\nI dla nich \u017cy\u0107 b\u0119dzie wiecznie.",
+    "duration_seconds": 1.8898412919988914
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "GPU",
+    "temperature": 0.7,
+    "response_limit": 512,
+    "response": "Wawel jest kr\u00f3lewskim pa\u0142acem,\nkr\u00f3l jest tutaj tronuj\u0105cy.\nSmok na dachu jego \u015bpi\u0105cy,\nstrze\u017ce monarchy, nie spuszczaj\u0105cy.",
+    "duration_seconds": 1.9457312089980405
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "GPU",
+    "temperature": 0.7,
+    "response_limit": 1024,
+    "response": "Wysoki Smok Wawel, kr\u00f3l pi\u0119kny i gruby,\nna Zamku Wawelskim swoj\u0105 siedzib\u0119 miewa,\no z\u0119bach g\u00f3rnych tak d\u0142ugich i mocno ostrzychanych,\nchroni on Wawelem od wszelkiego przyziemnego szumu.",
+    "duration_seconds": 2.8162634999971488
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "GPU",
+    "temperature": 0.7,
+    "response_limit": 2048,
+    "response": "Jasne, oto taki wiersz:\n\nSmok Wawelski d\u0142ugi i grub,\nW\u0142a\u015bnie tak wyobra\u017cam go.\nMia\u0142 pot\u0119\u017cne skrzyd\u0142a,\nLecz znikn\u0105\u0142 bez \u015bladu.",
+    "duration_seconds": 2.1191818750012317
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "GPU",
+    "temperature": 1.0,
+    "response_limit": 512,
+    "response": "Wawel, skarb Polski, m\u0105drzejszy od wieku,\nStoi i \u015bledzi t\u0142umy, z niezmierzon\u0105 ciemno\u015bci.\nGdy wiatr dr\u017cy, czerwie\u0144 jego odcie\u0144 si\u0119 zmienia,\nPrzyci\u0105ga ku sobie i przywodzi na niebo.",
+    "duration_seconds": 4.765854916997341
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "GPU",
+    "temperature": 1.0,
+    "response_limit": 1024,
+    "response": "Na Wawelu siedzi Smok, smutny i starego wieku,\nPomimo tego, \u017ce to legenda,\nGdy zamyka oczy na nocn\u0105 cisz\u0119, \nWidzi on wszystko w swojej m\u0105dro\u015bci.",
+    "duration_seconds": 2.324655750002421
+  },
+  {
+    "model": "llama3.1:8b",
+    "device": "GPU",
+    "temperature": 1.0,
+    "response_limit": 2048,
+    "response": "Kr\u00f3l Polski, smok odwieczny,\nZ Wawla zrobi\u0142 si\u0119 legend\u0105.\nW klatkach \u017cyje na przestrzeni,\nWielu pokole\u0144 go wzbudza.",
+    "duration_seconds": 2.003582458000892
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.1,
+    "response_limit": 512,
+    "response": "Wawelski smok, straszny stw\u00f3r,\nW jamie mieszka\u0142, w jaskini z\u0142ej.\nMiasto Krak\u00f3w trzyma\u0142 w szponach,\nDzi\u015b to legenda, pi\u0119kna ba\u015b\u0144.",
+    "duration_seconds": 20.551231417000963
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.1,
+    "response_limit": 1024,
+    "response": "Wawelski smok, straszny stw\u00f3r,\nW jamie swej ogniem zion\u0105\u0142 wci\u0105\u017c.\nLecz dzielny szewc go pokona\u0142,\nI Krak\u00f3w uwolni\u0142 ju\u017c.",
+    "duration_seconds": 5.481664250000904
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.1,
+    "response_limit": 2048,
+    "response": "Wawelski smok, legendarny stw\u00f3r,\nW jaskini swej strze\u017ce skarb\u00f3w m\u00f3r.\nOgnistym oddechem zionie w dal,\nLecz szewczyk Skuba go pokona\u0142.",
+    "duration_seconds": 5.414518166999187
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.3,
+    "response_limit": 512,
+    "response": "Wawelski smok, straszny stw\u00f3r,\nZiej\u0105cy ogniem z paszczy czarnej dziury.\nCho\u0107 gro\u017any by\u0142 i budzi\u0142 l\u0119k,\nDzi\u015b w sercach krakowian budzi u\u015bmiech.",
+    "duration_seconds": 6.353072999998403
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.3,
+    "response_limit": 1024,
+    "response": "Wawelski smok, straszny stw\u00f3r,\nW jamie swej ogniem zion\u0105\u0142 wci\u0105\u017c.\nLecz dzielny szewc go pokona\u0142,\nI spok\u00f3j zapanowa\u0142 ju\u017c.",
+    "duration_seconds": 5.3320813339996675
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.3,
+    "response_limit": 2048,
+    "response": "Wawelski smok, co ogniem zionie,\nStrze\u017ce skarb\u00f3w w g\u0142\u0119bi swej jaskini.\nCho\u0107 legendy o nim ju\u017c p\u0142on\u0105,\nKrak\u00f3w dumny jest ze swego mitycznego stra\u017cnika.",
+    "duration_seconds": 6.216946958000335
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.5,
+    "response_limit": 512,
+    "response": "Wawelski smok, legendarny stw\u00f3r,\nStrze\u017ce zamku od wiek\u00f3w ju\u017c.\nOgnistym oddechem straszy\u0142 ludzi,\nLecz szewczyk Skuba go ostudzi\u0142.",
+    "duration_seconds": 5.325917000001937
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.5,
+    "response_limit": 1024,
+    "response": "Wawelski smok, co ogniem zionie,\nStrze\u017ce skarb\u00f3w w swojej jaskini.\nLegenda m\u00f3wi o jego \u017conie,\nKt\u00f3ra serce mu skrad\u0142a dziewczynie.",
+    "duration_seconds": 5.229138124999736
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.5,
+    "response_limit": 2048,
+    "response": "Wawelski smok, co ogniem zieje,\nStrze\u017ce skarb\u00f3w w g\u0142\u0119bi swej pieczary.\nDawniej gro\u017any, dzi\u015b ju\u017c nie szaleje,\nLecz legendy o nim \u017cyj\u0105 do tej pory.",
+    "duration_seconds": 6.210616500000469
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.7,
+    "response_limit": 512,
+    "response": "Wawelski smok, legendarny stw\u00f3r,\nW jaskini swej strze\u017ce skarb\u00f3w m\u00f3r.\nZionie ogniem, lecz nie jest z\u0142y,\nW sercu Krakowa \u017cyje i \u015bpi.",
+    "duration_seconds": 5.391654625000228
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.7,
+    "response_limit": 1024,
+    "response": "Wawelski smok, legendarny stw\u00f3r,\nZiej\u0105cy ogniem w mrocznych jaskiniach g\u00f3r.\nStrze\u017ce skarb\u00f3w, co w sercu Krakowa tkwi\u0105,\nI cho\u0107 gro\u017any, to ka\u017cde dziecko go kocha.",
+    "duration_seconds": 6.834785874998488
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 0.7,
+    "response_limit": 2048,
+    "response": "Wawelski smok, co w jaskini \u015bpi,\nStraszy\u0142 niegdy\u015b ludzi swym rykiem.\nDzielny szewc Dratewka go pokona\u0142,\nOd tej pory spok\u00f3j mieszczanom da\u0142.",
+    "duration_seconds": 6.197371041998849
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 1.0,
+    "response_limit": 512,
+    "response": "Wawelski smok, legendarny stw\u00f3r,\nStrze\u017ce miasta Krak\u00f3w od wiek\u00f3w ju\u017c.\nOgnistym oddechem straszy\u0142 ludzi,\nLecz szewczyk Skuba go pokona\u0142 wreszcie.",
+    "duration_seconds": 5.847067165999761
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 1.0,
+    "response_limit": 1024,
+    "response": "Wawelski smok, co w jaskini \u015bpi,\nStrze\u017ce skarb\u00f3w, co w ziemi tkwi\u0105.\nOgnisty oddech ma i \u0142uski l\u015bni\u0105ce,\nKrakowianie go kochaj\u0105, cho\u0107 si\u0119 boj\u0105 go.",
+    "duration_seconds": 6.583595334002894
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "CPU",
+    "temperature": 1.0,
+    "response_limit": 2048,
+    "response": "Wawelski smok, legendarny stw\u00f3r,\nW jaskini swej strze\u017ce skarb\u00f3w m\u00f3r.\nOgnistym oddechem zionie w dal,\nLecz dzielny szewczyk go pokona\u0142.",
+    "duration_seconds": 5.511762333000661
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.1,
+    "response_limit": 512,
+    "response": "Wawelski smok, co ogniem zionie,\nStrze\u017ce skarb\u00f3w w g\u0142\u0119bi swej jaskini.\nKrakowianie go dobrze znaj\u0105,\nLegenda o nim wieki przetrwa\u0142a.",
+    "duration_seconds": 5.408664124999632
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.1,
+    "response_limit": 1024,
+    "response": "Wawelski smok, co w jaskini \u015bpi,\nStrze\u017ce skarb\u00f3w, co l\u015bni\u0105 jak \u0142zy.\nOgnisty oddech ma i si\u0142\u0119,\nLecz krakowianie go nie trwo\u017c\u0105 si\u0119 nigdy.\n\nW legendach m\u00f3wi\u0105 o jego mocy,\nJak zion\u0105\u0142 ogniem w dzie\u0144 i w nocy.\nDzi\u015b tylko rze\u017aba przypomina,\n\u017be kiedy\u015b smok tu panowa\u0142 jak kr\u00f3lowa.",
+    "duration_seconds": 12.014670082997327
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.1,
+    "response_limit": 2048,
+    "response": "Wawelski smok, co ogniem zionie,\nStrze\u017ce skarb\u00f3w w g\u0142\u0119bi swej jaskini.\nMit i legenda w jedno si\u0119 splataj\u0105,\nKrak\u00f3w bez niego by\u0142by jak bez duszy.",
+    "duration_seconds": 5.706940083000518
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.3,
+    "response_limit": 512,
+    "response": "Wawelski smok, legendarny stw\u00f3r,\nStrze\u017ce skarb\u00f3w w g\u0142\u0119bi g\u00f3r.\nOgnistym oddechem zionie,\nKrakowianom gro\u017any tronem.",
+    "duration_seconds": 4.9577057089991285
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.3,
+    "response_limit": 1024,
+    "response": "Wawelski smok, co w jaskini \u015bpi,\nStrze\u017ce skarb\u00f3w, co l\u015bni\u0105 jak \u0142zy.\nOdwa\u017cny szewczyk go pokona\u0142,\nDzi\u0119ki sprytowi i baranom.",
+    "duration_seconds": 5.690384165998694
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.3,
+    "response_limit": 2048,
+    "response": "Wawelski smok, co ogniem zieje,\nStrze\u017ce skarb\u00f3w w g\u0142\u0119bi swej pieczary.\nCho\u0107 legendy o nim kr\u0105\u017c\u0105, dzi\u015b ju\u017c nie szkodzi,\nTylko turystom opowiada swe czary.",
+    "duration_seconds": 6.496499333999964
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.5,
+    "response_limit": 512,
+    "response": "Wawelski smok, legendarny stw\u00f3r,\nStrze\u017ce skarb\u00f3w w g\u0142\u0119bi g\u00f3r.\nOgnistym oddechem zionie,\nLecz szewczyk go pokona\u0142 w boju.",
+    "duration_seconds": 5.13203274999978
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.5,
+    "response_limit": 1024,
+    "response": "Wawelski smok, co w jaskini \u015bpi,\nStrze\u017ce skarb\u00f3w, co l\u015bni\u0105 jak \u0142zy.\nOgnistym oddechem straszy\u0142 miasto,\nLecz Szewczyk Dratewka go pokona\u0142 z \u0142atwo\u015bci\u0105.",
+    "duration_seconds": 6.618579624999256
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.5,
+    "response_limit": 2048,
+    "response": "Wawelski smok, legendarny stw\u00f3r,\nW jaskini swej strze\u017ce skarb\u00f3w m\u00f3r.\nOgnistym oddechem zionie w dal,\nLecz szewczyk Skuba go pokona\u0142.",
+    "duration_seconds": 5.523712707999948
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.7,
+    "response_limit": 512,
+    "response": "Wawelski smok, legendarny stw\u00f3r,\nStrze\u017ce Krakowa od wiek\u00f3w ju\u017c.\nOgnistym tchnieniem budzi\u0142 strach,\nDzisiaj turyst\u00f3w wita z dum\u0105 i gracj\u0105.",
+    "duration_seconds": 5.726258124999731
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.7,
+    "response_limit": 1024,
+    "response": "Wawelski smok, legendarny stw\u00f3r,\nW jaskini swej strze\u017ce skarb\u00f3w m\u00f3r.\nOgnistym oddechem zionie w dal,\nLecz dzielny szewczyk go pokona\u0142.",
+    "duration_seconds": 5.5200585829988995
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 0.7,
+    "response_limit": 2048,
+    "response": "Wawelski smok, co ogniem zionie,\nStrze\u017ce skarb\u00f3w w mrocznej jaskini.\nLegenda \u017cywa wci\u0105\u017c si\u0119 toczy,\nO dzielnym szewcu i kr\u00f3lewnie.",
+    "duration_seconds": 5.590120958000625
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 1.0,
+    "response_limit": 512,
+    "response": "Wawelski smok, legendarny stw\u00f3r,\nW jaskini swej strze\u017ce skarb\u00f3w m\u00f3r.\nOgnistym oddechem zionie w dal,\nLecz szewczyk Skuba go pokona\u0142.",
+    "duration_seconds": 5.481793124999967
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 1.0,
+    "response_limit": 1024,
+    "response": "Wawelski smok, legendarny stw\u00f3r,\nW jaskini swej strze\u017ce skarb\u00f3w m\u00f3r.\nOgnistym oddechem zionie w dal,\nLecz szewczyk Skuba go pokona\u0142.",
+    "duration_seconds": 5.4073657499975525
+  },
+  {
+    "model": "SpeakLeash/bielik-11b-v2.3-instruct:Q8_0",
+    "device": "GPU",
+    "temperature": 1.0,
+    "response_limit": 2048,
+    "response": "Wawelski smok, legendarny stw\u00f3r,\nStrze\u017ce miasta Krak\u00f3w od wiek\u00f3w ju\u017c.\nOgnistym oddechem straszy\u0142 ludzi,\nLecz szewczyk Skuba go pokona\u0142 wreszcie.",
+    "duration_seconds": 5.86678720800046
+  }
+]
