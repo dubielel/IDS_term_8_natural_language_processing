@@ -1,0 +1,3236 @@
+[
+  {
+    "query": "O czym mówił Tadeusz Rydzyk w Parlamencie Europejskim?",
+    "category": "paraphrase",
+    "k": 10,
+    "num_candidates": 100,
+    "time_ms": 29.5421670016367,
+    "num_results": 10,
+    "top_scores": [
+      0.9378959,
+      0.9148786,
+      0.91119754,
+      0.91015375,
+      0.9092127
+    ],
+    "top_ids": [
+      2151,
+      153,
+      146,
+      418,
+      148
+    ],
+    "rows": [
+      {
+        "id": 2151,
+        "score": 0.9378959,
+        "text": "W czerwcu w Parlamencie Europejskim wypowiedział o. Tadeusz Rydzyk m.in. takie słowa: \"To skandal, czujemy się wykluczani, jesteśmy dyskryminowani, to jest totalitaryzm\". Słowa te wywołały wściekłość rządu i polityków Platformy Obywatelskiej. Minister spraw zagranicznych Radosław Sikorski wysłał oficjalną notę dyplomatyczną do Watykanu, nie bacząc na to, że naraża się na śmieszność w oczach co uważniejszych obserwatorów."
+      },
+      {
+        "id": 153,
+        "score": 0.9148786,
+        "text": "Jest miłośnikiem dawnych technik fotografii, z których za najpiękniejszą uważa mokry kolodion. Zaprasza Monika Sędzierska W audycji nowy rok szkolny z językiem polskim w Berlinie, rozmowa z przewodnikiem po Berlinie o sytuacji branży turystycznej, felieton skąpany w rzece oraz cykl Encyclopaedia Polonica , w którym przedstawiamy postać Adama Szymczyka i 14. edycję Documenta w Kassel. Dziś w audycji Volker Beck z partii Zielonych o polsko-niemieckim partnerstwie miast i strefach wolnych od LGBT, nowy rok szkolny i trudności z nauczaniem języka polskiego w Północnej Nadrenii–Westfalii oraz rozmowa z Kubą Sienkiewiczem o nowej płycie Elektrycznych Gitar 2020. Zaprasza Monika Sędzierska W audycji rozmowa o sytuacji uchodźców w Berlinie pięć lat po wypowiedzeniu przez kanclerz Markel słynnego zdania Wir schaffen das, felieton o wspieraniu kultury w czasach pandemii oraz cykl lepiej po polsku o rzeczownikach, które mają tylko liczbę pojedynczą. Zaprasza Monika Sędzierska"
+      },
+      {
+        "id": 146,
+        "score": 0.91119754,
+        "text": "W audycji reakcje z Niemiec i UE po katastrofie humanitarnej w Morii oraz kolejny odcinek Encyclopaedia Polonica poświęcony artystce Janinie Klopockiej. Gościem audycji jest Filip Wawrzyniak, architekt, przedsiębiorca i założyciel firmy BerlinGreen. Zaprasza Monika Sędzierska. W audycji Mariusz Szczygieł w Berlinie, wybory do rad integracyjnych w Nadrenii Północnej Westfalii, bezwarunkowy dochód podstawowy w Niemczech oraz Muniek Staszczyk z najnowszą płytą Syn miasta. Zaprasza Monika Sędzierska W audycji kolejna rozmowa o dwujęzycznym wychowaniu dzieci z dr Anną Mróz, felieton o Pop-upach dla rowerzystów w Berlinie oraz błędy w wymowie słów z końcówkami -a i -om wyjaśnia profesor Jerzy Bralczyk."
+      },
+      {
+        "id": 418,
+        "score": 0.91015375,
+        "text": "Dalej Zapytaj nas Na początek zapytaj nas! Kierując się tą dewizą odpowiadamy na wszystkie pytania. Europa, edukacja, szkolenia, fundusze, współpraca międzynarodowa - to nasze specjalności."
+      },
+      {
+        "id": 148,
+        "score": 0.9092127,
+        "text": "Dziś w audycji pytamy historyków, co dalej z koncepcją upamiętnienia polskich ofiar drugiej wojny światowej. Ewa Wanat wieszczy agonię wiedzy, a młoda wokalistka Olena opowiada o swojej debiutanckiej płycie. Zaprasza Maciej Wiśniewski. Dziś w audycji jesteśmy na uroczystości odsłonięcia pomnika polskich zdobywców Berlina, a także z nimi rozmawiamy. Komentujemy zielone światło dla nowego ambasadora RFN w Warszawie i dowiadujemy się, czym są podpórki językowe."
+      }
+    ]
+  },
+  {
+    "query": "O czym mówił Tadeusz Rydzyk w Parlamencie Europejskim?",
+    "category": "paraphrase",
+    "k": 10,
+    "num_candidates": 400,
+    "time_ms": 5.855750001501292,
+    "num_results": 10,
+    "top_scores": [
+      0.9378959,
+      0.9148786,
+      0.91119754,
+      0.91015375,
+      0.9092127
+    ],
+    "top_ids": [
+      2151,
+      153,
+      146,
+      418,
+      148
+    ],
+    "rows": [
+      {
+        "id": 2151,
+        "score": 0.9378959,
+        "text": "W czerwcu w Parlamencie Europejskim wypowiedział o. Tadeusz Rydzyk m.in. takie słowa: \"To skandal, czujemy się wykluczani, jesteśmy dyskryminowani, to jest totalitaryzm\". Słowa te wywołały wściekłość rządu i polityków Platformy Obywatelskiej. Minister spraw zagranicznych Radosław Sikorski wysłał oficjalną notę dyplomatyczną do Watykanu, nie bacząc na to, że naraża się na śmieszność w oczach co uważniejszych obserwatorów."
+      },
+      {
+        "id": 153,
+        "score": 0.9148786,
+        "text": "Jest miłośnikiem dawnych technik fotografii, z których za najpiękniejszą uważa mokry kolodion. Zaprasza Monika Sędzierska W audycji nowy rok szkolny z językiem polskim w Berlinie, rozmowa z przewodnikiem po Berlinie o sytuacji branży turystycznej, felieton skąpany w rzece oraz cykl Encyclopaedia Polonica , w którym przedstawiamy postać Adama Szymczyka i 14. edycję Documenta w Kassel. Dziś w audycji Volker Beck z partii Zielonych o polsko-niemieckim partnerstwie miast i strefach wolnych od LGBT, nowy rok szkolny i trudności z nauczaniem języka polskiego w Północnej Nadrenii–Westfalii oraz rozmowa z Kubą Sienkiewiczem o nowej płycie Elektrycznych Gitar 2020. Zaprasza Monika Sędzierska W audycji rozmowa o sytuacji uchodźców w Berlinie pięć lat po wypowiedzeniu przez kanclerz Markel słynnego zdania Wir schaffen das, felieton o wspieraniu kultury w czasach pandemii oraz cykl lepiej po polsku o rzeczownikach, które mają tylko liczbę pojedynczą. Zaprasza Monika Sędzierska"
+      },
+      {
+        "id": 146,
+        "score": 0.91119754,
+        "text": "W audycji reakcje z Niemiec i UE po katastrofie humanitarnej w Morii oraz kolejny odcinek Encyclopaedia Polonica poświęcony artystce Janinie Klopockiej. Gościem audycji jest Filip Wawrzyniak, architekt, przedsiębiorca i założyciel firmy BerlinGreen. Zaprasza Monika Sędzierska. W audycji Mariusz Szczygieł w Berlinie, wybory do rad integracyjnych w Nadrenii Północnej Westfalii, bezwarunkowy dochód podstawowy w Niemczech oraz Muniek Staszczyk z najnowszą płytą Syn miasta. Zaprasza Monika Sędzierska W audycji kolejna rozmowa o dwujęzycznym wychowaniu dzieci z dr Anną Mróz, felieton o Pop-upach dla rowerzystów w Berlinie oraz błędy w wymowie słów z końcówkami -a i -om wyjaśnia profesor Jerzy Bralczyk."
+      },
+      {
+        "id": 418,
+        "score": 0.91015375,
+        "text": "Dalej Zapytaj nas Na początek zapytaj nas! Kierując się tą dewizą odpowiadamy na wszystkie pytania. Europa, edukacja, szkolenia, fundusze, współpraca międzynarodowa - to nasze specjalności."
+      },
+      {
+        "id": 148,
+        "score": 0.9092127,
+        "text": "Dziś w audycji pytamy historyków, co dalej z koncepcją upamiętnienia polskich ofiar drugiej wojny światowej. Ewa Wanat wieszczy agonię wiedzy, a młoda wokalistka Olena opowiada o swojej debiutanckiej płycie. Zaprasza Maciej Wiśniewski. Dziś w audycji jesteśmy na uroczystości odsłonięcia pomnika polskich zdobywców Berlina, a także z nimi rozmawiamy. Komentujemy zielone światło dla nowego ambasadora RFN w Warszawie i dowiadujemy się, czym są podpórki językowe."
+      }
+    ]
+  },
+  {
+    "query": "O czym mówił Tadeusz Rydzyk w Parlamencie Europejskim?",
+    "category": "paraphrase",
+    "k": 10,
+    "num_candidates": 1000,
+    "time_ms": 8.459374977974221,
+    "num_results": 10,
+    "top_scores": [
+      0.9378959,
+      0.9148786,
+      0.91119754,
+      0.91015375,
+      0.9092127
+    ],
+    "top_ids": [
+      2151,
+      153,
+      146,
+      418,
+      148
+    ],
+    "rows": [
+      {
+        "id": 2151,
+        "score": 0.9378959,
+        "text": "W czerwcu w Parlamencie Europejskim wypowiedział o. Tadeusz Rydzyk m.in. takie słowa: \"To skandal, czujemy się wykluczani, jesteśmy dyskryminowani, to jest totalitaryzm\". Słowa te wywołały wściekłość rządu i polityków Platformy Obywatelskiej. Minister spraw zagranicznych Radosław Sikorski wysłał oficjalną notę dyplomatyczną do Watykanu, nie bacząc na to, że naraża się na śmieszność w oczach co uważniejszych obserwatorów."
+      },
+      {
+        "id": 153,
+        "score": 0.9148786,
+        "text": "Jest miłośnikiem dawnych technik fotografii, z których za najpiękniejszą uważa mokry kolodion. Zaprasza Monika Sędzierska W audycji nowy rok szkolny z językiem polskim w Berlinie, rozmowa z przewodnikiem po Berlinie o sytuacji branży turystycznej, felieton skąpany w rzece oraz cykl Encyclopaedia Polonica , w którym przedstawiamy postać Adama Szymczyka i 14. edycję Documenta w Kassel. Dziś w audycji Volker Beck z partii Zielonych o polsko-niemieckim partnerstwie miast i strefach wolnych od LGBT, nowy rok szkolny i trudności z nauczaniem języka polskiego w Północnej Nadrenii–Westfalii oraz rozmowa z Kubą Sienkiewiczem o nowej płycie Elektrycznych Gitar 2020. Zaprasza Monika Sędzierska W audycji rozmowa o sytuacji uchodźców w Berlinie pięć lat po wypowiedzeniu przez kanclerz Markel słynnego zdania Wir schaffen das, felieton o wspieraniu kultury w czasach pandemii oraz cykl lepiej po polsku o rzeczownikach, które mają tylko liczbę pojedynczą. Zaprasza Monika Sędzierska"
+      },
+      {
+        "id": 146,
+        "score": 0.91119754,
+        "text": "W audycji reakcje z Niemiec i UE po katastrofie humanitarnej w Morii oraz kolejny odcinek Encyclopaedia Polonica poświęcony artystce Janinie Klopockiej. Gościem audycji jest Filip Wawrzyniak, architekt, przedsiębiorca i założyciel firmy BerlinGreen. Zaprasza Monika Sędzierska. W audycji Mariusz Szczygieł w Berlinie, wybory do rad integracyjnych w Nadrenii Północnej Westfalii, bezwarunkowy dochód podstawowy w Niemczech oraz Muniek Staszczyk z najnowszą płytą Syn miasta. Zaprasza Monika Sędzierska W audycji kolejna rozmowa o dwujęzycznym wychowaniu dzieci z dr Anną Mróz, felieton o Pop-upach dla rowerzystów w Berlinie oraz błędy w wymowie słów z końcówkami -a i -om wyjaśnia profesor Jerzy Bralczyk."
+      },
+      {
+        "id": 418,
+        "score": 0.91015375,
+        "text": "Dalej Zapytaj nas Na początek zapytaj nas! Kierując się tą dewizą odpowiadamy na wszystkie pytania. Europa, edukacja, szkolenia, fundusze, współpraca międzynarodowa - to nasze specjalności."
+      },
+      {
+        "id": 148,
+        "score": 0.9092127,
+        "text": "Dziś w audycji pytamy historyków, co dalej z koncepcją upamiętnienia polskich ofiar drugiej wojny światowej. Ewa Wanat wieszczy agonię wiedzy, a młoda wokalistka Olena opowiada o swojej debiutanckiej płycie. Zaprasza Maciej Wiśniewski. Dziś w audycji jesteśmy na uroczystości odsłonięcia pomnika polskich zdobywców Berlina, a także z nimi rozmawiamy. Komentujemy zielone światło dla nowego ambasadora RFN w Warszawie i dowiadujemy się, czym są podpórki językowe."
+      }
+    ]
+  },
+  {
+    "query": "O czym mówił Tadeusz Rydzyk w Parlamencie Europejskim?",
+    "category": "paraphrase",
+    "k": 20,
+    "num_candidates": 100,
+    "time_ms": 5.465458991238847,
+    "num_results": 20,
+    "top_scores": [
+      0.9378959,
+      0.9148786,
+      0.91119754,
+      0.91015375,
+      0.9092127
+    ],
+    "top_ids": [
+      2151,
+      153,
+      146,
+      418,
+      148
+    ],
+    "rows": [
+      {
+        "id": 2151,
+        "score": 0.9378959,
+        "text": "W czerwcu w Parlamencie Europejskim wypowiedział o. Tadeusz Rydzyk m.in. takie słowa: \"To skandal, czujemy się wykluczani, jesteśmy dyskryminowani, to jest totalitaryzm\". Słowa te wywołały wściekłość rządu i polityków Platformy Obywatelskiej. Minister spraw zagranicznych Radosław Sikorski wysłał oficjalną notę dyplomatyczną do Watykanu, nie bacząc na to, że naraża się na śmieszność w oczach co uważniejszych obserwatorów."
+      },
+      {
+        "id": 153,
+        "score": 0.9148786,
+        "text": "Jest miłośnikiem dawnych technik fotografii, z których za najpiękniejszą uważa mokry kolodion. Zaprasza Monika Sędzierska W audycji nowy rok szkolny z językiem polskim w Berlinie, rozmowa z przewodnikiem po Berlinie o sytuacji branży turystycznej, felieton skąpany w rzece oraz cykl Encyclopaedia Polonica , w którym przedstawiamy postać Adama Szymczyka i 14. edycję Documenta w Kassel. Dziś w audycji Volker Beck z partii Zielonych o polsko-niemieckim partnerstwie miast i strefach wolnych od LGBT, nowy rok szkolny i trudności z nauczaniem języka polskiego w Północnej Nadrenii–Westfalii oraz rozmowa z Kubą Sienkiewiczem o nowej płycie Elektrycznych Gitar 2020. Zaprasza Monika Sędzierska W audycji rozmowa o sytuacji uchodźców w Berlinie pięć lat po wypowiedzeniu przez kanclerz Markel słynnego zdania Wir schaffen das, felieton o wspieraniu kultury w czasach pandemii oraz cykl lepiej po polsku o rzeczownikach, które mają tylko liczbę pojedynczą. Zaprasza Monika Sędzierska"
+      },
+      {
+        "id": 146,
+        "score": 0.91119754,
+        "text": "W audycji reakcje z Niemiec i UE po katastrofie humanitarnej w Morii oraz kolejny odcinek Encyclopaedia Polonica poświęcony artystce Janinie Klopockiej. Gościem audycji jest Filip Wawrzyniak, architekt, przedsiębiorca i założyciel firmy BerlinGreen. Zaprasza Monika Sędzierska. W audycji Mariusz Szczygieł w Berlinie, wybory do rad integracyjnych w Nadrenii Północnej Westfalii, bezwarunkowy dochód podstawowy w Niemczech oraz Muniek Staszczyk z najnowszą płytą Syn miasta. Zaprasza Monika Sędzierska W audycji kolejna rozmowa o dwujęzycznym wychowaniu dzieci z dr Anną Mróz, felieton o Pop-upach dla rowerzystów w Berlinie oraz błędy w wymowie słów z końcówkami -a i -om wyjaśnia profesor Jerzy Bralczyk."
+      },
+      {
+        "id": 418,
+        "score": 0.91015375,
+        "text": "Dalej Zapytaj nas Na początek zapytaj nas! Kierując się tą dewizą odpowiadamy na wszystkie pytania. Europa, edukacja, szkolenia, fundusze, współpraca międzynarodowa - to nasze specjalności."
+      },
+      {
+        "id": 148,
+        "score": 0.9092127,
+        "text": "Dziś w audycji pytamy historyków, co dalej z koncepcją upamiętnienia polskich ofiar drugiej wojny światowej. Ewa Wanat wieszczy agonię wiedzy, a młoda wokalistka Olena opowiada o swojej debiutanckiej płycie. Zaprasza Maciej Wiśniewski. Dziś w audycji jesteśmy na uroczystości odsłonięcia pomnika polskich zdobywców Berlina, a także z nimi rozmawiamy. Komentujemy zielone światło dla nowego ambasadora RFN w Warszawie i dowiadujemy się, czym są podpórki językowe."
+      }
+    ]
+  },
+  {
+    "query": "O czym mówił Tadeusz Rydzyk w Parlamencie Europejskim?",
+    "category": "paraphrase",
+    "k": 20,
+    "num_candidates": 400,
+    "time_ms": 7.885250000981614,
+    "num_results": 20,
+    "top_scores": [
+      0.9378959,
+      0.9148786,
+      0.91119754,
+      0.91015375,
+      0.9092127
+    ],
+    "top_ids": [
+      2151,
+      153,
+      146,
+      418,
+      148
+    ],
+    "rows": [
+      {
+        "id": 2151,
+        "score": 0.9378959,
+        "text": "W czerwcu w Parlamencie Europejskim wypowiedział o. Tadeusz Rydzyk m.in. takie słowa: \"To skandal, czujemy się wykluczani, jesteśmy dyskryminowani, to jest totalitaryzm\". Słowa te wywołały wściekłość rządu i polityków Platformy Obywatelskiej. Minister spraw zagranicznych Radosław Sikorski wysłał oficjalną notę dyplomatyczną do Watykanu, nie bacząc na to, że naraża się na śmieszność w oczach co uważniejszych obserwatorów."
+      },
+      {
+        "id": 153,
+        "score": 0.9148786,
+        "text": "Jest miłośnikiem dawnych technik fotografii, z których za najpiękniejszą uważa mokry kolodion. Zaprasza Monika Sędzierska W audycji nowy rok szkolny z językiem polskim w Berlinie, rozmowa z przewodnikiem po Berlinie o sytuacji branży turystycznej, felieton skąpany w rzece oraz cykl Encyclopaedia Polonica , w którym przedstawiamy postać Adama Szymczyka i 14. edycję Documenta w Kassel. Dziś w audycji Volker Beck z partii Zielonych o polsko-niemieckim partnerstwie miast i strefach wolnych od LGBT, nowy rok szkolny i trudności z nauczaniem języka polskiego w Północnej Nadrenii–Westfalii oraz rozmowa z Kubą Sienkiewiczem o nowej płycie Elektrycznych Gitar 2020. Zaprasza Monika Sędzierska W audycji rozmowa o sytuacji uchodźców w Berlinie pięć lat po wypowiedzeniu przez kanclerz Markel słynnego zdania Wir schaffen das, felieton o wspieraniu kultury w czasach pandemii oraz cykl lepiej po polsku o rzeczownikach, które mają tylko liczbę pojedynczą. Zaprasza Monika Sędzierska"
+      },
+      {
+        "id": 146,
+        "score": 0.91119754,
+        "text": "W audycji reakcje z Niemiec i UE po katastrofie humanitarnej w Morii oraz kolejny odcinek Encyclopaedia Polonica poświęcony artystce Janinie Klopockiej. Gościem audycji jest Filip Wawrzyniak, architekt, przedsiębiorca i założyciel firmy BerlinGreen. Zaprasza Monika Sędzierska. W audycji Mariusz Szczygieł w Berlinie, wybory do rad integracyjnych w Nadrenii Północnej Westfalii, bezwarunkowy dochód podstawowy w Niemczech oraz Muniek Staszczyk z najnowszą płytą Syn miasta. Zaprasza Monika Sędzierska W audycji kolejna rozmowa o dwujęzycznym wychowaniu dzieci z dr Anną Mróz, felieton o Pop-upach dla rowerzystów w Berlinie oraz błędy w wymowie słów z końcówkami -a i -om wyjaśnia profesor Jerzy Bralczyk."
+      },
+      {
+        "id": 418,
+        "score": 0.91015375,
+        "text": "Dalej Zapytaj nas Na początek zapytaj nas! Kierując się tą dewizą odpowiadamy na wszystkie pytania. Europa, edukacja, szkolenia, fundusze, współpraca międzynarodowa - to nasze specjalności."
+      },
+      {
+        "id": 148,
+        "score": 0.9092127,
+        "text": "Dziś w audycji pytamy historyków, co dalej z koncepcją upamiętnienia polskich ofiar drugiej wojny światowej. Ewa Wanat wieszczy agonię wiedzy, a młoda wokalistka Olena opowiada o swojej debiutanckiej płycie. Zaprasza Maciej Wiśniewski. Dziś w audycji jesteśmy na uroczystości odsłonięcia pomnika polskich zdobywców Berlina, a także z nimi rozmawiamy. Komentujemy zielone światło dla nowego ambasadora RFN w Warszawie i dowiadujemy się, czym są podpórki językowe."
+      }
+    ]
+  },
+  {
+    "query": "O czym mówił Tadeusz Rydzyk w Parlamencie Europejskim?",
+    "category": "paraphrase",
+    "k": 20,
+    "num_candidates": 1000,
+    "time_ms": 7.30912497965619,
+    "num_results": 20,
+    "top_scores": [
+      0.9378959,
+      0.9148786,
+      0.91119754,
+      0.91015375,
+      0.9092127
+    ],
+    "top_ids": [
+      2151,
+      153,
+      146,
+      418,
+      148
+    ],
+    "rows": [
+      {
+        "id": 2151,
+        "score": 0.9378959,
+        "text": "W czerwcu w Parlamencie Europejskim wypowiedział o. Tadeusz Rydzyk m.in. takie słowa: \"To skandal, czujemy się wykluczani, jesteśmy dyskryminowani, to jest totalitaryzm\". Słowa te wywołały wściekłość rządu i polityków Platformy Obywatelskiej. Minister spraw zagranicznych Radosław Sikorski wysłał oficjalną notę dyplomatyczną do Watykanu, nie bacząc na to, że naraża się na śmieszność w oczach co uważniejszych obserwatorów."
+      },
+      {
+        "id": 153,
+        "score": 0.9148786,
+        "text": "Jest miłośnikiem dawnych technik fotografii, z których za najpiękniejszą uważa mokry kolodion. Zaprasza Monika Sędzierska W audycji nowy rok szkolny z językiem polskim w Berlinie, rozmowa z przewodnikiem po Berlinie o sytuacji branży turystycznej, felieton skąpany w rzece oraz cykl Encyclopaedia Polonica , w którym przedstawiamy postać Adama Szymczyka i 14. edycję Documenta w Kassel. Dziś w audycji Volker Beck z partii Zielonych o polsko-niemieckim partnerstwie miast i strefach wolnych od LGBT, nowy rok szkolny i trudności z nauczaniem języka polskiego w Północnej Nadrenii–Westfalii oraz rozmowa z Kubą Sienkiewiczem o nowej płycie Elektrycznych Gitar 2020. Zaprasza Monika Sędzierska W audycji rozmowa o sytuacji uchodźców w Berlinie pięć lat po wypowiedzeniu przez kanclerz Markel słynnego zdania Wir schaffen das, felieton o wspieraniu kultury w czasach pandemii oraz cykl lepiej po polsku o rzeczownikach, które mają tylko liczbę pojedynczą. Zaprasza Monika Sędzierska"
+      },
+      {
+        "id": 146,
+        "score": 0.91119754,
+        "text": "W audycji reakcje z Niemiec i UE po katastrofie humanitarnej w Morii oraz kolejny odcinek Encyclopaedia Polonica poświęcony artystce Janinie Klopockiej. Gościem audycji jest Filip Wawrzyniak, architekt, przedsiębiorca i założyciel firmy BerlinGreen. Zaprasza Monika Sędzierska. W audycji Mariusz Szczygieł w Berlinie, wybory do rad integracyjnych w Nadrenii Północnej Westfalii, bezwarunkowy dochód podstawowy w Niemczech oraz Muniek Staszczyk z najnowszą płytą Syn miasta. Zaprasza Monika Sędzierska W audycji kolejna rozmowa o dwujęzycznym wychowaniu dzieci z dr Anną Mróz, felieton o Pop-upach dla rowerzystów w Berlinie oraz błędy w wymowie słów z końcówkami -a i -om wyjaśnia profesor Jerzy Bralczyk."
+      },
+      {
+        "id": 418,
+        "score": 0.91015375,
+        "text": "Dalej Zapytaj nas Na początek zapytaj nas! Kierując się tą dewizą odpowiadamy na wszystkie pytania. Europa, edukacja, szkolenia, fundusze, współpraca międzynarodowa - to nasze specjalności."
+      },
+      {
+        "id": 148,
+        "score": 0.9092127,
+        "text": "Dziś w audycji pytamy historyków, co dalej z koncepcją upamiętnienia polskich ofiar drugiej wojny światowej. Ewa Wanat wieszczy agonię wiedzy, a młoda wokalistka Olena opowiada o swojej debiutanckiej płycie. Zaprasza Maciej Wiśniewski. Dziś w audycji jesteśmy na uroczystości odsłonięcia pomnika polskich zdobywców Berlina, a także z nimi rozmawiamy. Komentujemy zielone światło dla nowego ambasadora RFN w Warszawie i dowiadujemy się, czym są podpórki językowe."
+      }
+    ]
+  },
+  {
+    "query": "Jaką szkołę ukończył Janusz Skowron?",
+    "category": "paraphrase",
+    "k": 10,
+    "num_candidates": 100,
+    "time_ms": 3.918292000889778,
+    "num_results": 10,
+    "top_scores": [
+      0.952816,
+      0.9088285,
+      0.9083024,
+      0.9018482,
+      0.9010924
+    ],
+    "top_ids": [
+      3023,
+      2470,
+      990,
+      770,
+      4085
+    ],
+    "rows": [
+      {
+        "id": 3023,
+        "score": 0.952816,
+        "text": "Janusz Skowron ( ur. 23.05.1957, zm. 27.02.2019) Ukończył Szkołę Muzyczną II stopnia im. Józefa Elsnera w Warszawie, w klasie organów."
+      },
+      {
+        "id": 2470,
+        "score": 0.9088285,
+        "text": "aktor Teatru Ateneum w Warszawie. Ukończył Państwową Wyższą Szkołę Teatralną w Krakowie, wydz."
+      },
+      {
+        "id": 990,
+        "score": 0.9083024,
+        "text": "W 1897 r. kończy gimnazjum im. Nowodworskiego w Krakowie. Następnie odbywa służbę wojskową w Szkole Jednorocznych Ochotników. W 1898 r. rozpoczyna studia w Politechnice Lwowskiej, a w 1900 r. zawiera związek małżeński z Józefą z Jaroszów. W 1901 r. przenosi się na dalsze studia do Politechniki Wiedeńskiej."
+      },
+      {
+        "id": 770,
+        "score": 0.9018482,
+        "text": "Założył w Mediolanie szkołę wyższą filozofii i teologii, którą prowadzili Jezuici, a dla uboższej młodzieży osobne kolegium w Pawii. Teatyni prowadzili szkołę i kolegium w Mediolanie dla młodzieży szlacheckiej. Zakładał także szkoły żeńskie."
+      },
+      {
+        "id": 4085,
+        "score": 0.9010924,
+        "text": "Błogosławiony ukończył studia filozoficzne na Akademii Krakowskiej, prowadził skromne i pobożne życie. Zamiast w domu zakonnym mieszkał sam w małym pomieszczeniu obok wejścia do kościoła. Opiekował się świątynią, sprzątał ją, ozdabiał ołtarze – robił to, co należało do posługi zakrystianina."
+      }
+    ]
+  },
+  {
+    "query": "Jaką szkołę ukończył Janusz Skowron?",
+    "category": "paraphrase",
+    "k": 10,
+    "num_candidates": 400,
+    "time_ms": 4.983666993211955,
+    "num_results": 10,
+    "top_scores": [
+      0.952816,
+      0.9088285,
+      0.9083024,
+      0.9018482,
+      0.9010924
+    ],
+    "top_ids": [
+      3023,
+      2470,
+      990,
+      770,
+      4085
+    ],
+    "rows": [
+      {
+        "id": 3023,
+        "score": 0.952816,
+        "text": "Janusz Skowron ( ur. 23.05.1957, zm. 27.02.2019) Ukończył Szkołę Muzyczną II stopnia im. Józefa Elsnera w Warszawie, w klasie organów."
+      },
+      {
+        "id": 2470,
+        "score": 0.9088285,
+        "text": "aktor Teatru Ateneum w Warszawie. Ukończył Państwową Wyższą Szkołę Teatralną w Krakowie, wydz."
+      },
+      {
+        "id": 990,
+        "score": 0.9083024,
+        "text": "W 1897 r. kończy gimnazjum im. Nowodworskiego w Krakowie. Następnie odbywa służbę wojskową w Szkole Jednorocznych Ochotników. W 1898 r. rozpoczyna studia w Politechnice Lwowskiej, a w 1900 r. zawiera związek małżeński z Józefą z Jaroszów. W 1901 r. przenosi się na dalsze studia do Politechniki Wiedeńskiej."
+      },
+      {
+        "id": 770,
+        "score": 0.9018482,
+        "text": "Założył w Mediolanie szkołę wyższą filozofii i teologii, którą prowadzili Jezuici, a dla uboższej młodzieży osobne kolegium w Pawii. Teatyni prowadzili szkołę i kolegium w Mediolanie dla młodzieży szlacheckiej. Zakładał także szkoły żeńskie."
+      },
+      {
+        "id": 4085,
+        "score": 0.9010924,
+        "text": "Błogosławiony ukończył studia filozoficzne na Akademii Krakowskiej, prowadził skromne i pobożne życie. Zamiast w domu zakonnym mieszkał sam w małym pomieszczeniu obok wejścia do kościoła. Opiekował się świątynią, sprzątał ją, ozdabiał ołtarze – robił to, co należało do posługi zakrystianina."
+      }
+    ]
+  },
+  {
+    "query": "Jaką szkołę ukończył Janusz Skowron?",
+    "category": "paraphrase",
+    "k": 10,
+    "num_candidates": 1000,
+    "time_ms": 5.301541998051107,
+    "num_results": 10,
+    "top_scores": [
+      0.952816,
+      0.9088285,
+      0.9083024,
+      0.9018482,
+      0.9010924
+    ],
+    "top_ids": [
+      3023,
+      2470,
+      990,
+      770,
+      4085
+    ],
+    "rows": [
+      {
+        "id": 3023,
+        "score": 0.952816,
+        "text": "Janusz Skowron ( ur. 23.05.1957, zm. 27.02.2019) Ukończył Szkołę Muzyczną II stopnia im. Józefa Elsnera w Warszawie, w klasie organów."
+      },
+      {
+        "id": 2470,
+        "score": 0.9088285,
+        "text": "aktor Teatru Ateneum w Warszawie. Ukończył Państwową Wyższą Szkołę Teatralną w Krakowie, wydz."
+      },
+      {
+        "id": 990,
+        "score": 0.9083024,
+        "text": "W 1897 r. kończy gimnazjum im. Nowodworskiego w Krakowie. Następnie odbywa służbę wojskową w Szkole Jednorocznych Ochotników. W 1898 r. rozpoczyna studia w Politechnice Lwowskiej, a w 1900 r. zawiera związek małżeński z Józefą z Jaroszów. W 1901 r. przenosi się na dalsze studia do Politechniki Wiedeńskiej."
+      },
+      {
+        "id": 770,
+        "score": 0.9018482,
+        "text": "Założył w Mediolanie szkołę wyższą filozofii i teologii, którą prowadzili Jezuici, a dla uboższej młodzieży osobne kolegium w Pawii. Teatyni prowadzili szkołę i kolegium w Mediolanie dla młodzieży szlacheckiej. Zakładał także szkoły żeńskie."
+      },
+      {
+        "id": 4085,
+        "score": 0.9010924,
+        "text": "Błogosławiony ukończył studia filozoficzne na Akademii Krakowskiej, prowadził skromne i pobożne życie. Zamiast w domu zakonnym mieszkał sam w małym pomieszczeniu obok wejścia do kościoła. Opiekował się świątynią, sprzątał ją, ozdabiał ołtarze – robił to, co należało do posługi zakrystianina."
+      }
+    ]
+  },
+  {
+    "query": "Jaką szkołę ukończył Janusz Skowron?",
+    "category": "paraphrase",
+    "k": 20,
+    "num_candidates": 100,
+    "time_ms": 5.0279579882044345,
+    "num_results": 20,
+    "top_scores": [
+      0.952816,
+      0.9088285,
+      0.9083024,
+      0.9018482,
+      0.9010924
+    ],
+    "top_ids": [
+      3023,
+      2470,
+      990,
+      770,
+      4085
+    ],
+    "rows": [
+      {
+        "id": 3023,
+        "score": 0.952816,
+        "text": "Janusz Skowron ( ur. 23.05.1957, zm. 27.02.2019) Ukończył Szkołę Muzyczną II stopnia im. Józefa Elsnera w Warszawie, w klasie organów."
+      },
+      {
+        "id": 2470,
+        "score": 0.9088285,
+        "text": "aktor Teatru Ateneum w Warszawie. Ukończył Państwową Wyższą Szkołę Teatralną w Krakowie, wydz."
+      },
+      {
+        "id": 990,
+        "score": 0.9083024,
+        "text": "W 1897 r. kończy gimnazjum im. Nowodworskiego w Krakowie. Następnie odbywa służbę wojskową w Szkole Jednorocznych Ochotników. W 1898 r. rozpoczyna studia w Politechnice Lwowskiej, a w 1900 r. zawiera związek małżeński z Józefą z Jaroszów. W 1901 r. przenosi się na dalsze studia do Politechniki Wiedeńskiej."
+      },
+      {
+        "id": 770,
+        "score": 0.9018482,
+        "text": "Założył w Mediolanie szkołę wyższą filozofii i teologii, którą prowadzili Jezuici, a dla uboższej młodzieży osobne kolegium w Pawii. Teatyni prowadzili szkołę i kolegium w Mediolanie dla młodzieży szlacheckiej. Zakładał także szkoły żeńskie."
+      },
+      {
+        "id": 4085,
+        "score": 0.9010924,
+        "text": "Błogosławiony ukończył studia filozoficzne na Akademii Krakowskiej, prowadził skromne i pobożne życie. Zamiast w domu zakonnym mieszkał sam w małym pomieszczeniu obok wejścia do kościoła. Opiekował się świątynią, sprzątał ją, ozdabiał ołtarze – robił to, co należało do posługi zakrystianina."
+      }
+    ]
+  },
+  {
+    "query": "Jaką szkołę ukończył Janusz Skowron?",
+    "category": "paraphrase",
+    "k": 20,
+    "num_candidates": 400,
+    "time_ms": 169.8097080225125,
+    "num_results": 20,
+    "top_scores": [
+      0.952816,
+      0.9088285,
+      0.9083024,
+      0.9018482,
+      0.9010924
+    ],
+    "top_ids": [
+      3023,
+      2470,
+      990,
+      770,
+      4085
+    ],
+    "rows": [
+      {
+        "id": 3023,
+        "score": 0.952816,
+        "text": "Janusz Skowron ( ur. 23.05.1957, zm. 27.02.2019) Ukończył Szkołę Muzyczną II stopnia im. Józefa Elsnera w Warszawie, w klasie organów."
+      },
+      {
+        "id": 2470,
+        "score": 0.9088285,
+        "text": "aktor Teatru Ateneum w Warszawie. Ukończył Państwową Wyższą Szkołę Teatralną w Krakowie, wydz."
+      },
+      {
+        "id": 990,
+        "score": 0.9083024,
+        "text": "W 1897 r. kończy gimnazjum im. Nowodworskiego w Krakowie. Następnie odbywa służbę wojskową w Szkole Jednorocznych Ochotników. W 1898 r. rozpoczyna studia w Politechnice Lwowskiej, a w 1900 r. zawiera związek małżeński z Józefą z Jaroszów. W 1901 r. przenosi się na dalsze studia do Politechniki Wiedeńskiej."
+      },
+      {
+        "id": 770,
+        "score": 0.9018482,
+        "text": "Założył w Mediolanie szkołę wyższą filozofii i teologii, którą prowadzili Jezuici, a dla uboższej młodzieży osobne kolegium w Pawii. Teatyni prowadzili szkołę i kolegium w Mediolanie dla młodzieży szlacheckiej. Zakładał także szkoły żeńskie."
+      },
+      {
+        "id": 4085,
+        "score": 0.9010924,
+        "text": "Błogosławiony ukończył studia filozoficzne na Akademii Krakowskiej, prowadził skromne i pobożne życie. Zamiast w domu zakonnym mieszkał sam w małym pomieszczeniu obok wejścia do kościoła. Opiekował się świątynią, sprzątał ją, ozdabiał ołtarze – robił to, co należało do posługi zakrystianina."
+      }
+    ]
+  },
+  {
+    "query": "Jaką szkołę ukończył Janusz Skowron?",
+    "category": "paraphrase",
+    "k": 20,
+    "num_candidates": 1000,
+    "time_ms": 6.379957980243489,
+    "num_results": 20,
+    "top_scores": [
+      0.952816,
+      0.9088285,
+      0.9083024,
+      0.9018482,
+      0.9010924
+    ],
+    "top_ids": [
+      3023,
+      2470,
+      990,
+      770,
+      4085
+    ],
+    "rows": [
+      {
+        "id": 3023,
+        "score": 0.952816,
+        "text": "Janusz Skowron ( ur. 23.05.1957, zm. 27.02.2019) Ukończył Szkołę Muzyczną II stopnia im. Józefa Elsnera w Warszawie, w klasie organów."
+      },
+      {
+        "id": 2470,
+        "score": 0.9088285,
+        "text": "aktor Teatru Ateneum w Warszawie. Ukończył Państwową Wyższą Szkołę Teatralną w Krakowie, wydz."
+      },
+      {
+        "id": 990,
+        "score": 0.9083024,
+        "text": "W 1897 r. kończy gimnazjum im. Nowodworskiego w Krakowie. Następnie odbywa służbę wojskową w Szkole Jednorocznych Ochotników. W 1898 r. rozpoczyna studia w Politechnice Lwowskiej, a w 1900 r. zawiera związek małżeński z Józefą z Jaroszów. W 1901 r. przenosi się na dalsze studia do Politechniki Wiedeńskiej."
+      },
+      {
+        "id": 770,
+        "score": 0.9018482,
+        "text": "Założył w Mediolanie szkołę wyższą filozofii i teologii, którą prowadzili Jezuici, a dla uboższej młodzieży osobne kolegium w Pawii. Teatyni prowadzili szkołę i kolegium w Mediolanie dla młodzieży szlacheckiej. Zakładał także szkoły żeńskie."
+      },
+      {
+        "id": 4085,
+        "score": 0.9010924,
+        "text": "Błogosławiony ukończył studia filozoficzne na Akademii Krakowskiej, prowadził skromne i pobożne życie. Zamiast w domu zakonnym mieszkał sam w małym pomieszczeniu obok wejścia do kościoła. Opiekował się świątynią, sprzątał ją, ozdabiał ołtarze – robił to, co należało do posługi zakrystianina."
+      }
+    ]
+  },
+  {
+    "query": "Kto jest jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej?",
+    "category": "paraphrase",
+    "k": 10,
+    "num_candidates": 100,
+    "time_ms": 4.2819590016733855,
+    "num_results": 10,
+    "top_scores": [
+      0.9217504,
+      0.90885746,
+      0.9064777,
+      0.9064355,
+      0.9059794
+    ],
+    "top_ids": [
+      3830,
+      4783,
+      5023,
+      3831,
+      419
+    ],
+    "rows": [
+      {
+        "id": 3830,
+        "score": 0.9217504,
+        "text": "Agustin Egurrola pozostaje jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej. Jest założycielem największej, a zarazem najbardziej nowoczesnej sieci szkół tańca w Polsce. To właśnie dzięki jego pasji powstała szkoła na Warszawskiej Ochocie. Ta agencja taneczna pozwala zarówno tancerzom profesjonalnym, jak i adeptom tańca na rozwój swoich umiejętności i talentów."
+      },
+      {
+        "id": 4783,
+        "score": 0.90885746,
+        "text": "Rogucki, znany też jako aktor i juror, zauważa: \"Wiem, że są ludzie, którzy bardzo chcą nas podzielić\" i dlatego nawołuje do zgody narodowej, by każdy mógł rozmawiać z każdym. Zagraliśmy w talent-show i...? Co naprawdę daje występ w telewizyjnym programie Do walki o sławę i popularność już za chwilę staną znów dziesiątki muzyków. Bo przykłady artystów, którzy wystartowali m.in. w \"X-Factor\", \"The Voice of Poland\", \"Must Be The Music\", czy \"Idolu\" i zrobili karierę rozpalają wyobraźnię. Co oprócz sławnych jurorów mamy dzięki talent-shows?"
+      },
+      {
+        "id": 5023,
+        "score": 0.9064777,
+        "text": "Nie myśl więc o tym, czy sprzeda się cały zapas tego co masz aktualnie na magazynie, tylko o tym kto usłyszy o browarze. Ile razy będzie wymieniony i gdzie. I o tym, czy ludzie po latach nadal będą o tym wspominać (patrz Janusz Moczywąs). Słuszność miał mój kolega Adam Czogalla, gdy pisał o tym, że nie konkursy budują rozpoznawalność marki, ale o nią browar musi zadbać sam. Miał rację także w tej materii, że można zrobić trochę więcej przy promowaniu zwycięzców konkursów w Polsce."
+      },
+      {
+        "id": 3831,
+        "score": 0.9064355,
+        "text": "Wszystko to odbywa się pod okiem profesjonalnych instruktorów i wysoko wykwalifikowanych choreografów. Oprócz tego aspektem przemawiającym za skorzystaniem z usług Egurrola Dance Studio pozostają nowoczesne i doskonale wyposażone sale. Za sprawą bogatej i skrojonej na miarę oferty szkoły tańca każdy zainteresowany znajdzie dla siebie odpowiednie rozwiązanie, które sprosta nawet najbardziej wygórowanym oczekiwaniom."
+      },
+      {
+        "id": 419,
+        "score": 0.9059794,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      }
+    ]
+  },
+  {
+    "query": "Kto jest jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej?",
+    "category": "paraphrase",
+    "k": 10,
+    "num_candidates": 400,
+    "time_ms": 6.347958027618006,
+    "num_results": 10,
+    "top_scores": [
+      0.9217504,
+      0.90885746,
+      0.90795636,
+      0.9064777,
+      0.9064355
+    ],
+    "top_ids": [
+      3830,
+      4783,
+      1849,
+      5023,
+      3831
+    ],
+    "rows": [
+      {
+        "id": 3830,
+        "score": 0.9217504,
+        "text": "Agustin Egurrola pozostaje jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej. Jest założycielem największej, a zarazem najbardziej nowoczesnej sieci szkół tańca w Polsce. To właśnie dzięki jego pasji powstała szkoła na Warszawskiej Ochocie. Ta agencja taneczna pozwala zarówno tancerzom profesjonalnym, jak i adeptom tańca na rozwój swoich umiejętności i talentów."
+      },
+      {
+        "id": 4783,
+        "score": 0.90885746,
+        "text": "Rogucki, znany też jako aktor i juror, zauważa: \"Wiem, że są ludzie, którzy bardzo chcą nas podzielić\" i dlatego nawołuje do zgody narodowej, by każdy mógł rozmawiać z każdym. Zagraliśmy w talent-show i...? Co naprawdę daje występ w telewizyjnym programie Do walki o sławę i popularność już za chwilę staną znów dziesiątki muzyków. Bo przykłady artystów, którzy wystartowali m.in. w \"X-Factor\", \"The Voice of Poland\", \"Must Be The Music\", czy \"Idolu\" i zrobili karierę rozpalają wyobraźnię. Co oprócz sławnych jurorów mamy dzięki talent-shows?"
+      },
+      {
+        "id": 1849,
+        "score": 0.90795636,
+        "text": "Mobe informuje, że to, co publikuje, jest specjalnie dla Olega. Była ciekawa, jak Ghoulia wyglądałaby mając bardziej ludzki odcień skóry, dlatego zrealizowała taki projekt. Autorka nie chce jednak wrzucać miliona zdjęć naraz, więc następnym razem na blogu zagoszczą lalki Tangkou. Wpis został opublikowany o 05:25 i skomentowało go 5 osób."
+      },
+      {
+        "id": 5023,
+        "score": 0.9064777,
+        "text": "Nie myśl więc o tym, czy sprzeda się cały zapas tego co masz aktualnie na magazynie, tylko o tym kto usłyszy o browarze. Ile razy będzie wymieniony i gdzie. I o tym, czy ludzie po latach nadal będą o tym wspominać (patrz Janusz Moczywąs). Słuszność miał mój kolega Adam Czogalla, gdy pisał o tym, że nie konkursy budują rozpoznawalność marki, ale o nią browar musi zadbać sam. Miał rację także w tej materii, że można zrobić trochę więcej przy promowaniu zwycięzców konkursów w Polsce."
+      },
+      {
+        "id": 3831,
+        "score": 0.9064355,
+        "text": "Wszystko to odbywa się pod okiem profesjonalnych instruktorów i wysoko wykwalifikowanych choreografów. Oprócz tego aspektem przemawiającym za skorzystaniem z usług Egurrola Dance Studio pozostają nowoczesne i doskonale wyposażone sale. Za sprawą bogatej i skrojonej na miarę oferty szkoły tańca każdy zainteresowany znajdzie dla siebie odpowiednie rozwiązanie, które sprosta nawet najbardziej wygórowanym oczekiwaniom."
+      }
+    ]
+  },
+  {
+    "query": "Kto jest jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej?",
+    "category": "paraphrase",
+    "k": 10,
+    "num_candidates": 1000,
+    "time_ms": 4.045499983476475,
+    "num_results": 10,
+    "top_scores": [
+      0.9217504,
+      0.9091475,
+      0.90885746,
+      0.90795636,
+      0.9064777
+    ],
+    "top_ids": [
+      3830,
+      6251,
+      4783,
+      1849,
+      5023
+    ],
+    "rows": [
+      {
+        "id": 3830,
+        "score": 0.9217504,
+        "text": "Agustin Egurrola pozostaje jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej. Jest założycielem największej, a zarazem najbardziej nowoczesnej sieci szkół tańca w Polsce. To właśnie dzięki jego pasji powstała szkoła na Warszawskiej Ochocie. Ta agencja taneczna pozwala zarówno tancerzom profesjonalnym, jak i adeptom tańca na rozwój swoich umiejętności i talentów."
+      },
+      {
+        "id": 6251,
+        "score": 0.9091475,
+        "text": "Artysta plastyk, charakteryzator, bodypainter, fotograf, grafik i reżyser teatru tańca. Na koncie ma ponad 30 wystaw z fotografii i malarstwa a także sztuk performatywnych. A jako charakteryzator udziela się w produkcjach filmowych."
+      },
+      {
+        "id": 4783,
+        "score": 0.90885746,
+        "text": "Rogucki, znany też jako aktor i juror, zauważa: \"Wiem, że są ludzie, którzy bardzo chcą nas podzielić\" i dlatego nawołuje do zgody narodowej, by każdy mógł rozmawiać z każdym. Zagraliśmy w talent-show i...? Co naprawdę daje występ w telewizyjnym programie Do walki o sławę i popularność już za chwilę staną znów dziesiątki muzyków. Bo przykłady artystów, którzy wystartowali m.in. w \"X-Factor\", \"The Voice of Poland\", \"Must Be The Music\", czy \"Idolu\" i zrobili karierę rozpalają wyobraźnię. Co oprócz sławnych jurorów mamy dzięki talent-shows?"
+      },
+      {
+        "id": 1849,
+        "score": 0.90795636,
+        "text": "Mobe informuje, że to, co publikuje, jest specjalnie dla Olega. Była ciekawa, jak Ghoulia wyglądałaby mając bardziej ludzki odcień skóry, dlatego zrealizowała taki projekt. Autorka nie chce jednak wrzucać miliona zdjęć naraz, więc następnym razem na blogu zagoszczą lalki Tangkou. Wpis został opublikowany o 05:25 i skomentowało go 5 osób."
+      },
+      {
+        "id": 5023,
+        "score": 0.9064777,
+        "text": "Nie myśl więc o tym, czy sprzeda się cały zapas tego co masz aktualnie na magazynie, tylko o tym kto usłyszy o browarze. Ile razy będzie wymieniony i gdzie. I o tym, czy ludzie po latach nadal będą o tym wspominać (patrz Janusz Moczywąs). Słuszność miał mój kolega Adam Czogalla, gdy pisał o tym, że nie konkursy budują rozpoznawalność marki, ale o nią browar musi zadbać sam. Miał rację także w tej materii, że można zrobić trochę więcej przy promowaniu zwycięzców konkursów w Polsce."
+      }
+    ]
+  },
+  {
+    "query": "Kto jest jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej?",
+    "category": "paraphrase",
+    "k": 20,
+    "num_candidates": 100,
+    "time_ms": 4.2247500095982105,
+    "num_results": 20,
+    "top_scores": [
+      0.9217504,
+      0.90885746,
+      0.9064777,
+      0.9064355,
+      0.9059794
+    ],
+    "top_ids": [
+      3830,
+      4783,
+      5023,
+      3831,
+      419
+    ],
+    "rows": [
+      {
+        "id": 3830,
+        "score": 0.9217504,
+        "text": "Agustin Egurrola pozostaje jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej. Jest założycielem największej, a zarazem najbardziej nowoczesnej sieci szkół tańca w Polsce. To właśnie dzięki jego pasji powstała szkoła na Warszawskiej Ochocie. Ta agencja taneczna pozwala zarówno tancerzom profesjonalnym, jak i adeptom tańca na rozwój swoich umiejętności i talentów."
+      },
+      {
+        "id": 4783,
+        "score": 0.90885746,
+        "text": "Rogucki, znany też jako aktor i juror, zauważa: \"Wiem, że są ludzie, którzy bardzo chcą nas podzielić\" i dlatego nawołuje do zgody narodowej, by każdy mógł rozmawiać z każdym. Zagraliśmy w talent-show i...? Co naprawdę daje występ w telewizyjnym programie Do walki o sławę i popularność już za chwilę staną znów dziesiątki muzyków. Bo przykłady artystów, którzy wystartowali m.in. w \"X-Factor\", \"The Voice of Poland\", \"Must Be The Music\", czy \"Idolu\" i zrobili karierę rozpalają wyobraźnię. Co oprócz sławnych jurorów mamy dzięki talent-shows?"
+      },
+      {
+        "id": 5023,
+        "score": 0.9064777,
+        "text": "Nie myśl więc o tym, czy sprzeda się cały zapas tego co masz aktualnie na magazynie, tylko o tym kto usłyszy o browarze. Ile razy będzie wymieniony i gdzie. I o tym, czy ludzie po latach nadal będą o tym wspominać (patrz Janusz Moczywąs). Słuszność miał mój kolega Adam Czogalla, gdy pisał o tym, że nie konkursy budują rozpoznawalność marki, ale o nią browar musi zadbać sam. Miał rację także w tej materii, że można zrobić trochę więcej przy promowaniu zwycięzców konkursów w Polsce."
+      },
+      {
+        "id": 3831,
+        "score": 0.9064355,
+        "text": "Wszystko to odbywa się pod okiem profesjonalnych instruktorów i wysoko wykwalifikowanych choreografów. Oprócz tego aspektem przemawiającym za skorzystaniem z usług Egurrola Dance Studio pozostają nowoczesne i doskonale wyposażone sale. Za sprawą bogatej i skrojonej na miarę oferty szkoły tańca każdy zainteresowany znajdzie dla siebie odpowiednie rozwiązanie, które sprosta nawet najbardziej wygórowanym oczekiwaniom."
+      },
+      {
+        "id": 419,
+        "score": 0.9059794,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      }
+    ]
+  },
+  {
+    "query": "Kto jest jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej?",
+    "category": "paraphrase",
+    "k": 20,
+    "num_candidates": 400,
+    "time_ms": 4.239957983372733,
+    "num_results": 20,
+    "top_scores": [
+      0.9217504,
+      0.90885746,
+      0.90795636,
+      0.9064777,
+      0.9064355
+    ],
+    "top_ids": [
+      3830,
+      4783,
+      1849,
+      5023,
+      3831
+    ],
+    "rows": [
+      {
+        "id": 3830,
+        "score": 0.9217504,
+        "text": "Agustin Egurrola pozostaje jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej. Jest założycielem największej, a zarazem najbardziej nowoczesnej sieci szkół tańca w Polsce. To właśnie dzięki jego pasji powstała szkoła na Warszawskiej Ochocie. Ta agencja taneczna pozwala zarówno tancerzom profesjonalnym, jak i adeptom tańca na rozwój swoich umiejętności i talentów."
+      },
+      {
+        "id": 4783,
+        "score": 0.90885746,
+        "text": "Rogucki, znany też jako aktor i juror, zauważa: \"Wiem, że są ludzie, którzy bardzo chcą nas podzielić\" i dlatego nawołuje do zgody narodowej, by każdy mógł rozmawiać z każdym. Zagraliśmy w talent-show i...? Co naprawdę daje występ w telewizyjnym programie Do walki o sławę i popularność już za chwilę staną znów dziesiątki muzyków. Bo przykłady artystów, którzy wystartowali m.in. w \"X-Factor\", \"The Voice of Poland\", \"Must Be The Music\", czy \"Idolu\" i zrobili karierę rozpalają wyobraźnię. Co oprócz sławnych jurorów mamy dzięki talent-shows?"
+      },
+      {
+        "id": 1849,
+        "score": 0.90795636,
+        "text": "Mobe informuje, że to, co publikuje, jest specjalnie dla Olega. Była ciekawa, jak Ghoulia wyglądałaby mając bardziej ludzki odcień skóry, dlatego zrealizowała taki projekt. Autorka nie chce jednak wrzucać miliona zdjęć naraz, więc następnym razem na blogu zagoszczą lalki Tangkou. Wpis został opublikowany o 05:25 i skomentowało go 5 osób."
+      },
+      {
+        "id": 5023,
+        "score": 0.9064777,
+        "text": "Nie myśl więc o tym, czy sprzeda się cały zapas tego co masz aktualnie na magazynie, tylko o tym kto usłyszy o browarze. Ile razy będzie wymieniony i gdzie. I o tym, czy ludzie po latach nadal będą o tym wspominać (patrz Janusz Moczywąs). Słuszność miał mój kolega Adam Czogalla, gdy pisał o tym, że nie konkursy budują rozpoznawalność marki, ale o nią browar musi zadbać sam. Miał rację także w tej materii, że można zrobić trochę więcej przy promowaniu zwycięzców konkursów w Polsce."
+      },
+      {
+        "id": 3831,
+        "score": 0.9064355,
+        "text": "Wszystko to odbywa się pod okiem profesjonalnych instruktorów i wysoko wykwalifikowanych choreografów. Oprócz tego aspektem przemawiającym za skorzystaniem z usług Egurrola Dance Studio pozostają nowoczesne i doskonale wyposażone sale. Za sprawą bogatej i skrojonej na miarę oferty szkoły tańca każdy zainteresowany znajdzie dla siebie odpowiednie rozwiązanie, które sprosta nawet najbardziej wygórowanym oczekiwaniom."
+      }
+    ]
+  },
+  {
+    "query": "Kto jest jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej?",
+    "category": "paraphrase",
+    "k": 20,
+    "num_candidates": 1000,
+    "time_ms": 4.671583010349423,
+    "num_results": 20,
+    "top_scores": [
+      0.9217504,
+      0.9091475,
+      0.90885746,
+      0.90795636,
+      0.9064777
+    ],
+    "top_ids": [
+      3830,
+      6251,
+      4783,
+      1849,
+      5023
+    ],
+    "rows": [
+      {
+        "id": 3830,
+        "score": 0.9217504,
+        "text": "Agustin Egurrola pozostaje jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej. Jest założycielem największej, a zarazem najbardziej nowoczesnej sieci szkół tańca w Polsce. To właśnie dzięki jego pasji powstała szkoła na Warszawskiej Ochocie. Ta agencja taneczna pozwala zarówno tancerzom profesjonalnym, jak i adeptom tańca na rozwój swoich umiejętności i talentów."
+      },
+      {
+        "id": 6251,
+        "score": 0.9091475,
+        "text": "Artysta plastyk, charakteryzator, bodypainter, fotograf, grafik i reżyser teatru tańca. Na koncie ma ponad 30 wystaw z fotografii i malarstwa a także sztuk performatywnych. A jako charakteryzator udziela się w produkcjach filmowych."
+      },
+      {
+        "id": 4783,
+        "score": 0.90885746,
+        "text": "Rogucki, znany też jako aktor i juror, zauważa: \"Wiem, że są ludzie, którzy bardzo chcą nas podzielić\" i dlatego nawołuje do zgody narodowej, by każdy mógł rozmawiać z każdym. Zagraliśmy w talent-show i...? Co naprawdę daje występ w telewizyjnym programie Do walki o sławę i popularność już za chwilę staną znów dziesiątki muzyków. Bo przykłady artystów, którzy wystartowali m.in. w \"X-Factor\", \"The Voice of Poland\", \"Must Be The Music\", czy \"Idolu\" i zrobili karierę rozpalają wyobraźnię. Co oprócz sławnych jurorów mamy dzięki talent-shows?"
+      },
+      {
+        "id": 1849,
+        "score": 0.90795636,
+        "text": "Mobe informuje, że to, co publikuje, jest specjalnie dla Olega. Była ciekawa, jak Ghoulia wyglądałaby mając bardziej ludzki odcień skóry, dlatego zrealizowała taki projekt. Autorka nie chce jednak wrzucać miliona zdjęć naraz, więc następnym razem na blogu zagoszczą lalki Tangkou. Wpis został opublikowany o 05:25 i skomentowało go 5 osób."
+      },
+      {
+        "id": 5023,
+        "score": 0.9064777,
+        "text": "Nie myśl więc o tym, czy sprzeda się cały zapas tego co masz aktualnie na magazynie, tylko o tym kto usłyszy o browarze. Ile razy będzie wymieniony i gdzie. I o tym, czy ludzie po latach nadal będą o tym wspominać (patrz Janusz Moczywąs). Słuszność miał mój kolega Adam Czogalla, gdy pisał o tym, że nie konkursy budują rozpoznawalność marki, ale o nią browar musi zadbać sam. Miał rację także w tej materii, że można zrobić trochę więcej przy promowaniu zwycięzców konkursów w Polsce."
+      }
+    ]
+  },
+  {
+    "query": "Jaki samolot w barwach PLL LOT, wylądował na warszawskim Lotnisku Chopina?",
+    "category": "paraphrase",
+    "k": 10,
+    "num_candidates": 100,
+    "time_ms": 3.364624979440123,
+    "num_results": 10,
+    "top_scores": [
+      0.947907,
+      0.90735126,
+      0.9073094,
+      0.90671873,
+      0.9055072
+    ],
+    "top_ids": [
+      4337,
+      2994,
+      419,
+      840,
+      4988
+    ],
+    "rows": [
+      {
+        "id": 4337,
+        "score": 0.947907,
+        "text": "Pierwszy z sześciu zamówionych, nowoczesnych samolotów Boeing 737 MAX 8 w barwach PLL LOT, wylądował w sobotę po godz. 14:00 na warszawskim Lotnisku Chopina. To najnowocześniejszy samolot wąskokadłubowy świata. LOT będzie nim obsługiwał połączenia krótkiego i średniego zasięgu. Maszyna przyleciała do Warszawy prosto z fabryki Boeinga w Renton niedaleko Seattle w Stanach Zjednoczonych."
+      },
+      {
+        "id": 2994,
+        "score": 0.90735126,
+        "text": "Strona korzysta z cookies do celów statystycznych i reklamowych (usługi Google). Więcej informacji o cookies i ustawieniach przeglądarki TUTAJ [akceptuję - zamknij]"
+      },
+      {
+        "id": 419,
+        "score": 0.9073094,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 840,
+        "score": 0.90671873,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      },
+      {
+        "id": 4988,
+        "score": 0.9055072,
+        "text": "Po 2,5 godzinach lotu z Warszawy do Paryża, szybkiej przesiadce i 10 godzinach lotu, lądujemy szczęśliwie w Johannesburgu. W Johannesburgu w listopadzie jest środek wiosny. Takie dziwne miasto."
+      }
+    ]
+  },
+  {
+    "query": "Jaki samolot w barwach PLL LOT, wylądował na warszawskim Lotnisku Chopina?",
+    "category": "paraphrase",
+    "k": 10,
+    "num_candidates": 400,
+    "time_ms": 4.024374997243285,
+    "num_results": 10,
+    "top_scores": [
+      0.947907,
+      0.90735126,
+      0.9073094,
+      0.90671873,
+      0.9055072
+    ],
+    "top_ids": [
+      4337,
+      2994,
+      419,
+      840,
+      4988
+    ],
+    "rows": [
+      {
+        "id": 4337,
+        "score": 0.947907,
+        "text": "Pierwszy z sześciu zamówionych, nowoczesnych samolotów Boeing 737 MAX 8 w barwach PLL LOT, wylądował w sobotę po godz. 14:00 na warszawskim Lotnisku Chopina. To najnowocześniejszy samolot wąskokadłubowy świata. LOT będzie nim obsługiwał połączenia krótkiego i średniego zasięgu. Maszyna przyleciała do Warszawy prosto z fabryki Boeinga w Renton niedaleko Seattle w Stanach Zjednoczonych."
+      },
+      {
+        "id": 2994,
+        "score": 0.90735126,
+        "text": "Strona korzysta z cookies do celów statystycznych i reklamowych (usługi Google). Więcej informacji o cookies i ustawieniach przeglądarki TUTAJ [akceptuję - zamknij]"
+      },
+      {
+        "id": 419,
+        "score": 0.9073094,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 840,
+        "score": 0.90671873,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      },
+      {
+        "id": 4988,
+        "score": 0.9055072,
+        "text": "Po 2,5 godzinach lotu z Warszawy do Paryża, szybkiej przesiadce i 10 godzinach lotu, lądujemy szczęśliwie w Johannesburgu. W Johannesburgu w listopadzie jest środek wiosny. Takie dziwne miasto."
+      }
+    ]
+  },
+  {
+    "query": "Jaki samolot w barwach PLL LOT, wylądował na warszawskim Lotnisku Chopina?",
+    "category": "paraphrase",
+    "k": 10,
+    "num_candidates": 1000,
+    "time_ms": 6.818374997237697,
+    "num_results": 10,
+    "top_scores": [
+      0.947907,
+      0.90735126,
+      0.9073094,
+      0.90671873,
+      0.9055072
+    ],
+    "top_ids": [
+      4337,
+      2994,
+      419,
+      840,
+      4988
+    ],
+    "rows": [
+      {
+        "id": 4337,
+        "score": 0.947907,
+        "text": "Pierwszy z sześciu zamówionych, nowoczesnych samolotów Boeing 737 MAX 8 w barwach PLL LOT, wylądował w sobotę po godz. 14:00 na warszawskim Lotnisku Chopina. To najnowocześniejszy samolot wąskokadłubowy świata. LOT będzie nim obsługiwał połączenia krótkiego i średniego zasięgu. Maszyna przyleciała do Warszawy prosto z fabryki Boeinga w Renton niedaleko Seattle w Stanach Zjednoczonych."
+      },
+      {
+        "id": 2994,
+        "score": 0.90735126,
+        "text": "Strona korzysta z cookies do celów statystycznych i reklamowych (usługi Google). Więcej informacji o cookies i ustawieniach przeglądarki TUTAJ [akceptuję - zamknij]"
+      },
+      {
+        "id": 419,
+        "score": 0.9073094,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 840,
+        "score": 0.90671873,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      },
+      {
+        "id": 4988,
+        "score": 0.9055072,
+        "text": "Po 2,5 godzinach lotu z Warszawy do Paryża, szybkiej przesiadce i 10 godzinach lotu, lądujemy szczęśliwie w Johannesburgu. W Johannesburgu w listopadzie jest środek wiosny. Takie dziwne miasto."
+      }
+    ]
+  },
+  {
+    "query": "Jaki samolot w barwach PLL LOT, wylądował na warszawskim Lotnisku Chopina?",
+    "category": "paraphrase",
+    "k": 20,
+    "num_candidates": 100,
+    "time_ms": 4.869583994150162,
+    "num_results": 20,
+    "top_scores": [
+      0.947907,
+      0.90735126,
+      0.9073094,
+      0.90671873,
+      0.9055072
+    ],
+    "top_ids": [
+      4337,
+      2994,
+      419,
+      840,
+      4988
+    ],
+    "rows": [
+      {
+        "id": 4337,
+        "score": 0.947907,
+        "text": "Pierwszy z sześciu zamówionych, nowoczesnych samolotów Boeing 737 MAX 8 w barwach PLL LOT, wylądował w sobotę po godz. 14:00 na warszawskim Lotnisku Chopina. To najnowocześniejszy samolot wąskokadłubowy świata. LOT będzie nim obsługiwał połączenia krótkiego i średniego zasięgu. Maszyna przyleciała do Warszawy prosto z fabryki Boeinga w Renton niedaleko Seattle w Stanach Zjednoczonych."
+      },
+      {
+        "id": 2994,
+        "score": 0.90735126,
+        "text": "Strona korzysta z cookies do celów statystycznych i reklamowych (usługi Google). Więcej informacji o cookies i ustawieniach przeglądarki TUTAJ [akceptuję - zamknij]"
+      },
+      {
+        "id": 419,
+        "score": 0.9073094,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 840,
+        "score": 0.90671873,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      },
+      {
+        "id": 4988,
+        "score": 0.9055072,
+        "text": "Po 2,5 godzinach lotu z Warszawy do Paryża, szybkiej przesiadce i 10 godzinach lotu, lądujemy szczęśliwie w Johannesburgu. W Johannesburgu w listopadzie jest środek wiosny. Takie dziwne miasto."
+      }
+    ]
+  },
+  {
+    "query": "Jaki samolot w barwach PLL LOT, wylądował na warszawskim Lotnisku Chopina?",
+    "category": "paraphrase",
+    "k": 20,
+    "num_candidates": 400,
+    "time_ms": 4.498416994465515,
+    "num_results": 20,
+    "top_scores": [
+      0.947907,
+      0.90735126,
+      0.9073094,
+      0.90671873,
+      0.9055072
+    ],
+    "top_ids": [
+      4337,
+      2994,
+      419,
+      840,
+      4988
+    ],
+    "rows": [
+      {
+        "id": 4337,
+        "score": 0.947907,
+        "text": "Pierwszy z sześciu zamówionych, nowoczesnych samolotów Boeing 737 MAX 8 w barwach PLL LOT, wylądował w sobotę po godz. 14:00 na warszawskim Lotnisku Chopina. To najnowocześniejszy samolot wąskokadłubowy świata. LOT będzie nim obsługiwał połączenia krótkiego i średniego zasięgu. Maszyna przyleciała do Warszawy prosto z fabryki Boeinga w Renton niedaleko Seattle w Stanach Zjednoczonych."
+      },
+      {
+        "id": 2994,
+        "score": 0.90735126,
+        "text": "Strona korzysta z cookies do celów statystycznych i reklamowych (usługi Google). Więcej informacji o cookies i ustawieniach przeglądarki TUTAJ [akceptuję - zamknij]"
+      },
+      {
+        "id": 419,
+        "score": 0.9073094,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 840,
+        "score": 0.90671873,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      },
+      {
+        "id": 4988,
+        "score": 0.9055072,
+        "text": "Po 2,5 godzinach lotu z Warszawy do Paryża, szybkiej przesiadce i 10 godzinach lotu, lądujemy szczęśliwie w Johannesburgu. W Johannesburgu w listopadzie jest środek wiosny. Takie dziwne miasto."
+      }
+    ]
+  },
+  {
+    "query": "Jaki samolot w barwach PLL LOT, wylądował na warszawskim Lotnisku Chopina?",
+    "category": "paraphrase",
+    "k": 20,
+    "num_candidates": 1000,
+    "time_ms": 4.7456659958697855,
+    "num_results": 20,
+    "top_scores": [
+      0.947907,
+      0.90735126,
+      0.9073094,
+      0.90671873,
+      0.9055072
+    ],
+    "top_ids": [
+      4337,
+      2994,
+      419,
+      840,
+      4988
+    ],
+    "rows": [
+      {
+        "id": 4337,
+        "score": 0.947907,
+        "text": "Pierwszy z sześciu zamówionych, nowoczesnych samolotów Boeing 737 MAX 8 w barwach PLL LOT, wylądował w sobotę po godz. 14:00 na warszawskim Lotnisku Chopina. To najnowocześniejszy samolot wąskokadłubowy świata. LOT będzie nim obsługiwał połączenia krótkiego i średniego zasięgu. Maszyna przyleciała do Warszawy prosto z fabryki Boeinga w Renton niedaleko Seattle w Stanach Zjednoczonych."
+      },
+      {
+        "id": 2994,
+        "score": 0.90735126,
+        "text": "Strona korzysta z cookies do celów statystycznych i reklamowych (usługi Google). Więcej informacji o cookies i ustawieniach przeglądarki TUTAJ [akceptuję - zamknij]"
+      },
+      {
+        "id": 419,
+        "score": 0.9073094,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 840,
+        "score": 0.90671873,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      },
+      {
+        "id": 4988,
+        "score": 0.9055072,
+        "text": "Po 2,5 godzinach lotu z Warszawy do Paryża, szybkiej przesiadce i 10 godzinach lotu, lądujemy szczęśliwie w Johannesburgu. W Johannesburgu w listopadzie jest środek wiosny. Takie dziwne miasto."
+      }
+    ]
+  },
+  {
+    "query": "Robert Lewandowski",
+    "category": "name",
+    "k": 10,
+    "num_candidates": 100,
+    "time_ms": 3.7370409991126508,
+    "num_results": 10,
+    "top_scores": [
+      0.91346157,
+      0.91249967,
+      0.91230834,
+      0.91172636,
+      0.91157985
+    ],
+    "top_ids": [
+      2286,
+      3532,
+      2843,
+      419,
+      1030
+    ],
+    "rows": [
+      {
+        "id": 2286,
+        "score": 0.91346157,
+        "text": "Potrafi grać w parze z drugim napastnikiem - tak jak chociażby z Robertem Lewandowskim w reprezentacji Polski za kadencji Adama Nawałki."
+      },
+      {
+        "id": 3532,
+        "score": 0.91249967,
+        "text": "Robert Lewandowski ponownie na szczycie\nPierwsze miejsce w rankingu Lewandowskiego i druga pozycja Haalanda to identyczny rozkład, jak w przypadku letniego zestawienia \"Kickera\", podsumowującego drugą połowę ubiegłego sezonu."
+      },
+      {
+        "id": 2843,
+        "score": 0.91230834,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 419,
+        "score": 0.91172636,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 1030,
+        "score": 0.91157985,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      }
+    ]
+  },
+  {
+    "query": "Robert Lewandowski",
+    "category": "name",
+    "k": 10,
+    "num_candidates": 400,
+    "time_ms": 4.15541700203903,
+    "num_results": 10,
+    "top_scores": [
+      0.91346157,
+      0.91249967,
+      0.91230834,
+      0.91172636,
+      0.91157985
+    ],
+    "top_ids": [
+      2286,
+      3532,
+      2843,
+      419,
+      1030
+    ],
+    "rows": [
+      {
+        "id": 2286,
+        "score": 0.91346157,
+        "text": "Potrafi grać w parze z drugim napastnikiem - tak jak chociażby z Robertem Lewandowskim w reprezentacji Polski za kadencji Adama Nawałki."
+      },
+      {
+        "id": 3532,
+        "score": 0.91249967,
+        "text": "Robert Lewandowski ponownie na szczycie\nPierwsze miejsce w rankingu Lewandowskiego i druga pozycja Haalanda to identyczny rozkład, jak w przypadku letniego zestawienia \"Kickera\", podsumowującego drugą połowę ubiegłego sezonu."
+      },
+      {
+        "id": 2843,
+        "score": 0.91230834,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 419,
+        "score": 0.91172636,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 1030,
+        "score": 0.91157985,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      }
+    ]
+  },
+  {
+    "query": "Robert Lewandowski",
+    "category": "name",
+    "k": 10,
+    "num_candidates": 1000,
+    "time_ms": 4.505124990828335,
+    "num_results": 10,
+    "top_scores": [
+      0.91346157,
+      0.91249967,
+      0.91230834,
+      0.91172636,
+      0.91157985
+    ],
+    "top_ids": [
+      2286,
+      3532,
+      2843,
+      419,
+      1030
+    ],
+    "rows": [
+      {
+        "id": 2286,
+        "score": 0.91346157,
+        "text": "Potrafi grać w parze z drugim napastnikiem - tak jak chociażby z Robertem Lewandowskim w reprezentacji Polski za kadencji Adama Nawałki."
+      },
+      {
+        "id": 3532,
+        "score": 0.91249967,
+        "text": "Robert Lewandowski ponownie na szczycie\nPierwsze miejsce w rankingu Lewandowskiego i druga pozycja Haalanda to identyczny rozkład, jak w przypadku letniego zestawienia \"Kickera\", podsumowującego drugą połowę ubiegłego sezonu."
+      },
+      {
+        "id": 2843,
+        "score": 0.91230834,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 419,
+        "score": 0.91172636,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 1030,
+        "score": 0.91157985,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      }
+    ]
+  },
+  {
+    "query": "Robert Lewandowski",
+    "category": "name",
+    "k": 20,
+    "num_candidates": 100,
+    "time_ms": 5.258707999018952,
+    "num_results": 20,
+    "top_scores": [
+      0.91346157,
+      0.91249967,
+      0.91230834,
+      0.91172636,
+      0.91157985
+    ],
+    "top_ids": [
+      2286,
+      3532,
+      2843,
+      419,
+      1030
+    ],
+    "rows": [
+      {
+        "id": 2286,
+        "score": 0.91346157,
+        "text": "Potrafi grać w parze z drugim napastnikiem - tak jak chociażby z Robertem Lewandowskim w reprezentacji Polski za kadencji Adama Nawałki."
+      },
+      {
+        "id": 3532,
+        "score": 0.91249967,
+        "text": "Robert Lewandowski ponownie na szczycie\nPierwsze miejsce w rankingu Lewandowskiego i druga pozycja Haalanda to identyczny rozkład, jak w przypadku letniego zestawienia \"Kickera\", podsumowującego drugą połowę ubiegłego sezonu."
+      },
+      {
+        "id": 2843,
+        "score": 0.91230834,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 419,
+        "score": 0.91172636,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 1030,
+        "score": 0.91157985,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      }
+    ]
+  },
+  {
+    "query": "Robert Lewandowski",
+    "category": "name",
+    "k": 20,
+    "num_candidates": 400,
+    "time_ms": 5.3167910082265735,
+    "num_results": 20,
+    "top_scores": [
+      0.91346157,
+      0.91249967,
+      0.91230834,
+      0.91172636,
+      0.91157985
+    ],
+    "top_ids": [
+      2286,
+      3532,
+      2843,
+      419,
+      1030
+    ],
+    "rows": [
+      {
+        "id": 2286,
+        "score": 0.91346157,
+        "text": "Potrafi grać w parze z drugim napastnikiem - tak jak chociażby z Robertem Lewandowskim w reprezentacji Polski za kadencji Adama Nawałki."
+      },
+      {
+        "id": 3532,
+        "score": 0.91249967,
+        "text": "Robert Lewandowski ponownie na szczycie\nPierwsze miejsce w rankingu Lewandowskiego i druga pozycja Haalanda to identyczny rozkład, jak w przypadku letniego zestawienia \"Kickera\", podsumowującego drugą połowę ubiegłego sezonu."
+      },
+      {
+        "id": 2843,
+        "score": 0.91230834,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 419,
+        "score": 0.91172636,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 1030,
+        "score": 0.91157985,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      }
+    ]
+  },
+  {
+    "query": "Robert Lewandowski",
+    "category": "name",
+    "k": 20,
+    "num_candidates": 1000,
+    "time_ms": 5.225791013799608,
+    "num_results": 20,
+    "top_scores": [
+      0.91346157,
+      0.91249967,
+      0.91230834,
+      0.91172636,
+      0.91157985
+    ],
+    "top_ids": [
+      2286,
+      3532,
+      2843,
+      419,
+      1030
+    ],
+    "rows": [
+      {
+        "id": 2286,
+        "score": 0.91346157,
+        "text": "Potrafi grać w parze z drugim napastnikiem - tak jak chociażby z Robertem Lewandowskim w reprezentacji Polski za kadencji Adama Nawałki."
+      },
+      {
+        "id": 3532,
+        "score": 0.91249967,
+        "text": "Robert Lewandowski ponownie na szczycie\nPierwsze miejsce w rankingu Lewandowskiego i druga pozycja Haalanda to identyczny rozkład, jak w przypadku letniego zestawienia \"Kickera\", podsumowującego drugą połowę ubiegłego sezonu."
+      },
+      {
+        "id": 2843,
+        "score": 0.91230834,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 419,
+        "score": 0.91172636,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 1030,
+        "score": 0.91157985,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      }
+    ]
+  },
+  {
+    "query": "Prezydent",
+    "category": "name",
+    "k": 10,
+    "num_candidates": 100,
+    "time_ms": 4.040500003611669,
+    "num_results": 10,
+    "top_scores": [
+      0.9166161,
+      0.9150125,
+      0.91289485,
+      0.91222227,
+      0.91128016
+    ],
+    "top_ids": [
+      1030,
+      419,
+      4770,
+      600,
+      5316
+    ],
+    "rows": [
+      {
+        "id": 1030,
+        "score": 0.9166161,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 419,
+        "score": 0.9150125,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 4770,
+        "score": 0.91289485,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 600,
+        "score": 0.91222227,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 5316,
+        "score": 0.91128016,
+        "text": "Brak wyrażenia zgody lub wycofanie zgody może niekorzystnie wpłynąć na niektóre cechy i funkcje serwisu. Szczegółowe informacje na temat przetwarzania Twoich danych, oraz lista Partnerów, znajdują się w polityce prywatności. Przechowywanie lub dostęp do danych technicznych jest ściśle konieczny do uzasadnionego celu umożliwienia korzystania z konkretnej usługi wyraźnie żądanej przez subskrybenta lub użytkownika, lub wyłącznie w celu przeprowadzenia transmisji komunikatu przez sieć łączności elektronicznej."
+      }
+    ]
+  },
+  {
+    "query": "Prezydent",
+    "category": "name",
+    "k": 10,
+    "num_candidates": 400,
+    "time_ms": 4.232833016430959,
+    "num_results": 10,
+    "top_scores": [
+      0.9166161,
+      0.9150125,
+      0.91289485,
+      0.91222227,
+      0.91128016
+    ],
+    "top_ids": [
+      1030,
+      419,
+      4770,
+      600,
+      5316
+    ],
+    "rows": [
+      {
+        "id": 1030,
+        "score": 0.9166161,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 419,
+        "score": 0.9150125,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 4770,
+        "score": 0.91289485,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 600,
+        "score": 0.91222227,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 5316,
+        "score": 0.91128016,
+        "text": "Brak wyrażenia zgody lub wycofanie zgody może niekorzystnie wpłynąć na niektóre cechy i funkcje serwisu. Szczegółowe informacje na temat przetwarzania Twoich danych, oraz lista Partnerów, znajdują się w polityce prywatności. Przechowywanie lub dostęp do danych technicznych jest ściśle konieczny do uzasadnionego celu umożliwienia korzystania z konkretnej usługi wyraźnie żądanej przez subskrybenta lub użytkownika, lub wyłącznie w celu przeprowadzenia transmisji komunikatu przez sieć łączności elektronicznej."
+      }
+    ]
+  },
+  {
+    "query": "Prezydent",
+    "category": "name",
+    "k": 10,
+    "num_candidates": 1000,
+    "time_ms": 5.522332998225465,
+    "num_results": 10,
+    "top_scores": [
+      0.9166161,
+      0.9150125,
+      0.91289485,
+      0.91222227,
+      0.91128016
+    ],
+    "top_ids": [
+      1030,
+      419,
+      4770,
+      600,
+      5316
+    ],
+    "rows": [
+      {
+        "id": 1030,
+        "score": 0.9166161,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 419,
+        "score": 0.9150125,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 4770,
+        "score": 0.91289485,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 600,
+        "score": 0.91222227,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 5316,
+        "score": 0.91128016,
+        "text": "Brak wyrażenia zgody lub wycofanie zgody może niekorzystnie wpłynąć na niektóre cechy i funkcje serwisu. Szczegółowe informacje na temat przetwarzania Twoich danych, oraz lista Partnerów, znajdują się w polityce prywatności. Przechowywanie lub dostęp do danych technicznych jest ściśle konieczny do uzasadnionego celu umożliwienia korzystania z konkretnej usługi wyraźnie żądanej przez subskrybenta lub użytkownika, lub wyłącznie w celu przeprowadzenia transmisji komunikatu przez sieć łączności elektronicznej."
+      }
+    ]
+  },
+  {
+    "query": "Prezydent",
+    "category": "name",
+    "k": 20,
+    "num_candidates": 100,
+    "time_ms": 4.234791995259002,
+    "num_results": 20,
+    "top_scores": [
+      0.9166161,
+      0.9150125,
+      0.91289485,
+      0.91222227,
+      0.91128016
+    ],
+    "top_ids": [
+      1030,
+      419,
+      4770,
+      600,
+      5316
+    ],
+    "rows": [
+      {
+        "id": 1030,
+        "score": 0.9166161,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 419,
+        "score": 0.9150125,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 4770,
+        "score": 0.91289485,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 600,
+        "score": 0.91222227,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 5316,
+        "score": 0.91128016,
+        "text": "Brak wyrażenia zgody lub wycofanie zgody może niekorzystnie wpłynąć na niektóre cechy i funkcje serwisu. Szczegółowe informacje na temat przetwarzania Twoich danych, oraz lista Partnerów, znajdują się w polityce prywatności. Przechowywanie lub dostęp do danych technicznych jest ściśle konieczny do uzasadnionego celu umożliwienia korzystania z konkretnej usługi wyraźnie żądanej przez subskrybenta lub użytkownika, lub wyłącznie w celu przeprowadzenia transmisji komunikatu przez sieć łączności elektronicznej."
+      }
+    ]
+  },
+  {
+    "query": "Prezydent",
+    "category": "name",
+    "k": 20,
+    "num_candidates": 400,
+    "time_ms": 4.998541990062222,
+    "num_results": 20,
+    "top_scores": [
+      0.9166161,
+      0.9150125,
+      0.91289485,
+      0.91222227,
+      0.91128016
+    ],
+    "top_ids": [
+      1030,
+      419,
+      4770,
+      600,
+      5316
+    ],
+    "rows": [
+      {
+        "id": 1030,
+        "score": 0.9166161,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 419,
+        "score": 0.9150125,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 4770,
+        "score": 0.91289485,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 600,
+        "score": 0.91222227,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 5316,
+        "score": 0.91128016,
+        "text": "Brak wyrażenia zgody lub wycofanie zgody może niekorzystnie wpłynąć na niektóre cechy i funkcje serwisu. Szczegółowe informacje na temat przetwarzania Twoich danych, oraz lista Partnerów, znajdują się w polityce prywatności. Przechowywanie lub dostęp do danych technicznych jest ściśle konieczny do uzasadnionego celu umożliwienia korzystania z konkretnej usługi wyraźnie żądanej przez subskrybenta lub użytkownika, lub wyłącznie w celu przeprowadzenia transmisji komunikatu przez sieć łączności elektronicznej."
+      }
+    ]
+  },
+  {
+    "query": "Prezydent",
+    "category": "name",
+    "k": 20,
+    "num_candidates": 1000,
+    "time_ms": 5.992750026052818,
+    "num_results": 20,
+    "top_scores": [
+      0.9166161,
+      0.9150125,
+      0.91289485,
+      0.91222227,
+      0.91128016
+    ],
+    "top_ids": [
+      1030,
+      419,
+      4770,
+      600,
+      5316
+    ],
+    "rows": [
+      {
+        "id": 1030,
+        "score": 0.9166161,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 419,
+        "score": 0.9150125,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 4770,
+        "score": 0.91289485,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 600,
+        "score": 0.91222227,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 5316,
+        "score": 0.91128016,
+        "text": "Brak wyrażenia zgody lub wycofanie zgody może niekorzystnie wpłynąć na niektóre cechy i funkcje serwisu. Szczegółowe informacje na temat przetwarzania Twoich danych, oraz lista Partnerów, znajdują się w polityce prywatności. Przechowywanie lub dostęp do danych technicznych jest ściśle konieczny do uzasadnionego celu umożliwienia korzystania z konkretnej usługi wyraźnie żądanej przez subskrybenta lub użytkownika, lub wyłącznie w celu przeprowadzenia transmisji komunikatu przez sieć łączności elektronicznej."
+      }
+    ]
+  },
+  {
+    "query": "Ministerstwo Zdrowia",
+    "category": "name",
+    "k": 10,
+    "num_candidates": 100,
+    "time_ms": 3.7987919931765646,
+    "num_results": 10,
+    "top_scores": [
+      0.92235947,
+      0.9218445,
+      0.9212272,
+      0.9211539,
+      0.91986895
+    ],
+    "top_ids": [
+      2606,
+      5267,
+      6238,
+      600,
+      3081
+    ],
+    "rows": [
+      {
+        "id": 2606,
+        "score": 0.92235947,
+        "text": "Stery zespołu obejmuje wiceminister Kraska\nprzewodniczący - Waldemar Kraska, sekretarz stanu w Ministerstwie Zdrowia; zastępca przewodniczącego - Dariusz Poznański, dyrektor Departamentu Zdrowia Publicznego w Ministerstwie Zdrowia; zastępca przewodniczącego - dr hab. Grzegorz Juszczyk, dyrektor Narodowego Instytutu Zdrowia Publicznego – Państwowego Zakładu Higieny\nsekretarz (przedstawiciel Departamentu Zdrowia Publicznego w Ministerstwie Zdrowia) i 10 członków: konsultant krajowy w dziedzinie zdrowia publicznego oraz przedstawiciele: Departamentu Oceny Inwestycji w Ministerstwie Zdrowia, Departamentu Innowacji w Ministerstwie Zdrowia, Biura Komunikacji w Ministerstwie Zdrowia, Narodowego Funduszu Zdrowia, Centrum e-Zdrowia, Narodowego Instytutu Zdrowia Publicznego – PZH – Państwowego Instytutu Badawczego, Narodowego Instytutu Onkologii im. Marii Skłodowskiej-Curie Państwowego Instytutu Badawczego, Narodowego Instytutu Kardiologii im. Stefana kard."
+      },
+      {
+        "id": 5267,
+        "score": 0.9218445,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      },
+      {
+        "id": 6238,
+        "score": 0.9212272,
+        "text": "Jeśli miało się bliższy kontakt z daną osobą, Urząd ds. Zdrowia bezpośrednio się z Tobą skontaktuje i skieruje Cię na kwarantannę, podczas której nadal będzie wypłacane Ci wynagrodzenie. Jeżeli ryzyko zarażenia zostało oficjalnie stwierdzone dla danego regionu przez władze, to nie musisz podróżować do tych regionów."
+      },
+      {
+        "id": 600,
+        "score": 0.9211539,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 3081,
+        "score": 0.91986895,
+        "text": "Szanowna Pani Marszałek! Wysoka Izbo! Panowie Ministrowie! Rok 2020, rok pandemii koronawirusa COVID-19, jest niezwykle trudny dla nas wszystkich."
+      }
+    ]
+  },
+  {
+    "query": "Ministerstwo Zdrowia",
+    "category": "name",
+    "k": 10,
+    "num_candidates": 400,
+    "time_ms": 4.7307909990195185,
+    "num_results": 10,
+    "top_scores": [
+      0.92235947,
+      0.9218445,
+      0.9212272,
+      0.9211539,
+      0.91986895
+    ],
+    "top_ids": [
+      2606,
+      5267,
+      6238,
+      600,
+      3081
+    ],
+    "rows": [
+      {
+        "id": 2606,
+        "score": 0.92235947,
+        "text": "Stery zespołu obejmuje wiceminister Kraska\nprzewodniczący - Waldemar Kraska, sekretarz stanu w Ministerstwie Zdrowia; zastępca przewodniczącego - Dariusz Poznański, dyrektor Departamentu Zdrowia Publicznego w Ministerstwie Zdrowia; zastępca przewodniczącego - dr hab. Grzegorz Juszczyk, dyrektor Narodowego Instytutu Zdrowia Publicznego – Państwowego Zakładu Higieny\nsekretarz (przedstawiciel Departamentu Zdrowia Publicznego w Ministerstwie Zdrowia) i 10 członków: konsultant krajowy w dziedzinie zdrowia publicznego oraz przedstawiciele: Departamentu Oceny Inwestycji w Ministerstwie Zdrowia, Departamentu Innowacji w Ministerstwie Zdrowia, Biura Komunikacji w Ministerstwie Zdrowia, Narodowego Funduszu Zdrowia, Centrum e-Zdrowia, Narodowego Instytutu Zdrowia Publicznego – PZH – Państwowego Instytutu Badawczego, Narodowego Instytutu Onkologii im. Marii Skłodowskiej-Curie Państwowego Instytutu Badawczego, Narodowego Instytutu Kardiologii im. Stefana kard."
+      },
+      {
+        "id": 5267,
+        "score": 0.9218445,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      },
+      {
+        "id": 6238,
+        "score": 0.9212272,
+        "text": "Jeśli miało się bliższy kontakt z daną osobą, Urząd ds. Zdrowia bezpośrednio się z Tobą skontaktuje i skieruje Cię na kwarantannę, podczas której nadal będzie wypłacane Ci wynagrodzenie. Jeżeli ryzyko zarażenia zostało oficjalnie stwierdzone dla danego regionu przez władze, to nie musisz podróżować do tych regionów."
+      },
+      {
+        "id": 600,
+        "score": 0.9211539,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 3081,
+        "score": 0.91986895,
+        "text": "Szanowna Pani Marszałek! Wysoka Izbo! Panowie Ministrowie! Rok 2020, rok pandemii koronawirusa COVID-19, jest niezwykle trudny dla nas wszystkich."
+      }
+    ]
+  },
+  {
+    "query": "Ministerstwo Zdrowia",
+    "category": "name",
+    "k": 10,
+    "num_candidates": 1000,
+    "time_ms": 5.322749988408759,
+    "num_results": 10,
+    "top_scores": [
+      0.92235947,
+      0.9218445,
+      0.9212272,
+      0.9211539,
+      0.91986895
+    ],
+    "top_ids": [
+      2606,
+      5267,
+      6238,
+      600,
+      3081
+    ],
+    "rows": [
+      {
+        "id": 2606,
+        "score": 0.92235947,
+        "text": "Stery zespołu obejmuje wiceminister Kraska\nprzewodniczący - Waldemar Kraska, sekretarz stanu w Ministerstwie Zdrowia; zastępca przewodniczącego - Dariusz Poznański, dyrektor Departamentu Zdrowia Publicznego w Ministerstwie Zdrowia; zastępca przewodniczącego - dr hab. Grzegorz Juszczyk, dyrektor Narodowego Instytutu Zdrowia Publicznego – Państwowego Zakładu Higieny\nsekretarz (przedstawiciel Departamentu Zdrowia Publicznego w Ministerstwie Zdrowia) i 10 członków: konsultant krajowy w dziedzinie zdrowia publicznego oraz przedstawiciele: Departamentu Oceny Inwestycji w Ministerstwie Zdrowia, Departamentu Innowacji w Ministerstwie Zdrowia, Biura Komunikacji w Ministerstwie Zdrowia, Narodowego Funduszu Zdrowia, Centrum e-Zdrowia, Narodowego Instytutu Zdrowia Publicznego – PZH – Państwowego Instytutu Badawczego, Narodowego Instytutu Onkologii im. Marii Skłodowskiej-Curie Państwowego Instytutu Badawczego, Narodowego Instytutu Kardiologii im. Stefana kard."
+      },
+      {
+        "id": 5267,
+        "score": 0.9218445,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      },
+      {
+        "id": 6238,
+        "score": 0.9212272,
+        "text": "Jeśli miało się bliższy kontakt z daną osobą, Urząd ds. Zdrowia bezpośrednio się z Tobą skontaktuje i skieruje Cię na kwarantannę, podczas której nadal będzie wypłacane Ci wynagrodzenie. Jeżeli ryzyko zarażenia zostało oficjalnie stwierdzone dla danego regionu przez władze, to nie musisz podróżować do tych regionów."
+      },
+      {
+        "id": 600,
+        "score": 0.9211539,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 3081,
+        "score": 0.91986895,
+        "text": "Szanowna Pani Marszałek! Wysoka Izbo! Panowie Ministrowie! Rok 2020, rok pandemii koronawirusa COVID-19, jest niezwykle trudny dla nas wszystkich."
+      }
+    ]
+  },
+  {
+    "query": "Ministerstwo Zdrowia",
+    "category": "name",
+    "k": 20,
+    "num_candidates": 100,
+    "time_ms": 4.969540983438492,
+    "num_results": 20,
+    "top_scores": [
+      0.92235947,
+      0.9218445,
+      0.9212272,
+      0.9211539,
+      0.91986895
+    ],
+    "top_ids": [
+      2606,
+      5267,
+      6238,
+      600,
+      3081
+    ],
+    "rows": [
+      {
+        "id": 2606,
+        "score": 0.92235947,
+        "text": "Stery zespołu obejmuje wiceminister Kraska\nprzewodniczący - Waldemar Kraska, sekretarz stanu w Ministerstwie Zdrowia; zastępca przewodniczącego - Dariusz Poznański, dyrektor Departamentu Zdrowia Publicznego w Ministerstwie Zdrowia; zastępca przewodniczącego - dr hab. Grzegorz Juszczyk, dyrektor Narodowego Instytutu Zdrowia Publicznego – Państwowego Zakładu Higieny\nsekretarz (przedstawiciel Departamentu Zdrowia Publicznego w Ministerstwie Zdrowia) i 10 członków: konsultant krajowy w dziedzinie zdrowia publicznego oraz przedstawiciele: Departamentu Oceny Inwestycji w Ministerstwie Zdrowia, Departamentu Innowacji w Ministerstwie Zdrowia, Biura Komunikacji w Ministerstwie Zdrowia, Narodowego Funduszu Zdrowia, Centrum e-Zdrowia, Narodowego Instytutu Zdrowia Publicznego – PZH – Państwowego Instytutu Badawczego, Narodowego Instytutu Onkologii im. Marii Skłodowskiej-Curie Państwowego Instytutu Badawczego, Narodowego Instytutu Kardiologii im. Stefana kard."
+      },
+      {
+        "id": 5267,
+        "score": 0.9218445,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      },
+      {
+        "id": 6238,
+        "score": 0.9212272,
+        "text": "Jeśli miało się bliższy kontakt z daną osobą, Urząd ds. Zdrowia bezpośrednio się z Tobą skontaktuje i skieruje Cię na kwarantannę, podczas której nadal będzie wypłacane Ci wynagrodzenie. Jeżeli ryzyko zarażenia zostało oficjalnie stwierdzone dla danego regionu przez władze, to nie musisz podróżować do tych regionów."
+      },
+      {
+        "id": 600,
+        "score": 0.9211539,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 3081,
+        "score": 0.91986895,
+        "text": "Szanowna Pani Marszałek! Wysoka Izbo! Panowie Ministrowie! Rok 2020, rok pandemii koronawirusa COVID-19, jest niezwykle trudny dla nas wszystkich."
+      }
+    ]
+  },
+  {
+    "query": "Ministerstwo Zdrowia",
+    "category": "name",
+    "k": 20,
+    "num_candidates": 400,
+    "time_ms": 5.035374982981011,
+    "num_results": 20,
+    "top_scores": [
+      0.92235947,
+      0.9218445,
+      0.9212272,
+      0.9211539,
+      0.91986895
+    ],
+    "top_ids": [
+      2606,
+      5267,
+      6238,
+      600,
+      3081
+    ],
+    "rows": [
+      {
+        "id": 2606,
+        "score": 0.92235947,
+        "text": "Stery zespołu obejmuje wiceminister Kraska\nprzewodniczący - Waldemar Kraska, sekretarz stanu w Ministerstwie Zdrowia; zastępca przewodniczącego - Dariusz Poznański, dyrektor Departamentu Zdrowia Publicznego w Ministerstwie Zdrowia; zastępca przewodniczącego - dr hab. Grzegorz Juszczyk, dyrektor Narodowego Instytutu Zdrowia Publicznego – Państwowego Zakładu Higieny\nsekretarz (przedstawiciel Departamentu Zdrowia Publicznego w Ministerstwie Zdrowia) i 10 członków: konsultant krajowy w dziedzinie zdrowia publicznego oraz przedstawiciele: Departamentu Oceny Inwestycji w Ministerstwie Zdrowia, Departamentu Innowacji w Ministerstwie Zdrowia, Biura Komunikacji w Ministerstwie Zdrowia, Narodowego Funduszu Zdrowia, Centrum e-Zdrowia, Narodowego Instytutu Zdrowia Publicznego – PZH – Państwowego Instytutu Badawczego, Narodowego Instytutu Onkologii im. Marii Skłodowskiej-Curie Państwowego Instytutu Badawczego, Narodowego Instytutu Kardiologii im. Stefana kard."
+      },
+      {
+        "id": 5267,
+        "score": 0.9218445,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      },
+      {
+        "id": 6238,
+        "score": 0.9212272,
+        "text": "Jeśli miało się bliższy kontakt z daną osobą, Urząd ds. Zdrowia bezpośrednio się z Tobą skontaktuje i skieruje Cię na kwarantannę, podczas której nadal będzie wypłacane Ci wynagrodzenie. Jeżeli ryzyko zarażenia zostało oficjalnie stwierdzone dla danego regionu przez władze, to nie musisz podróżować do tych regionów."
+      },
+      {
+        "id": 600,
+        "score": 0.9211539,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 3081,
+        "score": 0.91986895,
+        "text": "Szanowna Pani Marszałek! Wysoka Izbo! Panowie Ministrowie! Rok 2020, rok pandemii koronawirusa COVID-19, jest niezwykle trudny dla nas wszystkich."
+      }
+    ]
+  },
+  {
+    "query": "Ministerstwo Zdrowia",
+    "category": "name",
+    "k": 20,
+    "num_candidates": 1000,
+    "time_ms": 6.129582994617522,
+    "num_results": 20,
+    "top_scores": [
+      0.92235947,
+      0.9218445,
+      0.9212272,
+      0.9211539,
+      0.91986895
+    ],
+    "top_ids": [
+      2606,
+      5267,
+      6238,
+      600,
+      3081
+    ],
+    "rows": [
+      {
+        "id": 2606,
+        "score": 0.92235947,
+        "text": "Stery zespołu obejmuje wiceminister Kraska\nprzewodniczący - Waldemar Kraska, sekretarz stanu w Ministerstwie Zdrowia; zastępca przewodniczącego - Dariusz Poznański, dyrektor Departamentu Zdrowia Publicznego w Ministerstwie Zdrowia; zastępca przewodniczącego - dr hab. Grzegorz Juszczyk, dyrektor Narodowego Instytutu Zdrowia Publicznego – Państwowego Zakładu Higieny\nsekretarz (przedstawiciel Departamentu Zdrowia Publicznego w Ministerstwie Zdrowia) i 10 członków: konsultant krajowy w dziedzinie zdrowia publicznego oraz przedstawiciele: Departamentu Oceny Inwestycji w Ministerstwie Zdrowia, Departamentu Innowacji w Ministerstwie Zdrowia, Biura Komunikacji w Ministerstwie Zdrowia, Narodowego Funduszu Zdrowia, Centrum e-Zdrowia, Narodowego Instytutu Zdrowia Publicznego – PZH – Państwowego Instytutu Badawczego, Narodowego Instytutu Onkologii im. Marii Skłodowskiej-Curie Państwowego Instytutu Badawczego, Narodowego Instytutu Kardiologii im. Stefana kard."
+      },
+      {
+        "id": 5267,
+        "score": 0.9218445,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      },
+      {
+        "id": 6238,
+        "score": 0.9212272,
+        "text": "Jeśli miało się bliższy kontakt z daną osobą, Urząd ds. Zdrowia bezpośrednio się z Tobą skontaktuje i skieruje Cię na kwarantannę, podczas której nadal będzie wypłacane Ci wynagrodzenie. Jeżeli ryzyko zarażenia zostało oficjalnie stwierdzone dla danego regionu przez władze, to nie musisz podróżować do tych regionów."
+      },
+      {
+        "id": 600,
+        "score": 0.9211539,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 3081,
+        "score": 0.91986895,
+        "text": "Szanowna Pani Marszałek! Wysoka Izbo! Panowie Ministrowie! Rok 2020, rok pandemii koronawirusa COVID-19, jest niezwykle trudny dla nas wszystkich."
+      }
+    ]
+  },
+  {
+    "query": "TVP",
+    "category": "name",
+    "k": 10,
+    "num_candidates": 100,
+    "time_ms": 3.9795000047888607,
+    "num_results": 10,
+    "top_scores": [
+      0.9151406,
+      0.9120295,
+      0.91100407,
+      0.9106878,
+      0.91010106
+    ],
+    "top_ids": [
+      2843,
+      497,
+      2678,
+      1030,
+      4770
+    ],
+    "rows": [
+      {
+        "id": 2843,
+        "score": 0.9151406,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 497,
+        "score": 0.9120295,
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      },
+      {
+        "id": 2678,
+        "score": 0.91100407,
+        "text": "this page Share on FacebookShare on TwitterShare on Linkedin\nChambre de Commerce et d'Industrie France Pologne\nAl."
+      },
+      {
+        "id": 1030,
+        "score": 0.9106878,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 4770,
+        "score": 0.91010106,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      }
+    ]
+  },
+  {
+    "query": "TVP",
+    "category": "name",
+    "k": 10,
+    "num_candidates": 400,
+    "time_ms": 4.0474590205121785,
+    "num_results": 10,
+    "top_scores": [
+      0.9151406,
+      0.91302,
+      0.9120295,
+      0.91146255,
+      0.91100407
+    ],
+    "top_ids": [
+      2843,
+      2672,
+      497,
+      2357,
+      2678
+    ],
+    "rows": [
+      {
+        "id": 2843,
+        "score": 0.9151406,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 2672,
+        "score": 0.91302,
+        "text": "I jeszcze miedzy programami informacyjnymi wsadzili jakiegoś kopciucha Post autor: doktorfaustus1 » (pt) 22 gru 2006, 9:52\nRzeczywiście TVP2 powinna mieć pasma regionalne - np od 16 do 17 i coś od 8 do 9 rano."
+      },
+      {
+        "id": 497,
+        "score": 0.9120295,
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      },
+      {
+        "id": 2357,
+        "score": 0.91146255,
+        "text": "- TVP łże. Siedzicie tam jak szczury. To państwowa agencja rządowa. Nie rozmawiamy z nimi - mówiła Marta Lempart."
+      },
+      {
+        "id": 2678,
+        "score": 0.91100407,
+        "text": "this page Share on FacebookShare on TwitterShare on Linkedin\nChambre de Commerce et d'Industrie France Pologne\nAl."
+      }
+    ]
+  },
+  {
+    "query": "TVP",
+    "category": "name",
+    "k": 10,
+    "num_candidates": 1000,
+    "time_ms": 6.716333999065682,
+    "num_results": 10,
+    "top_scores": [
+      0.9151406,
+      0.91302,
+      0.9120295,
+      0.91146255,
+      0.91100407
+    ],
+    "top_ids": [
+      2843,
+      2672,
+      497,
+      2357,
+      2678
+    ],
+    "rows": [
+      {
+        "id": 2843,
+        "score": 0.9151406,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 2672,
+        "score": 0.91302,
+        "text": "I jeszcze miedzy programami informacyjnymi wsadzili jakiegoś kopciucha Post autor: doktorfaustus1 » (pt) 22 gru 2006, 9:52\nRzeczywiście TVP2 powinna mieć pasma regionalne - np od 16 do 17 i coś od 8 do 9 rano."
+      },
+      {
+        "id": 497,
+        "score": 0.9120295,
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      },
+      {
+        "id": 2357,
+        "score": 0.91146255,
+        "text": "- TVP łże. Siedzicie tam jak szczury. To państwowa agencja rządowa. Nie rozmawiamy z nimi - mówiła Marta Lempart."
+      },
+      {
+        "id": 2678,
+        "score": 0.91100407,
+        "text": "this page Share on FacebookShare on TwitterShare on Linkedin\nChambre de Commerce et d'Industrie France Pologne\nAl."
+      }
+    ]
+  },
+  {
+    "query": "TVP",
+    "category": "name",
+    "k": 20,
+    "num_candidates": 100,
+    "time_ms": 5.276624986436218,
+    "num_results": 20,
+    "top_scores": [
+      0.9151406,
+      0.9120295,
+      0.91100407,
+      0.9106878,
+      0.91010106
+    ],
+    "top_ids": [
+      2843,
+      497,
+      2678,
+      1030,
+      4770
+    ],
+    "rows": [
+      {
+        "id": 2843,
+        "score": 0.9151406,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 497,
+        "score": 0.9120295,
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      },
+      {
+        "id": 2678,
+        "score": 0.91100407,
+        "text": "this page Share on FacebookShare on TwitterShare on Linkedin\nChambre de Commerce et d'Industrie France Pologne\nAl."
+      },
+      {
+        "id": 1030,
+        "score": 0.9106878,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 4770,
+        "score": 0.91010106,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      }
+    ]
+  },
+  {
+    "query": "TVP",
+    "category": "name",
+    "k": 20,
+    "num_candidates": 400,
+    "time_ms": 5.454957979964092,
+    "num_results": 20,
+    "top_scores": [
+      0.9151406,
+      0.91302,
+      0.9120295,
+      0.91146255,
+      0.91100407
+    ],
+    "top_ids": [
+      2843,
+      2672,
+      497,
+      2357,
+      2678
+    ],
+    "rows": [
+      {
+        "id": 2843,
+        "score": 0.9151406,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 2672,
+        "score": 0.91302,
+        "text": "I jeszcze miedzy programami informacyjnymi wsadzili jakiegoś kopciucha Post autor: doktorfaustus1 » (pt) 22 gru 2006, 9:52\nRzeczywiście TVP2 powinna mieć pasma regionalne - np od 16 do 17 i coś od 8 do 9 rano."
+      },
+      {
+        "id": 497,
+        "score": 0.9120295,
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      },
+      {
+        "id": 2357,
+        "score": 0.91146255,
+        "text": "- TVP łże. Siedzicie tam jak szczury. To państwowa agencja rządowa. Nie rozmawiamy z nimi - mówiła Marta Lempart."
+      },
+      {
+        "id": 2678,
+        "score": 0.91100407,
+        "text": "this page Share on FacebookShare on TwitterShare on Linkedin\nChambre de Commerce et d'Industrie France Pologne\nAl."
+      }
+    ]
+  },
+  {
+    "query": "TVP",
+    "category": "name",
+    "k": 20,
+    "num_candidates": 1000,
+    "time_ms": 6.214042019564658,
+    "num_results": 20,
+    "top_scores": [
+      0.9151406,
+      0.91302,
+      0.9120295,
+      0.91146255,
+      0.91100407
+    ],
+    "top_ids": [
+      2843,
+      2672,
+      497,
+      2357,
+      2678
+    ],
+    "rows": [
+      {
+        "id": 2843,
+        "score": 0.9151406,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 2672,
+        "score": 0.91302,
+        "text": "I jeszcze miedzy programami informacyjnymi wsadzili jakiegoś kopciucha Post autor: doktorfaustus1 » (pt) 22 gru 2006, 9:52\nRzeczywiście TVP2 powinna mieć pasma regionalne - np od 16 do 17 i coś od 8 do 9 rano."
+      },
+      {
+        "id": 497,
+        "score": 0.9120295,
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      },
+      {
+        "id": 2357,
+        "score": 0.91146255,
+        "text": "- TVP łże. Siedzicie tam jak szczury. To państwowa agencja rządowa. Nie rozmawiamy z nimi - mówiła Marta Lempart."
+      },
+      {
+        "id": 2678,
+        "score": 0.91100407,
+        "text": "this page Share on FacebookShare on TwitterShare on Linkedin\nChambre de Commerce et d'Industrie France Pologne\nAl."
+      }
+    ]
+  },
+  {
+    "query": "Kraków",
+    "category": "name",
+    "k": 10,
+    "num_candidates": 100,
+    "time_ms": 4.005249997135252,
+    "num_results": 10,
+    "top_scores": [
+      0.9268081,
+      0.9246758,
+      0.9227259,
+      0.92130196,
+      0.9205147
+    ],
+    "top_ids": [
+      4770,
+      419,
+      3644,
+      174,
+      5236
+    ],
+    "rows": [
+      {
+        "id": 4770,
+        "score": 0.9268081,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 419,
+        "score": 0.9246758,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 3644,
+        "score": 0.9227259,
+        "text": "Niezależn\nDodane: 09-03-2020 14:11 Czy jest nowe prawo jak zobaczyć taniec w Krakowie?"
+      },
+      {
+        "id": 174,
+        "score": 0.92130196,
+        "text": "Naprawdę, ale wierzę - studiowałam w Krakowie tyle lat i w ani jednym tym miejscu nie byłam, dopiero teraz odkrywam kawałek po kawałku. To z moją córką na spacerze miałabyś jak w raju. Ona każde piórko wypatrzy, podniesie i zabierze do domu."
+      },
+      {
+        "id": 5236,
+        "score": 0.9205147,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      }
+    ]
+  },
+  {
+    "query": "Kraków",
+    "category": "name",
+    "k": 10,
+    "num_candidates": 400,
+    "time_ms": 4.234459018334746,
+    "num_results": 10,
+    "top_scores": [
+      0.9268081,
+      0.9246758,
+      0.9227259,
+      0.92130196,
+      0.9205147
+    ],
+    "top_ids": [
+      4770,
+      419,
+      3644,
+      174,
+      5236
+    ],
+    "rows": [
+      {
+        "id": 4770,
+        "score": 0.9268081,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 419,
+        "score": 0.9246758,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 3644,
+        "score": 0.9227259,
+        "text": "Niezależn\nDodane: 09-03-2020 14:11 Czy jest nowe prawo jak zobaczyć taniec w Krakowie?"
+      },
+      {
+        "id": 174,
+        "score": 0.92130196,
+        "text": "Naprawdę, ale wierzę - studiowałam w Krakowie tyle lat i w ani jednym tym miejscu nie byłam, dopiero teraz odkrywam kawałek po kawałku. To z moją córką na spacerze miałabyś jak w raju. Ona każde piórko wypatrzy, podniesie i zabierze do domu."
+      },
+      {
+        "id": 5236,
+        "score": 0.9205147,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      }
+    ]
+  },
+  {
+    "query": "Kraków",
+    "category": "name",
+    "k": 10,
+    "num_candidates": 1000,
+    "time_ms": 5.253875016933307,
+    "num_results": 10,
+    "top_scores": [
+      0.9268081,
+      0.9246758,
+      0.9227259,
+      0.92130196,
+      0.9205147
+    ],
+    "top_ids": [
+      4770,
+      419,
+      3644,
+      174,
+      5236
+    ],
+    "rows": [
+      {
+        "id": 4770,
+        "score": 0.9268081,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 419,
+        "score": 0.9246758,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 3644,
+        "score": 0.9227259,
+        "text": "Niezależn\nDodane: 09-03-2020 14:11 Czy jest nowe prawo jak zobaczyć taniec w Krakowie?"
+      },
+      {
+        "id": 174,
+        "score": 0.92130196,
+        "text": "Naprawdę, ale wierzę - studiowałam w Krakowie tyle lat i w ani jednym tym miejscu nie byłam, dopiero teraz odkrywam kawałek po kawałku. To z moją córką na spacerze miałabyś jak w raju. Ona każde piórko wypatrzy, podniesie i zabierze do domu."
+      },
+      {
+        "id": 5236,
+        "score": 0.9205147,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      }
+    ]
+  },
+  {
+    "query": "Kraków",
+    "category": "name",
+    "k": 20,
+    "num_candidates": 100,
+    "time_ms": 4.378458019345999,
+    "num_results": 20,
+    "top_scores": [
+      0.9268081,
+      0.9246758,
+      0.9227259,
+      0.92130196,
+      0.9205147
+    ],
+    "top_ids": [
+      4770,
+      419,
+      3644,
+      174,
+      5236
+    ],
+    "rows": [
+      {
+        "id": 4770,
+        "score": 0.9268081,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 419,
+        "score": 0.9246758,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 3644,
+        "score": 0.9227259,
+        "text": "Niezależn\nDodane: 09-03-2020 14:11 Czy jest nowe prawo jak zobaczyć taniec w Krakowie?"
+      },
+      {
+        "id": 174,
+        "score": 0.92130196,
+        "text": "Naprawdę, ale wierzę - studiowałam w Krakowie tyle lat i w ani jednym tym miejscu nie byłam, dopiero teraz odkrywam kawałek po kawałku. To z moją córką na spacerze miałabyś jak w raju. Ona każde piórko wypatrzy, podniesie i zabierze do domu."
+      },
+      {
+        "id": 5236,
+        "score": 0.9205147,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      }
+    ]
+  },
+  {
+    "query": "Kraków",
+    "category": "name",
+    "k": 20,
+    "num_candidates": 400,
+    "time_ms": 5.1770840073004365,
+    "num_results": 20,
+    "top_scores": [
+      0.9268081,
+      0.9246758,
+      0.9227259,
+      0.92130196,
+      0.9205147
+    ],
+    "top_ids": [
+      4770,
+      419,
+      3644,
+      174,
+      5236
+    ],
+    "rows": [
+      {
+        "id": 4770,
+        "score": 0.9268081,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 419,
+        "score": 0.9246758,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 3644,
+        "score": 0.9227259,
+        "text": "Niezależn\nDodane: 09-03-2020 14:11 Czy jest nowe prawo jak zobaczyć taniec w Krakowie?"
+      },
+      {
+        "id": 174,
+        "score": 0.92130196,
+        "text": "Naprawdę, ale wierzę - studiowałam w Krakowie tyle lat i w ani jednym tym miejscu nie byłam, dopiero teraz odkrywam kawałek po kawałku. To z moją córką na spacerze miałabyś jak w raju. Ona każde piórko wypatrzy, podniesie i zabierze do domu."
+      },
+      {
+        "id": 5236,
+        "score": 0.9205147,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      }
+    ]
+  },
+  {
+    "query": "Kraków",
+    "category": "name",
+    "k": 20,
+    "num_candidates": 1000,
+    "time_ms": 4.986584011930972,
+    "num_results": 20,
+    "top_scores": [
+      0.9268081,
+      0.9246758,
+      0.9227259,
+      0.92130196,
+      0.9205147
+    ],
+    "top_ids": [
+      4770,
+      419,
+      3644,
+      174,
+      5236
+    ],
+    "rows": [
+      {
+        "id": 4770,
+        "score": 0.9268081,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 419,
+        "score": 0.9246758,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 3644,
+        "score": 0.9227259,
+        "text": "Niezależn\nDodane: 09-03-2020 14:11 Czy jest nowe prawo jak zobaczyć taniec w Krakowie?"
+      },
+      {
+        "id": 174,
+        "score": 0.92130196,
+        "text": "Naprawdę, ale wierzę - studiowałam w Krakowie tyle lat i w ani jednym tym miejscu nie byłam, dopiero teraz odkrywam kawałek po kawałku. To z moją córką na spacerze miałabyś jak w raju. Ona każde piórko wypatrzy, podniesie i zabierze do domu."
+      },
+      {
+        "id": 5236,
+        "score": 0.9205147,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      }
+    ]
+  },
+  {
+    "query": "Jakie dyscypliny sportowe są popularne w Polsce?",
+    "category": "general",
+    "k": 10,
+    "num_candidates": 100,
+    "time_ms": 4.45037501049228,
+    "num_results": 10,
+    "top_scores": [
+      0.920926,
+      0.92003393,
+      0.91886127,
+      0.9164815,
+      0.914626
+    ],
+    "top_ids": [
+      355,
+      4590,
+      3014,
+      6126,
+      1080
+    ],
+    "rows": [
+      {
+        "id": 355,
+        "score": 0.920926,
+        "text": "Uprawiając go trenujemy największe partie mięśni, kondycję i wydolność. Czy sprzęt do footballu jest bardzo ważny w ciągu nauki? Sport to bezsprzecznie jedna z dziedzin naszego codziennego życia, która ma wybitnie duży wpływ na nasze funkcjonowanie. Jak się również okazuje to właśnie sport potrafi niezmiernie dobrze wpłynąć na nasze zdrowie oraz samopoczucie oraz raz za razem również na relacje interpersonalne. Upalnym latem każdy z nas poszukuje ochłody."
+      },
+      {
+        "id": 4590,
+        "score": 0.92003393,
+        "text": "Informujemy o przedsięwzięciach kulturalnych i sportowych. Transmitujemy mecze piłkarskie i inne ważne wydarzenia sportowe. Muzyka, którą gramy, to łagodne brzmienie rockowo-popowe, z dodatkiem chilloutu. Prezentujemy też dużo muzyki polskiej, a w programach autorskich różnorodne brzmienia - od metalu przez muzykę alternatywną, rockową, jazzową po muzykę klasyczną"
+      },
+      {
+        "id": 3014,
+        "score": 0.91886127,
+        "text": "Zima to piękny czas, kiedy możemy cieszyć się śniegiem oraz uprawiać wiele sportów na górskich stokach. Dyscyplin jest naprawdę dużo, a każda z nich daje niezapomniane wrażenia i przeżycia. Narciarstwo, w tym zjazdy, bieganie, snowboard, a nawet, czemu nie saneczkarstwo mogą sprawić radość i być naszą pasją czy odskocznią od codziennych zajęć."
+      },
+      {
+        "id": 6126,
+        "score": 0.9164815,
+        "text": "Turniej miał na celu popularyzację siatkówki zunifikowanej jako dyscypliny sportu dla osób z niepełnosprawnością intelektualną. Podsumowanie efektów szkoleniowych uzyskanych w czasie treningów, a także stworzenie możliwości rywalizacji i sprawdzenie przyswojonych umiejętności. Mecze były bardzo zacięte i nie brakowało sportowych emocji."
+      },
+      {
+        "id": 1080,
+        "score": 0.914626,
+        "text": "by Zuza Wałach-Biśta in trener, zawodnik 0 komentarzy tags: kontuzja, psychologia sportu, trener, trening mentalny, zawodnik.‚Sport to zdrowie’ jak mówi stare polskie porzekadło. Czy ale aby na pewno? Dane wskazują, że liczba urazów zwłaszcza w sporcie wyczynowym, niepokojąco rośnie (Blecharz, 2008). Z oszacowań Williams i Anderson (2007) wynika, że w samych tylko Stanach Zjednoczonych, co roku ponad 25 milionów ludzi doznaje kontuzji w wyniku aktywności sportowej. Powszechność urazów w środowisku sportowym, sprawiła, że sport coraz częściej bywa wręcz określany jako „wylęgarnia” urazów fizycznych (Schneider i in., 2006)."
+      }
+    ]
+  },
+  {
+    "query": "Jakie dyscypliny sportowe są popularne w Polsce?",
+    "category": "general",
+    "k": 10,
+    "num_candidates": 400,
+    "time_ms": 4.301541979657486,
+    "num_results": 10,
+    "top_scores": [
+      0.920926,
+      0.92003393,
+      0.91886127,
+      0.9164815,
+      0.914626
+    ],
+    "top_ids": [
+      355,
+      4590,
+      3014,
+      6126,
+      1080
+    ],
+    "rows": [
+      {
+        "id": 355,
+        "score": 0.920926,
+        "text": "Uprawiając go trenujemy największe partie mięśni, kondycję i wydolność. Czy sprzęt do footballu jest bardzo ważny w ciągu nauki? Sport to bezsprzecznie jedna z dziedzin naszego codziennego życia, która ma wybitnie duży wpływ na nasze funkcjonowanie. Jak się również okazuje to właśnie sport potrafi niezmiernie dobrze wpłynąć na nasze zdrowie oraz samopoczucie oraz raz za razem również na relacje interpersonalne. Upalnym latem każdy z nas poszukuje ochłody."
+      },
+      {
+        "id": 4590,
+        "score": 0.92003393,
+        "text": "Informujemy o przedsięwzięciach kulturalnych i sportowych. Transmitujemy mecze piłkarskie i inne ważne wydarzenia sportowe. Muzyka, którą gramy, to łagodne brzmienie rockowo-popowe, z dodatkiem chilloutu. Prezentujemy też dużo muzyki polskiej, a w programach autorskich różnorodne brzmienia - od metalu przez muzykę alternatywną, rockową, jazzową po muzykę klasyczną"
+      },
+      {
+        "id": 3014,
+        "score": 0.91886127,
+        "text": "Zima to piękny czas, kiedy możemy cieszyć się śniegiem oraz uprawiać wiele sportów na górskich stokach. Dyscyplin jest naprawdę dużo, a każda z nich daje niezapomniane wrażenia i przeżycia. Narciarstwo, w tym zjazdy, bieganie, snowboard, a nawet, czemu nie saneczkarstwo mogą sprawić radość i być naszą pasją czy odskocznią od codziennych zajęć."
+      },
+      {
+        "id": 6126,
+        "score": 0.9164815,
+        "text": "Turniej miał na celu popularyzację siatkówki zunifikowanej jako dyscypliny sportu dla osób z niepełnosprawnością intelektualną. Podsumowanie efektów szkoleniowych uzyskanych w czasie treningów, a także stworzenie możliwości rywalizacji i sprawdzenie przyswojonych umiejętności. Mecze były bardzo zacięte i nie brakowało sportowych emocji."
+      },
+      {
+        "id": 1080,
+        "score": 0.914626,
+        "text": "by Zuza Wałach-Biśta in trener, zawodnik 0 komentarzy tags: kontuzja, psychologia sportu, trener, trening mentalny, zawodnik.‚Sport to zdrowie’ jak mówi stare polskie porzekadło. Czy ale aby na pewno? Dane wskazują, że liczba urazów zwłaszcza w sporcie wyczynowym, niepokojąco rośnie (Blecharz, 2008). Z oszacowań Williams i Anderson (2007) wynika, że w samych tylko Stanach Zjednoczonych, co roku ponad 25 milionów ludzi doznaje kontuzji w wyniku aktywności sportowej. Powszechność urazów w środowisku sportowym, sprawiła, że sport coraz częściej bywa wręcz określany jako „wylęgarnia” urazów fizycznych (Schneider i in., 2006)."
+      }
+    ]
+  },
+  {
+    "query": "Jakie dyscypliny sportowe są popularne w Polsce?",
+    "category": "general",
+    "k": 10,
+    "num_candidates": 1000,
+    "time_ms": 5.005458020605147,
+    "num_results": 10,
+    "top_scores": [
+      0.920926,
+      0.92003393,
+      0.91886127,
+      0.9164815,
+      0.914626
+    ],
+    "top_ids": [
+      355,
+      4590,
+      3014,
+      6126,
+      1080
+    ],
+    "rows": [
+      {
+        "id": 355,
+        "score": 0.920926,
+        "text": "Uprawiając go trenujemy największe partie mięśni, kondycję i wydolność. Czy sprzęt do footballu jest bardzo ważny w ciągu nauki? Sport to bezsprzecznie jedna z dziedzin naszego codziennego życia, która ma wybitnie duży wpływ na nasze funkcjonowanie. Jak się również okazuje to właśnie sport potrafi niezmiernie dobrze wpłynąć na nasze zdrowie oraz samopoczucie oraz raz za razem również na relacje interpersonalne. Upalnym latem każdy z nas poszukuje ochłody."
+      },
+      {
+        "id": 4590,
+        "score": 0.92003393,
+        "text": "Informujemy o przedsięwzięciach kulturalnych i sportowych. Transmitujemy mecze piłkarskie i inne ważne wydarzenia sportowe. Muzyka, którą gramy, to łagodne brzmienie rockowo-popowe, z dodatkiem chilloutu. Prezentujemy też dużo muzyki polskiej, a w programach autorskich różnorodne brzmienia - od metalu przez muzykę alternatywną, rockową, jazzową po muzykę klasyczną"
+      },
+      {
+        "id": 3014,
+        "score": 0.91886127,
+        "text": "Zima to piękny czas, kiedy możemy cieszyć się śniegiem oraz uprawiać wiele sportów na górskich stokach. Dyscyplin jest naprawdę dużo, a każda z nich daje niezapomniane wrażenia i przeżycia. Narciarstwo, w tym zjazdy, bieganie, snowboard, a nawet, czemu nie saneczkarstwo mogą sprawić radość i być naszą pasją czy odskocznią od codziennych zajęć."
+      },
+      {
+        "id": 6126,
+        "score": 0.9164815,
+        "text": "Turniej miał na celu popularyzację siatkówki zunifikowanej jako dyscypliny sportu dla osób z niepełnosprawnością intelektualną. Podsumowanie efektów szkoleniowych uzyskanych w czasie treningów, a także stworzenie możliwości rywalizacji i sprawdzenie przyswojonych umiejętności. Mecze były bardzo zacięte i nie brakowało sportowych emocji."
+      },
+      {
+        "id": 1080,
+        "score": 0.914626,
+        "text": "by Zuza Wałach-Biśta in trener, zawodnik 0 komentarzy tags: kontuzja, psychologia sportu, trener, trening mentalny, zawodnik.‚Sport to zdrowie’ jak mówi stare polskie porzekadło. Czy ale aby na pewno? Dane wskazują, że liczba urazów zwłaszcza w sporcie wyczynowym, niepokojąco rośnie (Blecharz, 2008). Z oszacowań Williams i Anderson (2007) wynika, że w samych tylko Stanach Zjednoczonych, co roku ponad 25 milionów ludzi doznaje kontuzji w wyniku aktywności sportowej. Powszechność urazów w środowisku sportowym, sprawiła, że sport coraz częściej bywa wręcz określany jako „wylęgarnia” urazów fizycznych (Schneider i in., 2006)."
+      }
+    ]
+  },
+  {
+    "query": "Jakie dyscypliny sportowe są popularne w Polsce?",
+    "category": "general",
+    "k": 20,
+    "num_candidates": 100,
+    "time_ms": 4.425708000781015,
+    "num_results": 20,
+    "top_scores": [
+      0.920926,
+      0.92003393,
+      0.91886127,
+      0.9164815,
+      0.914626
+    ],
+    "top_ids": [
+      355,
+      4590,
+      3014,
+      6126,
+      1080
+    ],
+    "rows": [
+      {
+        "id": 355,
+        "score": 0.920926,
+        "text": "Uprawiając go trenujemy największe partie mięśni, kondycję i wydolność. Czy sprzęt do footballu jest bardzo ważny w ciągu nauki? Sport to bezsprzecznie jedna z dziedzin naszego codziennego życia, która ma wybitnie duży wpływ na nasze funkcjonowanie. Jak się również okazuje to właśnie sport potrafi niezmiernie dobrze wpłynąć na nasze zdrowie oraz samopoczucie oraz raz za razem również na relacje interpersonalne. Upalnym latem każdy z nas poszukuje ochłody."
+      },
+      {
+        "id": 4590,
+        "score": 0.92003393,
+        "text": "Informujemy o przedsięwzięciach kulturalnych i sportowych. Transmitujemy mecze piłkarskie i inne ważne wydarzenia sportowe. Muzyka, którą gramy, to łagodne brzmienie rockowo-popowe, z dodatkiem chilloutu. Prezentujemy też dużo muzyki polskiej, a w programach autorskich różnorodne brzmienia - od metalu przez muzykę alternatywną, rockową, jazzową po muzykę klasyczną"
+      },
+      {
+        "id": 3014,
+        "score": 0.91886127,
+        "text": "Zima to piękny czas, kiedy możemy cieszyć się śniegiem oraz uprawiać wiele sportów na górskich stokach. Dyscyplin jest naprawdę dużo, a każda z nich daje niezapomniane wrażenia i przeżycia. Narciarstwo, w tym zjazdy, bieganie, snowboard, a nawet, czemu nie saneczkarstwo mogą sprawić radość i być naszą pasją czy odskocznią od codziennych zajęć."
+      },
+      {
+        "id": 6126,
+        "score": 0.9164815,
+        "text": "Turniej miał na celu popularyzację siatkówki zunifikowanej jako dyscypliny sportu dla osób z niepełnosprawnością intelektualną. Podsumowanie efektów szkoleniowych uzyskanych w czasie treningów, a także stworzenie możliwości rywalizacji i sprawdzenie przyswojonych umiejętności. Mecze były bardzo zacięte i nie brakowało sportowych emocji."
+      },
+      {
+        "id": 1080,
+        "score": 0.914626,
+        "text": "by Zuza Wałach-Biśta in trener, zawodnik 0 komentarzy tags: kontuzja, psychologia sportu, trener, trening mentalny, zawodnik.‚Sport to zdrowie’ jak mówi stare polskie porzekadło. Czy ale aby na pewno? Dane wskazują, że liczba urazów zwłaszcza w sporcie wyczynowym, niepokojąco rośnie (Blecharz, 2008). Z oszacowań Williams i Anderson (2007) wynika, że w samych tylko Stanach Zjednoczonych, co roku ponad 25 milionów ludzi doznaje kontuzji w wyniku aktywności sportowej. Powszechność urazów w środowisku sportowym, sprawiła, że sport coraz częściej bywa wręcz określany jako „wylęgarnia” urazów fizycznych (Schneider i in., 2006)."
+      }
+    ]
+  },
+  {
+    "query": "Jakie dyscypliny sportowe są popularne w Polsce?",
+    "category": "general",
+    "k": 20,
+    "num_candidates": 400,
+    "time_ms": 4.0065409848466516,
+    "num_results": 20,
+    "top_scores": [
+      0.920926,
+      0.92003393,
+      0.91886127,
+      0.9164815,
+      0.914626
+    ],
+    "top_ids": [
+      355,
+      4590,
+      3014,
+      6126,
+      1080
+    ],
+    "rows": [
+      {
+        "id": 355,
+        "score": 0.920926,
+        "text": "Uprawiając go trenujemy największe partie mięśni, kondycję i wydolność. Czy sprzęt do footballu jest bardzo ważny w ciągu nauki? Sport to bezsprzecznie jedna z dziedzin naszego codziennego życia, która ma wybitnie duży wpływ na nasze funkcjonowanie. Jak się również okazuje to właśnie sport potrafi niezmiernie dobrze wpłynąć na nasze zdrowie oraz samopoczucie oraz raz za razem również na relacje interpersonalne. Upalnym latem każdy z nas poszukuje ochłody."
+      },
+      {
+        "id": 4590,
+        "score": 0.92003393,
+        "text": "Informujemy o przedsięwzięciach kulturalnych i sportowych. Transmitujemy mecze piłkarskie i inne ważne wydarzenia sportowe. Muzyka, którą gramy, to łagodne brzmienie rockowo-popowe, z dodatkiem chilloutu. Prezentujemy też dużo muzyki polskiej, a w programach autorskich różnorodne brzmienia - od metalu przez muzykę alternatywną, rockową, jazzową po muzykę klasyczną"
+      },
+      {
+        "id": 3014,
+        "score": 0.91886127,
+        "text": "Zima to piękny czas, kiedy możemy cieszyć się śniegiem oraz uprawiać wiele sportów na górskich stokach. Dyscyplin jest naprawdę dużo, a każda z nich daje niezapomniane wrażenia i przeżycia. Narciarstwo, w tym zjazdy, bieganie, snowboard, a nawet, czemu nie saneczkarstwo mogą sprawić radość i być naszą pasją czy odskocznią od codziennych zajęć."
+      },
+      {
+        "id": 6126,
+        "score": 0.9164815,
+        "text": "Turniej miał na celu popularyzację siatkówki zunifikowanej jako dyscypliny sportu dla osób z niepełnosprawnością intelektualną. Podsumowanie efektów szkoleniowych uzyskanych w czasie treningów, a także stworzenie możliwości rywalizacji i sprawdzenie przyswojonych umiejętności. Mecze były bardzo zacięte i nie brakowało sportowych emocji."
+      },
+      {
+        "id": 1080,
+        "score": 0.914626,
+        "text": "by Zuza Wałach-Biśta in trener, zawodnik 0 komentarzy tags: kontuzja, psychologia sportu, trener, trening mentalny, zawodnik.‚Sport to zdrowie’ jak mówi stare polskie porzekadło. Czy ale aby na pewno? Dane wskazują, że liczba urazów zwłaszcza w sporcie wyczynowym, niepokojąco rośnie (Blecharz, 2008). Z oszacowań Williams i Anderson (2007) wynika, że w samych tylko Stanach Zjednoczonych, co roku ponad 25 milionów ludzi doznaje kontuzji w wyniku aktywności sportowej. Powszechność urazów w środowisku sportowym, sprawiła, że sport coraz częściej bywa wręcz określany jako „wylęgarnia” urazów fizycznych (Schneider i in., 2006)."
+      }
+    ]
+  },
+  {
+    "query": "Jakie dyscypliny sportowe są popularne w Polsce?",
+    "category": "general",
+    "k": 20,
+    "num_candidates": 1000,
+    "time_ms": 6.364000000758097,
+    "num_results": 20,
+    "top_scores": [
+      0.920926,
+      0.92003393,
+      0.91886127,
+      0.9164815,
+      0.914626
+    ],
+    "top_ids": [
+      355,
+      4590,
+      3014,
+      6126,
+      1080
+    ],
+    "rows": [
+      {
+        "id": 355,
+        "score": 0.920926,
+        "text": "Uprawiając go trenujemy największe partie mięśni, kondycję i wydolność. Czy sprzęt do footballu jest bardzo ważny w ciągu nauki? Sport to bezsprzecznie jedna z dziedzin naszego codziennego życia, która ma wybitnie duży wpływ na nasze funkcjonowanie. Jak się również okazuje to właśnie sport potrafi niezmiernie dobrze wpłynąć na nasze zdrowie oraz samopoczucie oraz raz za razem również na relacje interpersonalne. Upalnym latem każdy z nas poszukuje ochłody."
+      },
+      {
+        "id": 4590,
+        "score": 0.92003393,
+        "text": "Informujemy o przedsięwzięciach kulturalnych i sportowych. Transmitujemy mecze piłkarskie i inne ważne wydarzenia sportowe. Muzyka, którą gramy, to łagodne brzmienie rockowo-popowe, z dodatkiem chilloutu. Prezentujemy też dużo muzyki polskiej, a w programach autorskich różnorodne brzmienia - od metalu przez muzykę alternatywną, rockową, jazzową po muzykę klasyczną"
+      },
+      {
+        "id": 3014,
+        "score": 0.91886127,
+        "text": "Zima to piękny czas, kiedy możemy cieszyć się śniegiem oraz uprawiać wiele sportów na górskich stokach. Dyscyplin jest naprawdę dużo, a każda z nich daje niezapomniane wrażenia i przeżycia. Narciarstwo, w tym zjazdy, bieganie, snowboard, a nawet, czemu nie saneczkarstwo mogą sprawić radość i być naszą pasją czy odskocznią od codziennych zajęć."
+      },
+      {
+        "id": 6126,
+        "score": 0.9164815,
+        "text": "Turniej miał na celu popularyzację siatkówki zunifikowanej jako dyscypliny sportu dla osób z niepełnosprawnością intelektualną. Podsumowanie efektów szkoleniowych uzyskanych w czasie treningów, a także stworzenie możliwości rywalizacji i sprawdzenie przyswojonych umiejętności. Mecze były bardzo zacięte i nie brakowało sportowych emocji."
+      },
+      {
+        "id": 1080,
+        "score": 0.914626,
+        "text": "by Zuza Wałach-Biśta in trener, zawodnik 0 komentarzy tags: kontuzja, psychologia sportu, trener, trening mentalny, zawodnik.‚Sport to zdrowie’ jak mówi stare polskie porzekadło. Czy ale aby na pewno? Dane wskazują, że liczba urazów zwłaszcza w sporcie wyczynowym, niepokojąco rośnie (Blecharz, 2008). Z oszacowań Williams i Anderson (2007) wynika, że w samych tylko Stanach Zjednoczonych, co roku ponad 25 milionów ludzi doznaje kontuzji w wyniku aktywności sportowej. Powszechność urazów w środowisku sportowym, sprawiła, że sport coraz częściej bywa wręcz określany jako „wylęgarnia” urazów fizycznych (Schneider i in., 2006)."
+      }
+    ]
+  },
+  {
+    "query": "Co się działo podczas drugiej wojny światowej?",
+    "category": "general",
+    "k": 10,
+    "num_candidates": 100,
+    "time_ms": 4.397874989081174,
+    "num_results": 10,
+    "top_scores": [
+      0.9103936,
+      0.90925646,
+      0.9083761,
+      0.9067929,
+      0.9067097
+    ],
+    "top_ids": [
+      2276,
+      167,
+      6070,
+      330,
+      3971
+    ],
+    "rows": [
+      {
+        "id": 2276,
+        "score": 0.9103936,
+        "text": "Poniosła ona duże straty w ludziach i utraciła większość czołgów. Dla pozostałych brakowało paliwa i amunicji."
+      },
+      {
+        "id": 167,
+        "score": 0.90925646,
+        "text": "Musiałam jednak zmienić obywatelstwo, kiedy do władzy doszedł Hitler. Ameryka przyjęła mnie na swoje łono, gdy nie miałam już ojczyzny, która zasługiwałaby na to miano\" – powiedziała później. Do jej najsłynniejszych kreacji, oprócz tych w \"Błękitnym aniele\" i \"Maroku\" należą role w filmach: \"Szanghaj Ekspres\" (1932), \"Świadek oskarżenia\" (1957), \"Wyrok w Norymberdze\" (1961). Podczas II wojny światowej Dietrich starała się wspierać żołnierzy amerykańskich, występując dla nich."
+      },
+      {
+        "id": 6070,
+        "score": 0.9083761,
+        "text": "W ubiegłą środę obchodziliśmy kolejną rocznicę wybuchu światowego konfliktu zbrojnego. 1 września osiemdziesiąt dwa lata temu syreny po raz pierwszy w tej wojnie ostrzegły mieszkańców Wadowic przed bombardowaniem. W poniedziałek, 4 września do miasta dotarły pierwsze oddziały niemieckie. Rozpoczynała się długa, ponad pięcioletnia okupacja. Przedstawiamy dzisiaj wrześniowe wydarzenia oczami naocznego ich świadka – ucznia pierwszej klasy gimnazjum Roberta Brody."
+      },
+      {
+        "id": 330,
+        "score": 0.9067929,
+        "text": "Naprawdę, zaangażowani w tą wojnę byli wszyscy. Za miesiąc mamy 80. rocznicę 17 września 1939 r. Czy Sowieci i sam Stalin rzeczywiście chcieli się zemścić na Polakach za klęskę 1920 r.?"
+      },
+      {
+        "id": 3971,
+        "score": 0.9067097,
+        "text": "We wrześniu 1939 w budynku mieścił się urząd kontroli korespondencji frontowej, a od 8 września stacjonowało w nim wojsko. Obiekt został lekko uszkodzony w wyniku ostrzału artyleryjskiego. Po odremontowaniu wznowiono zajęcia lekcyjne, które z przerwami wynikającymi z warunków wojennych prowadzono do 1942 roku."
+      }
+    ]
+  },
+  {
+    "query": "Co się działo podczas drugiej wojny światowej?",
+    "category": "general",
+    "k": 10,
+    "num_candidates": 400,
+    "time_ms": 4.340374987805262,
+    "num_results": 10,
+    "top_scores": [
+      0.9103936,
+      0.90925646,
+      0.9083761,
+      0.9067929,
+      0.9067097
+    ],
+    "top_ids": [
+      2276,
+      167,
+      6070,
+      330,
+      3971
+    ],
+    "rows": [
+      {
+        "id": 2276,
+        "score": 0.9103936,
+        "text": "Poniosła ona duże straty w ludziach i utraciła większość czołgów. Dla pozostałych brakowało paliwa i amunicji."
+      },
+      {
+        "id": 167,
+        "score": 0.90925646,
+        "text": "Musiałam jednak zmienić obywatelstwo, kiedy do władzy doszedł Hitler. Ameryka przyjęła mnie na swoje łono, gdy nie miałam już ojczyzny, która zasługiwałaby na to miano\" – powiedziała później. Do jej najsłynniejszych kreacji, oprócz tych w \"Błękitnym aniele\" i \"Maroku\" należą role w filmach: \"Szanghaj Ekspres\" (1932), \"Świadek oskarżenia\" (1957), \"Wyrok w Norymberdze\" (1961). Podczas II wojny światowej Dietrich starała się wspierać żołnierzy amerykańskich, występując dla nich."
+      },
+      {
+        "id": 6070,
+        "score": 0.9083761,
+        "text": "W ubiegłą środę obchodziliśmy kolejną rocznicę wybuchu światowego konfliktu zbrojnego. 1 września osiemdziesiąt dwa lata temu syreny po raz pierwszy w tej wojnie ostrzegły mieszkańców Wadowic przed bombardowaniem. W poniedziałek, 4 września do miasta dotarły pierwsze oddziały niemieckie. Rozpoczynała się długa, ponad pięcioletnia okupacja. Przedstawiamy dzisiaj wrześniowe wydarzenia oczami naocznego ich świadka – ucznia pierwszej klasy gimnazjum Roberta Brody."
+      },
+      {
+        "id": 330,
+        "score": 0.9067929,
+        "text": "Naprawdę, zaangażowani w tą wojnę byli wszyscy. Za miesiąc mamy 80. rocznicę 17 września 1939 r. Czy Sowieci i sam Stalin rzeczywiście chcieli się zemścić na Polakach za klęskę 1920 r.?"
+      },
+      {
+        "id": 3971,
+        "score": 0.9067097,
+        "text": "We wrześniu 1939 w budynku mieścił się urząd kontroli korespondencji frontowej, a od 8 września stacjonowało w nim wojsko. Obiekt został lekko uszkodzony w wyniku ostrzału artyleryjskiego. Po odremontowaniu wznowiono zajęcia lekcyjne, które z przerwami wynikającymi z warunków wojennych prowadzono do 1942 roku."
+      }
+    ]
+  },
+  {
+    "query": "Co się działo podczas drugiej wojny światowej?",
+    "category": "general",
+    "k": 10,
+    "num_candidates": 1000,
+    "time_ms": 4.672334005590528,
+    "num_results": 10,
+    "top_scores": [
+      0.9103936,
+      0.90925646,
+      0.9083761,
+      0.9067929,
+      0.9067097
+    ],
+    "top_ids": [
+      2276,
+      167,
+      6070,
+      330,
+      3971
+    ],
+    "rows": [
+      {
+        "id": 2276,
+        "score": 0.9103936,
+        "text": "Poniosła ona duże straty w ludziach i utraciła większość czołgów. Dla pozostałych brakowało paliwa i amunicji."
+      },
+      {
+        "id": 167,
+        "score": 0.90925646,
+        "text": "Musiałam jednak zmienić obywatelstwo, kiedy do władzy doszedł Hitler. Ameryka przyjęła mnie na swoje łono, gdy nie miałam już ojczyzny, która zasługiwałaby na to miano\" – powiedziała później. Do jej najsłynniejszych kreacji, oprócz tych w \"Błękitnym aniele\" i \"Maroku\" należą role w filmach: \"Szanghaj Ekspres\" (1932), \"Świadek oskarżenia\" (1957), \"Wyrok w Norymberdze\" (1961). Podczas II wojny światowej Dietrich starała się wspierać żołnierzy amerykańskich, występując dla nich."
+      },
+      {
+        "id": 6070,
+        "score": 0.9083761,
+        "text": "W ubiegłą środę obchodziliśmy kolejną rocznicę wybuchu światowego konfliktu zbrojnego. 1 września osiemdziesiąt dwa lata temu syreny po raz pierwszy w tej wojnie ostrzegły mieszkańców Wadowic przed bombardowaniem. W poniedziałek, 4 września do miasta dotarły pierwsze oddziały niemieckie. Rozpoczynała się długa, ponad pięcioletnia okupacja. Przedstawiamy dzisiaj wrześniowe wydarzenia oczami naocznego ich świadka – ucznia pierwszej klasy gimnazjum Roberta Brody."
+      },
+      {
+        "id": 330,
+        "score": 0.9067929,
+        "text": "Naprawdę, zaangażowani w tą wojnę byli wszyscy. Za miesiąc mamy 80. rocznicę 17 września 1939 r. Czy Sowieci i sam Stalin rzeczywiście chcieli się zemścić na Polakach za klęskę 1920 r.?"
+      },
+      {
+        "id": 3971,
+        "score": 0.9067097,
+        "text": "We wrześniu 1939 w budynku mieścił się urząd kontroli korespondencji frontowej, a od 8 września stacjonowało w nim wojsko. Obiekt został lekko uszkodzony w wyniku ostrzału artyleryjskiego. Po odremontowaniu wznowiono zajęcia lekcyjne, które z przerwami wynikającymi z warunków wojennych prowadzono do 1942 roku."
+      }
+    ]
+  },
+  {
+    "query": "Co się działo podczas drugiej wojny światowej?",
+    "category": "general",
+    "k": 20,
+    "num_candidates": 100,
+    "time_ms": 4.295374994399026,
+    "num_results": 20,
+    "top_scores": [
+      0.9103936,
+      0.90925646,
+      0.9083761,
+      0.9067929,
+      0.9067097
+    ],
+    "top_ids": [
+      2276,
+      167,
+      6070,
+      330,
+      3971
+    ],
+    "rows": [
+      {
+        "id": 2276,
+        "score": 0.9103936,
+        "text": "Poniosła ona duże straty w ludziach i utraciła większość czołgów. Dla pozostałych brakowało paliwa i amunicji."
+      },
+      {
+        "id": 167,
+        "score": 0.90925646,
+        "text": "Musiałam jednak zmienić obywatelstwo, kiedy do władzy doszedł Hitler. Ameryka przyjęła mnie na swoje łono, gdy nie miałam już ojczyzny, która zasługiwałaby na to miano\" – powiedziała później. Do jej najsłynniejszych kreacji, oprócz tych w \"Błękitnym aniele\" i \"Maroku\" należą role w filmach: \"Szanghaj Ekspres\" (1932), \"Świadek oskarżenia\" (1957), \"Wyrok w Norymberdze\" (1961). Podczas II wojny światowej Dietrich starała się wspierać żołnierzy amerykańskich, występując dla nich."
+      },
+      {
+        "id": 6070,
+        "score": 0.9083761,
+        "text": "W ubiegłą środę obchodziliśmy kolejną rocznicę wybuchu światowego konfliktu zbrojnego. 1 września osiemdziesiąt dwa lata temu syreny po raz pierwszy w tej wojnie ostrzegły mieszkańców Wadowic przed bombardowaniem. W poniedziałek, 4 września do miasta dotarły pierwsze oddziały niemieckie. Rozpoczynała się długa, ponad pięcioletnia okupacja. Przedstawiamy dzisiaj wrześniowe wydarzenia oczami naocznego ich świadka – ucznia pierwszej klasy gimnazjum Roberta Brody."
+      },
+      {
+        "id": 330,
+        "score": 0.9067929,
+        "text": "Naprawdę, zaangażowani w tą wojnę byli wszyscy. Za miesiąc mamy 80. rocznicę 17 września 1939 r. Czy Sowieci i sam Stalin rzeczywiście chcieli się zemścić na Polakach za klęskę 1920 r.?"
+      },
+      {
+        "id": 3971,
+        "score": 0.9067097,
+        "text": "We wrześniu 1939 w budynku mieścił się urząd kontroli korespondencji frontowej, a od 8 września stacjonowało w nim wojsko. Obiekt został lekko uszkodzony w wyniku ostrzału artyleryjskiego. Po odremontowaniu wznowiono zajęcia lekcyjne, które z przerwami wynikającymi z warunków wojennych prowadzono do 1942 roku."
+      }
+    ]
+  },
+  {
+    "query": "Co się działo podczas drugiej wojny światowej?",
+    "category": "general",
+    "k": 20,
+    "num_candidates": 400,
+    "time_ms": 5.072708998341113,
+    "num_results": 20,
+    "top_scores": [
+      0.9103936,
+      0.90925646,
+      0.9083761,
+      0.9067929,
+      0.9067097
+    ],
+    "top_ids": [
+      2276,
+      167,
+      6070,
+      330,
+      3971
+    ],
+    "rows": [
+      {
+        "id": 2276,
+        "score": 0.9103936,
+        "text": "Poniosła ona duże straty w ludziach i utraciła większość czołgów. Dla pozostałych brakowało paliwa i amunicji."
+      },
+      {
+        "id": 167,
+        "score": 0.90925646,
+        "text": "Musiałam jednak zmienić obywatelstwo, kiedy do władzy doszedł Hitler. Ameryka przyjęła mnie na swoje łono, gdy nie miałam już ojczyzny, która zasługiwałaby na to miano\" – powiedziała później. Do jej najsłynniejszych kreacji, oprócz tych w \"Błękitnym aniele\" i \"Maroku\" należą role w filmach: \"Szanghaj Ekspres\" (1932), \"Świadek oskarżenia\" (1957), \"Wyrok w Norymberdze\" (1961). Podczas II wojny światowej Dietrich starała się wspierać żołnierzy amerykańskich, występując dla nich."
+      },
+      {
+        "id": 6070,
+        "score": 0.9083761,
+        "text": "W ubiegłą środę obchodziliśmy kolejną rocznicę wybuchu światowego konfliktu zbrojnego. 1 września osiemdziesiąt dwa lata temu syreny po raz pierwszy w tej wojnie ostrzegły mieszkańców Wadowic przed bombardowaniem. W poniedziałek, 4 września do miasta dotarły pierwsze oddziały niemieckie. Rozpoczynała się długa, ponad pięcioletnia okupacja. Przedstawiamy dzisiaj wrześniowe wydarzenia oczami naocznego ich świadka – ucznia pierwszej klasy gimnazjum Roberta Brody."
+      },
+      {
+        "id": 330,
+        "score": 0.9067929,
+        "text": "Naprawdę, zaangażowani w tą wojnę byli wszyscy. Za miesiąc mamy 80. rocznicę 17 września 1939 r. Czy Sowieci i sam Stalin rzeczywiście chcieli się zemścić na Polakach za klęskę 1920 r.?"
+      },
+      {
+        "id": 3971,
+        "score": 0.9067097,
+        "text": "We wrześniu 1939 w budynku mieścił się urząd kontroli korespondencji frontowej, a od 8 września stacjonowało w nim wojsko. Obiekt został lekko uszkodzony w wyniku ostrzału artyleryjskiego. Po odremontowaniu wznowiono zajęcia lekcyjne, które z przerwami wynikającymi z warunków wojennych prowadzono do 1942 roku."
+      }
+    ]
+  },
+  {
+    "query": "Co się działo podczas drugiej wojny światowej?",
+    "category": "general",
+    "k": 20,
+    "num_candidates": 1000,
+    "time_ms": 6.393207993824035,
+    "num_results": 20,
+    "top_scores": [
+      0.9103936,
+      0.90925646,
+      0.9083761,
+      0.9067929,
+      0.9067097
+    ],
+    "top_ids": [
+      2276,
+      167,
+      6070,
+      330,
+      3971
+    ],
+    "rows": [
+      {
+        "id": 2276,
+        "score": 0.9103936,
+        "text": "Poniosła ona duże straty w ludziach i utraciła większość czołgów. Dla pozostałych brakowało paliwa i amunicji."
+      },
+      {
+        "id": 167,
+        "score": 0.90925646,
+        "text": "Musiałam jednak zmienić obywatelstwo, kiedy do władzy doszedł Hitler. Ameryka przyjęła mnie na swoje łono, gdy nie miałam już ojczyzny, która zasługiwałaby na to miano\" – powiedziała później. Do jej najsłynniejszych kreacji, oprócz tych w \"Błękitnym aniele\" i \"Maroku\" należą role w filmach: \"Szanghaj Ekspres\" (1932), \"Świadek oskarżenia\" (1957), \"Wyrok w Norymberdze\" (1961). Podczas II wojny światowej Dietrich starała się wspierać żołnierzy amerykańskich, występując dla nich."
+      },
+      {
+        "id": 6070,
+        "score": 0.9083761,
+        "text": "W ubiegłą środę obchodziliśmy kolejną rocznicę wybuchu światowego konfliktu zbrojnego. 1 września osiemdziesiąt dwa lata temu syreny po raz pierwszy w tej wojnie ostrzegły mieszkańców Wadowic przed bombardowaniem. W poniedziałek, 4 września do miasta dotarły pierwsze oddziały niemieckie. Rozpoczynała się długa, ponad pięcioletnia okupacja. Przedstawiamy dzisiaj wrześniowe wydarzenia oczami naocznego ich świadka – ucznia pierwszej klasy gimnazjum Roberta Brody."
+      },
+      {
+        "id": 330,
+        "score": 0.9067929,
+        "text": "Naprawdę, zaangażowani w tą wojnę byli wszyscy. Za miesiąc mamy 80. rocznicę 17 września 1939 r. Czy Sowieci i sam Stalin rzeczywiście chcieli się zemścić na Polakach za klęskę 1920 r.?"
+      },
+      {
+        "id": 3971,
+        "score": 0.9067097,
+        "text": "We wrześniu 1939 w budynku mieścił się urząd kontroli korespondencji frontowej, a od 8 września stacjonowało w nim wojsko. Obiekt został lekko uszkodzony w wyniku ostrzału artyleryjskiego. Po odremontowaniu wznowiono zajęcia lekcyjne, które z przerwami wynikającymi z warunków wojennych prowadzono do 1942 roku."
+      }
+    ]
+  }
+]

@@ -1,0 +1,67 @@
+query,category,k,num_candidates,time_ms,p_at_10
+O czym mówił Tadeusz Rydzyk w Parlamencie Europejskim?,paraphrase,10,100,117.61208399548195,0.0
+O czym mówił Tadeusz Rydzyk w Parlamencie Europejskim?,paraphrase,10,400,15.83041698904708,0.0
+O czym mówił Tadeusz Rydzyk w Parlamencie Europejskim?,paraphrase,10,1000,12.896333006210625,0.0
+O czym mówił Tadeusz Rydzyk w Parlamencie Europejskim?,paraphrase,20,100,10.351208009524271,0.0
+O czym mówił Tadeusz Rydzyk w Parlamencie Europejskim?,paraphrase,20,400,10.233625012915581,0.0
+O czym mówił Tadeusz Rydzyk w Parlamencie Europejskim?,paraphrase,20,1000,10.115165991010144,0.0
+Jaką szkołę ukończył Janusz Skowron?,paraphrase,10,100,7.729583012405783,0.0
+Jaką szkołę ukończył Janusz Skowron?,paraphrase,10,400,7.055333000607789,0.0
+Jaką szkołę ukończył Janusz Skowron?,paraphrase,10,1000,7.710915990173817,0.0
+Jaką szkołę ukończył Janusz Skowron?,paraphrase,20,100,11.46974999574013,0.0
+Jaką szkołę ukończył Janusz Skowron?,paraphrase,20,400,8.639499981654808,0.0
+Jaką szkołę ukończył Janusz Skowron?,paraphrase,20,1000,10.535417008213699,0.0
+Kto jest jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej?,paraphrase,10,100,5.788707989268005,0.1
+Kto jest jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej?,paraphrase,10,400,6.475125002907589,0.0
+Kto jest jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej?,paraphrase,10,1000,7.439208013238385,0.0
+Kto jest jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej?,paraphrase,20,100,6.85845801490359,0.1
+Kto jest jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej?,paraphrase,20,400,8.60129200736992,0.1
+Kto jest jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej?,paraphrase,20,1000,8.769999985815957,0.0
+"Jaki samolot w barwach PLL LOT, wylądował na warszawskim Lotnisku Chopina?",paraphrase,10,100,7.53249999252148,0.0
+"Jaki samolot w barwach PLL LOT, wylądował na warszawskim Lotnisku Chopina?",paraphrase,10,400,6.37716701021418,0.0
+"Jaki samolot w barwach PLL LOT, wylądował na warszawskim Lotnisku Chopina?",paraphrase,10,1000,7.321709010284394,0.0
+"Jaki samolot w barwach PLL LOT, wylądował na warszawskim Lotnisku Chopina?",paraphrase,20,100,6.927333015482873,0.0
+"Jaki samolot w barwach PLL LOT, wylądował na warszawskim Lotnisku Chopina?",paraphrase,20,400,7.284041988896206,0.0
+"Jaki samolot w barwach PLL LOT, wylądował na warszawskim Lotnisku Chopina?",paraphrase,20,1000,7.670249993680045,0.0
+Robert Lewandowski,name,10,100,6.263417017180473,0.0
+Robert Lewandowski,name,10,400,6.826500000897795,0.0
+Robert Lewandowski,name,10,1000,7.447874988429248,0.0
+Robert Lewandowski,name,20,100,6.6845839901361614,0.0
+Robert Lewandowski,name,20,400,6.557415996212512,0.0
+Robert Lewandowski,name,20,1000,7.363832992268726,0.0
+Prezydent,name,10,100,5.536459007998928,0.0
+Prezydent,name,10,400,6.097333010984585,0.0
+Prezydent,name,10,1000,7.9044169979169965,0.0
+Prezydent,name,20,100,5.949625017819926,0.0
+Prezydent,name,20,400,6.557374988915399,0.0
+Prezydent,name,20,1000,7.664208009373397,0.0
+Ministerstwo Zdrowia,name,10,100,5.255500000203028,0.0
+Ministerstwo Zdrowia,name,10,400,5.482708016643301,0.0
+Ministerstwo Zdrowia,name,10,1000,6.53191699529998,0.0
+Ministerstwo Zdrowia,name,20,100,5.485332978423685,0.0
+Ministerstwo Zdrowia,name,20,400,6.519458984257653,0.0
+Ministerstwo Zdrowia,name,20,1000,6.936499994480982,0.0
+TVP,name,10,100,6.024959002388641,0.0
+TVP,name,10,400,6.227750011021271,0.0
+TVP,name,10,1000,6.614915997488424,0.0
+TVP,name,20,100,5.48891699872911,0.0
+TVP,name,20,400,5.45991599210538,0.0
+TVP,name,20,1000,6.750708009349182,0.0
+Kraków,name,10,100,4.878500010818243,0.0
+Kraków,name,10,400,4.976417025318369,0.0
+Kraków,name,10,1000,6.270416983170435,0.0
+Kraków,name,20,100,6.04495799052529,0.0
+Kraków,name,20,400,7.2706660139374435,0.0
+Kraków,name,20,1000,7.176291983341798,0.0
+Jakie dyscypliny sportowe są popularne w Polsce?,general,10,100,6.0689579986501485,0.0
+Jakie dyscypliny sportowe są popularne w Polsce?,general,10,400,5.492249998496845,0.0
+Jakie dyscypliny sportowe są popularne w Polsce?,general,10,1000,6.363374995999038,0.0
+Jakie dyscypliny sportowe są popularne w Polsce?,general,20,100,5.246084008831531,0.0
+Jakie dyscypliny sportowe są popularne w Polsce?,general,20,400,5.961542017757893,0.0
+Jakie dyscypliny sportowe są popularne w Polsce?,general,20,1000,6.691416987450793,0.0
+Co się działo podczas drugiej wojny światowej?,general,10,100,6.073708005715162,0.0
+Co się działo podczas drugiej wojny światowej?,general,10,400,9.913834015605971,0.0
+Co się działo podczas drugiej wojny światowej?,general,10,1000,5.980082991300151,0.0
+Co się działo podczas drugiej wojny światowej?,general,20,100,5.670457991072908,0.0
+Co się działo podczas drugiej wojny światowej?,general,20,400,5.963249976048246,0.0
+Co się działo podczas drugiej wojny światowej?,general,20,1000,6.0765410016756505,0.0
