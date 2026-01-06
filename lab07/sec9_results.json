@@ -1,0 +1,291 @@
+{
+  "author": "Zbigniew Piotrowski",
+  "date_filter": "2021-01-01T00:00:00Z",
+  "results": [
+    {
+      "query": "Jakie wydarzenia historyczne opisuje Zbigniew Piotrowski?",
+      "qdrant": [
+        {
+          "id": 319,
+          "score": 0.80042696,
+          "author": "Zbigniew Piotrowski",
+          "date": "2021-03-04T00:00:00",
+          "text": "Taki jest najczarniejszy scenariusz, który rysuje się w obliczu utraty oddziału neurologicznego i udarówki, które znajdują się w Dziekance. Powiatowe Centrum Zarządzania Kryzysowego ostrzega o możliwości wystąpienia gęstych mgieł w nocy z wtorku na środę. Część polityków zachodnich wcale nie witała z satysfakcją odrodzenia Polski – mówi Robert Kostro, dyrektor Muzeum Historii Polski, w rozmowie z Piotrem Kościńskim."
+        },
+        {
+          "id": 327,
+          "score": 0.7932019,
+          "author": "Zbigniew Piotrowski",
+          "date": "2021-03-04T00:00:00",
+          "text": "To jednak Piłsudski podjął strategiczną decyzję, zatwierdzając plan działania. Oczywiście, wódz nie funkcjonuje sam – nie byłoby polskiego zwycięstwa bez setek tysięcy dzielnych oficerów i żołnierzy, a także bez skutecznych działań na zapleczu. Po ulicach miast chodziły patrole kobiet, które zatrzymywały ubranych po cywilnemu młodych ludzi i pytały ich, dlaczego nie są w wojsku."
+        },
+        {
+          "id": 524,
+          "score": 0.7895427,
+          "author": "Zbigniew Piotrowski",
+          "date": "2021-02-28T00:00:00",
+          "text": "Organizowali propagandowe wystawy o potędze III Rzeszy, a w 1945 część zbiorów wywieźli. Zaginęła wówczas m.in. gotycka XIV-wieczna rzeźba Matki Boskiej Brzemiennej. W 1945 muzeum zostało reaktywowane pod nazwą Muzeum Miejskie."
+        }
+      ],
+      "elasticsearch": [
+        {
+          "id": 319,
+          "score": 0.90029025,
+          "author": "Zbigniew Piotrowski",
+          "date": "2021-03-04T00:00:00",
+          "text": "Taki jest najczarniejszy scenariusz, który rysuje się w obliczu utraty oddziału neurologicznego i udarówki, które znajdują się w Dziekance. Powiatowe Centrum Zarządzania Kryzysowego ostrzega o możliwości wystąpienia gęstych mgieł w nocy z wtorku na środę. Część polityków zachodnich wcale nie witała z satysfakcją odrodzenia Polski – mówi Robert Kostro, dyrektor Muzeum Historii Polski, w rozmowie z Piotrem Kościńskim."
+        },
+        {
+          "id": 327,
+          "score": 0.8964257,
+          "author": "Zbigniew Piotrowski",
+          "date": "2021-03-04T00:00:00",
+          "text": "To jednak Piłsudski podjął strategiczną decyzję, zatwierdzając plan działania. Oczywiście, wódz nie funkcjonuje sam – nie byłoby polskiego zwycięstwa bez setek tysięcy dzielnych oficerów i żołnierzy, a także bez skutecznych działań na zapleczu. Po ulicach miast chodziły patrole kobiet, które zatrzymywały ubranych po cywilnemu młodych ludzi i pytały ich, dlaczego nie są w wojsku."
+        },
+        {
+          "id": 524,
+          "score": 0.89526176,
+          "author": "Zbigniew Piotrowski",
+          "date": "2021-02-28T00:00:00",
+          "text": "Organizowali propagandowe wystawy o potędze III Rzeszy, a w 1945 część zbiorów wywieźli. Zaginęła wówczas m.in. gotycka XIV-wieczna rzeźba Matki Boskiej Brzemiennej. W 1945 muzeum zostało reaktywowane pod nazwą Muzeum Miejskie."
+        }
+      ],
+      "qdrant_no_filter": [
+        {
+          "id": 5644,
+          "score": 0.8370462,
+          "author": "Tymon Rutkowski",
+          "date": "2022-11-26T00:00:00",
+          "text": "Wykopaliska w Ptolemais przyczyniły się do wiedzy o historii miasta. Numizmatyka jest jednym z pól, w którym. Jednym z głównych celów edukacji historycznej jest przedstawienie studentom historii Europy rozumianej jako wspólna cywilizacja. Zagadnienia związane ze skomplikowaną działalnością Solidarności w latach 1980-1981 budzą duże zainteresowanie wśród badaczy. Trwają dyskusje na temat wielu aspektów ówczesnych przemian."
+        },
+        {
+          "id": 5047,
+          "score": 0.81300163,
+          "author": "Nikodem Michalak",
+          "date": "2022-12-03T00:00:00",
+          "text": "Równolegle autor podrzuca nam jakieś sceny z agentami służb różnych krajów - nie tylko Amerykanów, ale i Chińczyków, czy nawet Japonii, na terenie której ma odbyć się najbliższe spotkanie szczytu G8. Tajne operacje i ich próby rozgryzienia, zamachy, ofiary, działania w terenie, a potem analizowanie każdego detalu - nie tylko własnych błędów, ale i informacji jakie udało się zdobyć. Kto, za czyje pieniądze, na czyj rozkaz - to wszystko może pomóc służbom w uzyskaniu przewagi, dzięki której politycy ich krajów, mają mocniejsze karty przetargowe w rozmowach. Czego tu nie ma."
+        },
+        {
+          "id": 3438,
+          "score": 0.8121551,
+          "author": "Filip Pawlak",
+          "date": "2025-11-22T18:11:32",
+          "text": "W 2009 r. zainicjowaliśmy nową formę dokumentowania i popularyzacji wiedzy o dziejach ziemi augustowskiej w postaci wydawnictwa źródłowego. Pierwszy tom zawierał dwa pamiętniki: Jana Michaluka i Cecylii Słomy. W tomie drugim prezentujemy: wspomnienia Stanisława Szypera \"Moja rodzinna wieś w latach 1935 – 1948\", obszerne fragmenty pamiętnika Wiktorii Malinowskiej \"Wojna i Syberia\" oraz obszerne fragmenty pamiętnika Stanisława Dzieniszewskiego. Czytaj dalej (wstęp autorstwa Danuty Kaszlej)"
+        }
+      ],
+      "elasticsearch_no_filter": [
+        {
+          "id": 5644,
+          "score": 0.9183923,
+          "author": "Tymon Rutkowski",
+          "date": "2022-11-26T00:00:00",
+          "text": "Wykopaliska w Ptolemais przyczyniły się do wiedzy o historii miasta. Numizmatyka jest jednym z pól, w którym. Jednym z głównych celów edukacji historycznej jest przedstawienie studentom historii Europy rozumianej jako wspólna cywilizacja. Zagadnienia związane ze skomplikowaną działalnością Solidarności w latach 1980-1981 budzą duże zainteresowanie wśród badaczy. Trwają dyskusje na temat wielu aspektów ówczesnych przemian."
+        },
+        {
+          "id": 5047,
+          "score": 0.9063586,
+          "author": "Nikodem Michalak",
+          "date": "2022-12-03T00:00:00",
+          "text": "Równolegle autor podrzuca nam jakieś sceny z agentami służb różnych krajów - nie tylko Amerykanów, ale i Chińczyków, czy nawet Japonii, na terenie której ma odbyć się najbliższe spotkanie szczytu G8. Tajne operacje i ich próby rozgryzienia, zamachy, ofiary, działania w terenie, a potem analizowanie każdego detalu - nie tylko własnych błędów, ale i informacji jakie udało się zdobyć. Kto, za czyje pieniądze, na czyj rozkaz - to wszystko może pomóc służbom w uzyskaniu przewagi, dzięki której politycy ich krajów, mają mocniejsze karty przetargowe w rozmowach. Czego tu nie ma."
+        },
+        {
+          "id": 3438,
+          "score": 0.9063256,
+          "author": "Filip Pawlak",
+          "date": "2025-11-22T18:11:32",
+          "text": "W 2009 r. zainicjowaliśmy nową formę dokumentowania i popularyzacji wiedzy o dziejach ziemi augustowskiej w postaci wydawnictwa źródłowego. Pierwszy tom zawierał dwa pamiętniki: Jana Michaluka i Cecylii Słomy. W tomie drugim prezentujemy: wspomnienia Stanisława Szypera \"Moja rodzinna wieś w latach 1935 – 1948\", obszerne fragmenty pamiętnika Wiktorii Malinowskiej \"Wojna i Syberia\" oraz obszerne fragmenty pamiętnika Stanisława Dzieniszewskiego. Czytaj dalej (wstęp autorstwa Danuty Kaszlej)"
+        }
+      ]
+    },
+    {
+      "query": "Co Zbigniew Piotrowski pisze o osuszaniu budynków?",
+      "qdrant": [
+        {
+          "id": 4618,
+          "score": 0.84570205,
+          "author": "Zbigniew Piotrowski",
+          "date": "2022-12-01T00:00:00",
+          "text": "Osuszanie budynków to jeden z tych zabiegów, którego wykonanie czasami jest koniecznością. Przeprowadza się je różnymi sposobami. Na czym konkretnie polega ten zabieg i kiedy należy się zdecydować na osuszanie domu? Wilgoć poważnym zagrożeniem Jak przeprowadza się osuszanie domu?"
+        },
+        {
+          "id": 4625,
+          "score": 0.8434723,
+          "author": "Zbigniew Piotrowski",
+          "date": "2022-12-01T00:00:00",
+          "text": "Istnieją firmy wyspecjalizowane w osuszaniu budynków. Warto mieć na uwadze, że procedurze osuszania poddaje się różnego rodzaju nieruchomości. Są to zarówno domy, jak i budynki komercyjne, a nawet zabytkowe. Profesjonaliści wiedzą doskonale, jak dobrać metodę osuszania do rodzaju budynku."
+        },
+        {
+          "id": 4619,
+          "score": 0.84342057,
+          "author": "Zbigniew Piotrowski",
+          "date": "2022-12-01T00:00:00",
+          "text": "Kto wykonuje osuszanie domów? Zarówno w fundamentach, jak i w ścianach może pojawić się wilgoć. Najczęściej jest ona efektem podciągania kapilarnego. Innymi słowy, woda z gruntu powoli przedostaje się w górę budynku."
+        }
+      ],
+      "elasticsearch": [
+        {
+          "id": 4618,
+          "score": 0.92355263,
+          "author": "Zbigniew Piotrowski",
+          "date": "2022-12-01T00:00:00",
+          "text": "Osuszanie budynków to jeden z tych zabiegów, którego wykonanie czasami jest koniecznością. Przeprowadza się je różnymi sposobami. Na czym konkretnie polega ten zabieg i kiedy należy się zdecydować na osuszanie domu? Wilgoć poważnym zagrożeniem Jak przeprowadza się osuszanie domu?"
+        },
+        {
+          "id": 4619,
+          "score": 0.9224478,
+          "author": "Zbigniew Piotrowski",
+          "date": "2022-12-01T00:00:00",
+          "text": "Kto wykonuje osuszanie domów? Zarówno w fundamentach, jak i w ścianach może pojawić się wilgoć. Najczęściej jest ona efektem podciągania kapilarnego. Innymi słowy, woda z gruntu powoli przedostaje się w górę budynku."
+        },
+        {
+          "id": 4625,
+          "score": 0.92190385,
+          "author": "Zbigniew Piotrowski",
+          "date": "2022-12-01T00:00:00",
+          "text": "Istnieją firmy wyspecjalizowane w osuszaniu budynków. Warto mieć na uwadze, że procedurze osuszania poddaje się różnego rodzaju nieruchomości. Są to zarówno domy, jak i budynki komercyjne, a nawet zabytkowe. Profesjonaliści wiedzą doskonale, jak dobrać metodę osuszania do rodzaju budynku."
+        }
+      ],
+      "qdrant_no_filter": [
+        {
+          "id": 4618,
+          "score": 0.84570205,
+          "author": "Zbigniew Piotrowski",
+          "date": "2022-12-01T00:00:00",
+          "text": "Osuszanie budynków to jeden z tych zabiegów, którego wykonanie czasami jest koniecznością. Przeprowadza się je różnymi sposobami. Na czym konkretnie polega ten zabieg i kiedy należy się zdecydować na osuszanie domu? Wilgoć poważnym zagrożeniem Jak przeprowadza się osuszanie domu?"
+        },
+        {
+          "id": 4625,
+          "score": 0.8434723,
+          "author": "Zbigniew Piotrowski",
+          "date": "2022-12-01T00:00:00",
+          "text": "Istnieją firmy wyspecjalizowane w osuszaniu budynków. Warto mieć na uwadze, że procedurze osuszania poddaje się różnego rodzaju nieruchomości. Są to zarówno domy, jak i budynki komercyjne, a nawet zabytkowe. Profesjonaliści wiedzą doskonale, jak dobrać metodę osuszania do rodzaju budynku."
+        },
+        {
+          "id": 4619,
+          "score": 0.84342057,
+          "author": "Zbigniew Piotrowski",
+          "date": "2022-12-01T00:00:00",
+          "text": "Kto wykonuje osuszanie domów? Zarówno w fundamentach, jak i w ścianach może pojawić się wilgoć. Najczęściej jest ona efektem podciągania kapilarnego. Innymi słowy, woda z gruntu powoli przedostaje się w górę budynku."
+        }
+      ],
+      "elasticsearch_no_filter": [
+        {
+          "id": 4618,
+          "score": 0.92355263,
+          "author": "Zbigniew Piotrowski",
+          "date": "2022-12-01T00:00:00",
+          "text": "Osuszanie budynków to jeden z tych zabiegów, którego wykonanie czasami jest koniecznością. Przeprowadza się je różnymi sposobami. Na czym konkretnie polega ten zabieg i kiedy należy się zdecydować na osuszanie domu? Wilgoć poważnym zagrożeniem Jak przeprowadza się osuszanie domu?"
+        },
+        {
+          "id": 4619,
+          "score": 0.9224478,
+          "author": "Zbigniew Piotrowski",
+          "date": "2022-12-01T00:00:00",
+          "text": "Kto wykonuje osuszanie domów? Zarówno w fundamentach, jak i w ścianach może pojawić się wilgoć. Najczęściej jest ona efektem podciągania kapilarnego. Innymi słowy, woda z gruntu powoli przedostaje się w górę budynku."
+        },
+        {
+          "id": 4625,
+          "score": 0.92190385,
+          "author": "Zbigniew Piotrowski",
+          "date": "2022-12-01T00:00:00",
+          "text": "Istnieją firmy wyspecjalizowane w osuszaniu budynków. Warto mieć na uwadze, że procedurze osuszania poddaje się różnego rodzaju nieruchomości. Są to zarówno domy, jak i budynki komercyjne, a nawet zabytkowe. Profesjonaliści wiedzą doskonale, jak dobrać metodę osuszania do rodzaju budynku."
+        }
+      ]
+    },
+    {
+      "query": "Co Zbigniew Piotrowski pisze o call center?",
+      "qdrant": [
+        {
+          "id": 19,
+          "score": 0.84131336,
+          "author": "Zbigniew Piotrowski",
+          "date": "2021-03-02T00:00:00",
+          "text": "Każdy z nas niejednokrotnie odebrał telefon od telemarketera. Najprawdopodobniej jego zadaniem było nakłonienie nas do zakupu lub usługi. Co ciekawe, jeżeli konsultant kontaktował się z nami po raz pierwszy, to taką metodę sprzedaży nazywamy cold callingiem. Taka forma sprzedaży nie jest niczym złym pod warunkiem, że szanuje się naszego klienta i traktuje się go jako naszego partnera w biznesie. Aby klient mógł poczuć się komfortowo podczas rozmowy telefonicznej, warto posłużyć się możliwościami technologicznymi, które dają nam dzisiejsze nowoczesne systemy contact center."
+        },
+        {
+          "id": 20,
+          "score": 0.8358765,
+          "author": "Zbigniew Piotrowski",
+          "date": "2021-03-02T00:00:00",
+          "text": "Odpowiednie zarządzanie bazą danych w systemie contact center pozwala firmom wyróżnić się spośród konkurencji. A na tym nam zależy najbardziej, prawda? Przytoczę tutaj codzienną sytuację ze środowiska call center. Co zrobić, gdy ktoś nie odbiera telefonu lub informuje, że nie ma czasu na rozmowę? Odpowiedź na pierwszy rzut oka wydaje się być jasna: zadzwonić jeszcze raz."
+        },
+        {
+          "id": 25,
+          "score": 0.8348075,
+          "author": "Zbigniew Piotrowski",
+          "date": "2021-03-02T00:00:00",
+          "text": "Wystarczy w ustawieniach wydzwaniania bazy danych określić, że jeśli nie ustaliliśmy konkretnego terminu kolejnego kontaktu z klientem, to następna próba telefoniczna ma nastąpić nie wcześniej niż za X miesięcy / tygodni itp. Jeśli dobrze dobierzemy okres odpoczynku, to klient nie powinien się irytować przy okazji następnego kontaktu, a to z kolei zwiększa szanse na sukces rozmowy sprzedażowej. Nowy pracownik w zespole? Nie zmarnuj potencjalnej sprzedaży! Rotacja pracowników w contact center jest rzeczą naturalną."
+        }
+      ],
+      "elasticsearch": [
+        {
+          "id": 19,
+          "score": 0.92049325,
+          "author": "Zbigniew Piotrowski",
+          "date": "2021-03-02T00:00:00",
+          "text": "Każdy z nas niejednokrotnie odebrał telefon od telemarketera. Najprawdopodobniej jego zadaniem było nakłonienie nas do zakupu lub usługi. Co ciekawe, jeżeli konsultant kontaktował się z nami po raz pierwszy, to taką metodę sprzedaży nazywamy cold callingiem. Taka forma sprzedaży nie jest niczym złym pod warunkiem, że szanuje się naszego klienta i traktuje się go jako naszego partnera w biznesie. Aby klient mógł poczuć się komfortowo podczas rozmowy telefonicznej, warto posłużyć się możliwościami technologicznymi, które dają nam dzisiejsze nowoczesne systemy contact center."
+        },
+        {
+          "id": 20,
+          "score": 0.9175925,
+          "author": "Zbigniew Piotrowski",
+          "date": "2021-03-02T00:00:00",
+          "text": "Odpowiednie zarządzanie bazą danych w systemie contact center pozwala firmom wyróżnić się spośród konkurencji. A na tym nam zależy najbardziej, prawda? Przytoczę tutaj codzienną sytuację ze środowiska call center. Co zrobić, gdy ktoś nie odbiera telefonu lub informuje, że nie ma czasu na rozmowę? Odpowiedź na pierwszy rzut oka wydaje się być jasna: zadzwonić jeszcze raz."
+        },
+        {
+          "id": 25,
+          "score": 0.9171581,
+          "author": "Zbigniew Piotrowski",
+          "date": "2021-03-02T00:00:00",
+          "text": "Wystarczy w ustawieniach wydzwaniania bazy danych określić, że jeśli nie ustaliliśmy konkretnego terminu kolejnego kontaktu z klientem, to następna próba telefoniczna ma nastąpić nie wcześniej niż za X miesięcy / tygodni itp. Jeśli dobrze dobierzemy okres odpoczynku, to klient nie powinien się irytować przy okazji następnego kontaktu, a to z kolei zwiększa szanse na sukces rozmowy sprzedażowej. Nowy pracownik w zespole? Nie zmarnuj potencjalnej sprzedaży! Rotacja pracowników w contact center jest rzeczą naturalną."
+        }
+      ],
+      "qdrant_no_filter": [
+        {
+          "id": 19,
+          "score": 0.84131336,
+          "author": "Zbigniew Piotrowski",
+          "date": "2021-03-02T00:00:00",
+          "text": "Każdy z nas niejednokrotnie odebrał telefon od telemarketera. Najprawdopodobniej jego zadaniem było nakłonienie nas do zakupu lub usługi. Co ciekawe, jeżeli konsultant kontaktował się z nami po raz pierwszy, to taką metodę sprzedaży nazywamy cold callingiem. Taka forma sprzedaży nie jest niczym złym pod warunkiem, że szanuje się naszego klienta i traktuje się go jako naszego partnera w biznesie. Aby klient mógł poczuć się komfortowo podczas rozmowy telefonicznej, warto posłużyć się możliwościami technologicznymi, które dają nam dzisiejsze nowoczesne systemy contact center."
+        },
+        {
+          "id": 5047,
+          "score": 0.83665305,
+          "author": "Nikodem Michalak",
+          "date": "2022-12-03T00:00:00",
+          "text": "Równolegle autor podrzuca nam jakieś sceny z agentami służb różnych krajów - nie tylko Amerykanów, ale i Chińczyków, czy nawet Japonii, na terenie której ma odbyć się najbliższe spotkanie szczytu G8. Tajne operacje i ich próby rozgryzienia, zamachy, ofiary, działania w terenie, a potem analizowanie każdego detalu - nie tylko własnych błędów, ale i informacji jakie udało się zdobyć. Kto, za czyje pieniądze, na czyj rozkaz - to wszystko może pomóc służbom w uzyskaniu przewagi, dzięki której politycy ich krajów, mają mocniejsze karty przetargowe w rozmowach. Czego tu nie ma."
+        },
+        {
+          "id": 20,
+          "score": 0.8358765,
+          "author": "Zbigniew Piotrowski",
+          "date": "2021-03-02T00:00:00",
+          "text": "Odpowiednie zarządzanie bazą danych w systemie contact center pozwala firmom wyróżnić się spośród konkurencji. A na tym nam zależy najbardziej, prawda? Przytoczę tutaj codzienną sytuację ze środowiska call center. Co zrobić, gdy ktoś nie odbiera telefonu lub informuje, że nie ma czasu na rozmowę? Odpowiedź na pierwszy rzut oka wydaje się być jasna: zadzwonić jeszcze raz."
+        }
+      ],
+      "elasticsearch_no_filter": [
+        {
+          "id": 19,
+          "score": 0.92049325,
+          "author": "Zbigniew Piotrowski",
+          "date": "2021-03-02T00:00:00",
+          "text": "Każdy z nas niejednokrotnie odebrał telefon od telemarketera. Najprawdopodobniej jego zadaniem było nakłonienie nas do zakupu lub usługi. Co ciekawe, jeżeli konsultant kontaktował się z nami po raz pierwszy, to taką metodę sprzedaży nazywamy cold callingiem. Taka forma sprzedaży nie jest niczym złym pod warunkiem, że szanuje się naszego klienta i traktuje się go jako naszego partnera w biznesie. Aby klient mógł poczuć się komfortowo podczas rozmowy telefonicznej, warto posłużyć się możliwościami technologicznymi, które dają nam dzisiejsze nowoczesne systemy contact center."
+        },
+        {
+          "id": 5047,
+          "score": 0.91884565,
+          "author": "Nikodem Michalak",
+          "date": "2022-12-03T00:00:00",
+          "text": "Równolegle autor podrzuca nam jakieś sceny z agentami służb różnych krajów - nie tylko Amerykanów, ale i Chińczyków, czy nawet Japonii, na terenie której ma odbyć się najbliższe spotkanie szczytu G8. Tajne operacje i ich próby rozgryzienia, zamachy, ofiary, działania w terenie, a potem analizowanie każdego detalu - nie tylko własnych błędów, ale i informacji jakie udało się zdobyć. Kto, za czyje pieniądze, na czyj rozkaz - to wszystko może pomóc służbom w uzyskaniu przewagi, dzięki której politycy ich krajów, mają mocniejsze karty przetargowe w rozmowach. Czego tu nie ma."
+        },
+        {
+          "id": 20,
+          "score": 0.9175925,
+          "author": "Zbigniew Piotrowski",
+          "date": "2021-03-02T00:00:00",
+          "text": "Odpowiednie zarządzanie bazą danych w systemie contact center pozwala firmom wyróżnić się spośród konkurencji. A na tym nam zależy najbardziej, prawda? Przytoczę tutaj codzienną sytuację ze środowiska call center. Co zrobić, gdy ktoś nie odbiera telefonu lub informuje, że nie ma czasu na rozmowę? Odpowiedź na pierwszy rzut oka wydaje się być jasna: zadzwonić jeszcze raz."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+[
+  {
+    "phrase": "ludzie pracujący w zespole",
+    "es_vector": [
+      {
+        "id": 4267,
+        "score": 0.9311105,
+        "text": "W trakcie naszych praktycznych zajęć dominowała praca zespołowa, a pomysły rodziły się podczas burzy mózgów: mnóstwo pytań, analiz, dociekania, kreowania sytuacji i wreszcie sprawdzania w praktyce. Nie ma znaczenia ile masz lat, zajęcia są dla wszystkich, którzy odważą się przekroczyć próg bardzo nowoczesnego budynku. Wspólnie w zespołach przygotowaliśmy idealny świat dla robotów, wykorzystując dostępne wtórne materiały."
+      },
+      {
+        "id": 5349,
+        "score": 0.92821634,
+        "text": "Employer branding, candidate experience i personal branding. Szkolenia i konsultacje dla Liderów i Zespołów Główna O nas Co to Kto to Dla kogo Oni już wiedzą Jak działamy Warsztaty strategiczne Konsultacje eksperckie Książka “Lepszy pracodawca” Kontakt Personal branding dla rekruterów Pracujesz w wewnętrznym dziale HR lub w agencji doradztwa personalnego? Rekrutujesz specjalistów, na których jest duże zapotrzebowanie na rynku?"
+      },
+      {
+        "id": 3874,
+        "score": 0.92777395,
+        "text": "Opinie pracowników w mediach społecznościowych o swojej firmie to jedno z najbardziej wiarygodnych źródeł informacji o pracodawcy. Szacuje się, że osiem na dziesięć osób ufa rekomendacjom szeregowych pracowników, a nie ich szefom. To powód, by starania o wizerunek zacząć od środka firmy."
+      },
+      {
+        "id": 4000,
+        "score": 0.92710364,
+        "text": "Każde z nas trafiło na meeting organizowany przez nieformalną grupę Slackline Warszawa. Jest to instalacja w przestrzeni, gdzie homo sapiens i taśmy koegzystują w doskonałej symbiozie. Co ciekawe, ludzie starają się osiągnąć stan spokoju i relaksacji spacerując po taśmach skądinąd mocno napiętych."
+      },
+      {
+        "id": 5267,
+        "score": 0.926126,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      }
+    ],
+    "qdrant_vector": [
+      {
+        "id": 4267,
+        "score": 0.8624046,
+        "text": "W trakcie naszych praktycznych zajęć dominowała praca zespołowa, a pomysły rodziły się podczas burzy mózgów: mnóstwo pytań, analiz, dociekania, kreowania sytuacji i wreszcie sprawdzania w praktyce. Nie ma znaczenia ile masz lat, zajęcia są dla wszystkich, którzy odważą się przekroczyć próg bardzo nowoczesnego budynku. Wspólnie w zespołach przygotowaliśmy idealny świat dla robotów, wykorzystując dostępne wtórne materiały."
+      },
+      {
+        "id": 5349,
+        "score": 0.8568098,
+        "text": "Employer branding, candidate experience i personal branding. Szkolenia i konsultacje dla Liderów i Zespołów Główna O nas Co to Kto to Dla kogo Oni już wiedzą Jak działamy Warsztaty strategiczne Konsultacje eksperckie Książka “Lepszy pracodawca” Kontakt Personal branding dla rekruterów Pracujesz w wewnętrznym dziale HR lub w agencji doradztwa personalnego? Rekrutujesz specjalistów, na których jest duże zapotrzebowanie na rynku?"
+      },
+      {
+        "id": 3874,
+        "score": 0.85573554,
+        "text": "Opinie pracowników w mediach społecznościowych o swojej firmie to jedno z najbardziej wiarygodnych źródeł informacji o pracodawcy. Szacuje się, że osiem na dziesięć osób ufa rekomendacjom szeregowych pracowników, a nie ich szefom. To powód, by starania o wizerunek zacząć od środka firmy."
+      },
+      {
+        "id": 4000,
+        "score": 0.85321337,
+        "text": "Każde z nas trafiło na meeting organizowany przez nieformalną grupę Slackline Warszawa. Jest to instalacja w przestrzeni, gdzie homo sapiens i taśmy koegzystują w doskonałej symbiozie. Co ciekawe, ludzie starają się osiągnąć stan spokoju i relaksacji spacerując po taśmach skądinąd mocno napiętych."
+      },
+      {
+        "id": 5267,
+        "score": 0.8529185,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      }
+    ],
+    "fts_match_phrase": [],
+    "fts_match": [
+      {
+        "id": 3310,
+        "score": 11.668889,
+        "text": "Wszystkie odbiory techniczne naszych obiektów przebiegają bez problemów. Nasza kadra inżynierów zdominowana jest przez absolwentów Wydziału Budownictwa Politechniki Łódzkiej, ludzi posiadających doświadczenie, dużą wiedzę, ale przede wszystkim pracujących z pasją."
+      },
+      {
+        "id": 2750,
+        "score": 11.509785,
+        "text": "I słusznie. andregru 2021-07-22 22:36 A kto będzie na to rozdawnictwo pracował jak młodzi ludzie będą jak ci na zdjęciu siedzieć w domach ."
+      },
+      {
+        "id": 4001,
+        "score": 9.75536,
+        "text": "Wśród twórców dwutygodnika są doświadczeni eksperci, psycholodzy, pedagodzy i trenerzy rozwoju osobistego, którzy na co dzień pracują z młodymi ludźmi. Głęboko wierzą oni, że stawianie odpowiednich pytań i znajdowanie odpowiedzi jest kluczem do spełnionego, mądrego życia."
+      },
+      {
+        "id": 239,
+        "score": 9.634101,
+        "text": "Miejsce pierwsze należy do zespołu z Technikum Kinematograficzno-Komputerowego im. Krzysztofa Kieślowskiego w Warszawie, którzy wspólnie z opiekunką projektu – Anielą Januś – udowodnili, że warto konfrontować stereotypy z rzeczywistością i wyjść naprzeciw drugiemu człowiekowi. Zespół projektowy odwiedził Ośrodek dla Cudzoziemców na warszawskim Targówku. Spotkanie było finałem całego przedsięwzięcia."
+      },
+      {
+        "id": 4042,
+        "score": 9.621085,
+        "text": "Wiemy doskonale, że największym i najcenniejszym kapitałem firmy są ludzie, dlatego dzięki wysoko wykwalifikowanej kadrze możemy umacniać pozycję na rynku. Dbamy o stałe podnoszenie kwalifikacji naszego zespołu, które w połączeniu z doświadczeniem sprawia, że nasi pracownicy należą do grona wybitnych ekspertów. Zapewniamy kompleksowe usługi, od projektowania aż po montaż i serwis."
+      }
+    ]
+  },
+  {
+    "phrase": "praca psa w policji",
+    "es_vector": [
+      {
+        "id": 4218,
+        "score": 0.9308512,
+        "text": "Strażnicy na miejscu zastali właściciela, który wzburzony był faktem ich przybycia i nie widział nic złego w miejscu przetrzymywania swojego psa. W związku z podejrzeniem popełnienia przestępstwa, jakim jest znęcanie się nad zwierzęciem, sprawę strażnicy przekazali policji. Interwencja służb ma na celu wyjaśnienie okoliczności i ukaranie sprawcy."
+      },
+      {
+        "id": 5267,
+        "score": 0.9233588,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      },
+      {
+        "id": 806,
+        "score": 0.9224266,
+        "text": "Dzisiaj Kila ma 10 miesięcy. Spacery to przyjemność. Skończyło się gryzienie przechodniów po kostkach, agresja wobec innych psów, szarpanie, przeciąganie itp."
+      },
+      {
+        "id": 4219,
+        "score": 0.92059755,
+        "text": "Przy okazji tego zdarzenia służby przypominają, aby reagować, kiedy podejrzewamy, że ktoś znęca się nad zwierzęciem. Zgłoszeń można dokonywać pod numerem Straży Miejskiej, Policji oraz Towarzystwa Opieki nad Zwierzętami. Sprawą mogą zająć się również pracownicy miejskiego schroniska dla zwierząt."
+      },
+      {
+        "id": 4217,
+        "score": 0.92055774,
+        "text": "W sobotę straż miejska dostała nietypowe zgłoszenie, chodziło o możliwość znęcania się nad zwierzęciem. Według informacji przekazanych przez zgłaszającego pies przywiązany był do haka holowniczego samochodu. Zwierzę nie miało dostępu do wody, jedzenia ani tym bardziej schronienia przed zimnem, pomimo panującej minusowej temperatury."
+      }
+    ],
+    "qdrant_vector": [
+      {
+        "id": 4218,
+        "score": 0.8625201,
+        "text": "Strażnicy na miejscu zastali właściciela, który wzburzony był faktem ich przybycia i nie widział nic złego w miejscu przetrzymywania swojego psa. W związku z podejrzeniem popełnienia przestępstwa, jakim jest znęcanie się nad zwierzęciem, sprawę strażnicy przekazali policji. Interwencja służb ma na celu wyjaśnienie okoliczności i ukaranie sprawcy."
+      },
+      {
+        "id": 5267,
+        "score": 0.8474909,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      },
+      {
+        "id": 806,
+        "score": 0.84539616,
+        "text": "Dzisiaj Kila ma 10 miesięcy. Spacery to przyjemność. Skończyło się gryzienie przechodniów po kostkach, agresja wobec innych psów, szarpanie, przeciąganie itp."
+      },
+      {
+        "id": 4219,
+        "score": 0.8416361,
+        "text": "Przy okazji tego zdarzenia służby przypominają, aby reagować, kiedy podejrzewamy, że ktoś znęca się nad zwierzęciem. Zgłoszeń można dokonywać pod numerem Straży Miejskiej, Policji oraz Towarzystwa Opieki nad Zwierzętami. Sprawą mogą zająć się również pracownicy miejskiego schroniska dla zwierząt."
+      },
+      {
+        "id": 4217,
+        "score": 0.8411156,
+        "text": "W sobotę straż miejska dostała nietypowe zgłoszenie, chodziło o możliwość znęcania się nad zwierzęciem. Według informacji przekazanych przez zgłaszającego pies przywiązany był do haka holowniczego samochodu. Zwierzę nie miało dostępu do wody, jedzenia ani tym bardziej schronienia przed zimnem, pomimo panującej minusowej temperatury."
+      }
+    ],
+    "fts_match_phrase": [],
+    "fts_match": [
+      {
+        "id": 4218,
+        "score": 11.319187,
+        "text": "Strażnicy na miejscu zastali właściciela, który wzburzony był faktem ich przybycia i nie widział nic złego w miejscu przetrzymywania swojego psa. W związku z podejrzeniem popełnienia przestępstwa, jakim jest znęcanie się nad zwierzęciem, sprawę strażnicy przekazali policji. Interwencja służb ma na celu wyjaśnienie okoliczności i ukaranie sprawcy."
+      },
+      {
+        "id": 805,
+        "score": 11.218173,
+        "text": "Aneta obserwowała nasze relacje z psem i dokładnie, systematycznie, punkt po punkcie oduczała nas złych zachowań i reakcji. Wszystkie Jej rady i zalecenia sprawdziły się w 100%. Nauczyła nas pracy z psem."
+      },
+      {
+        "id": 3515,
+        "score": 8.32333,
+        "text": "Akwarystyka Chomiki Drapak dla kota Garnitury męskie Info Informacje Kama dla kota Karma Karma dla kota Karma dla pa Karma dla ps Karma dla psa Karma dla psów Karmy dla kotów Karmy dla psów Koty Króliki Kurier Kuweta Legowiska dla psów Legowisko dla psa Motor Sklep zoologiczny Uroda Wynajem busów Warszawa dieta inne szelki transport zoo sklep"
+      },
+      {
+        "id": 2774,
+        "score": 8.317799,
+        "text": "Zniszczony bilbord reklamowy - Nie reagujesz - akceptujesz - Komenda Miejska Policji w Sosnowcu"
+      },
+      {
+        "id": 4286,
+        "score": 8.198028,
+        "text": "Gdy zamierzamy kupić lub zaadoptować szczeniaka, musimy liczyć się z pewnym ryzykiem, że nie będzie on od początku zachowywał się idealnie. Być może będzie wynosił kapcie lub pogryzie ulubioną rzecz. Oduczanie psa załatwiania potrzeb fizjologicznych w domu to proces wymagający czasu i cierpliwości. Należy przygotować się na pracę z nowym członkiem rodziny."
+      }
+    ]
+  },
+  {
+    "phrase": "badania nad semantyką",
+    "es_vector": [
+      {
+        "id": 1030,
+        "score": 0.9324939,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 5236,
+        "score": 0.93138015,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      },
+      {
+        "id": 600,
+        "score": 0.9313595,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 419,
+        "score": 0.93111694,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 5237,
+        "score": 0.9300922,
+        "text": "więcej Akceptuję Zmiany w polityce prywatności. Zgodnie z wymogami prawnymi nałożonymi na nas przez Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE przyjęliśmy nową politykę prywatności, w której wyjaśniamy w jaki sposób zbieramy, przetwarzamy i chronimy wasze dane osobowe. Przypominamy ponadto, że dla prawidłowego działania strony internetowej używamy informacji zapisanych w plikach cookies, korzystamy z nich też do celów statystycznych i reklamowych - również tych profilujących użytkownika wedle jego zainteresowań. Używamy informacji zapisanych za pomocą plików cookies i podobnych technologii w celach technicznych, reklamowych, statystycznych oraz by dostosować Serwis do indywidualnych potrzeb Użytkowników."
+      }
+    ],
+    "qdrant_vector": [
+      {
+        "id": 1030,
+        "score": 0.86498797,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 5236,
+        "score": 0.86288506,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      },
+      {
+        "id": 600,
+        "score": 0.8624485,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 419,
+        "score": 0.86244786,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 5237,
+        "score": 0.85985386,
+        "text": "więcej Akceptuję Zmiany w polityce prywatności. Zgodnie z wymogami prawnymi nałożonymi na nas przez Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE przyjęliśmy nową politykę prywatności, w której wyjaśniamy w jaki sposób zbieramy, przetwarzamy i chronimy wasze dane osobowe. Przypominamy ponadto, że dla prawidłowego działania strony internetowej używamy informacji zapisanych w plikach cookies, korzystamy z nich też do celów statystycznych i reklamowych - również tych profilujących użytkownika wedle jego zainteresowań. Używamy informacji zapisanych za pomocą plików cookies i podobnych technologii w celach technicznych, reklamowych, statystycznych oraz by dostosować Serwis do indywidualnych potrzeb Użytkowników."
+      }
+    ],
+    "fts_match_phrase": [],
+    "fts_match": [
+      {
+        "id": 2042,
+        "score": 10.843365,
+        "text": "Specjalista Chemik: Wykonywanie oznaczeń metodami analizy instrumentalnej (głównie HPLC), przygotowanie odczynników i próbek do badań. Nadzór nad aparaturą kontrolno-pomiarową. Prowadzenie dokumentacji związanej z badaniami."
+      },
+      {
+        "id": 4450,
+        "score": 10.673292,
+        "text": "Program jest obsługiwany przez znany na całym świecie dział badań Child Studies z Uniwersytetu w Linköping, który prowadził badania od lat 1988 w zakresie badań nad dzieckiem i dzieciństwem. Nauczyciele programu są aktywnymi badaczami, co gwarantuje, że najnowocześniejsza wiedza prezentowana jest we wszystkich kursach."
+      },
+      {
+        "id": 5603,
+        "score": 10.1363735,
+        "text": "Środkowoeuropejski Instytut Badań i Analiz Strategicznych CIRSA jest niezależnym think tankiem powołanym dla propagowania i wspierania rozwoju badań nad problematyką funkcjonowania państwa oraz stosunków międzynarodowych. Instytut stawia sobie za szczegółowe cele: wspieranie, prowadzenie oraz propagowanie badań nad funkcjonowaniem współczesnych państw w kontekście politycznym, ekonomicznym, prawnym i społecznym; wspieranie, prowadzenie oraz propagowanie badań nad zagadnieniem geopolityki i rozwoju współczesnych stosunków międzynarodowych; wspieranie, prowadzenie oraz propagowanie badań nad zagadnieniem bezpieczeństwa politycznego, społecznego, ekonomicznego, zdrowotnego, informatycznego we współczesnym świecie; wspieranie, propagowanie oraz rozwój różnych form edukacji, w tym edukacji osób dorosłych, zarówno w formie stacjonarnej jak i kształcenia na odległość, prowadzenie badań i analiz oraz wdrażanie dobrych praktyk w tym zakresie; propagowanie wartości demokratycznych, praw człowieka, idei praworządności, etyki i moralności w polityce i działalności publicznej. Swoje cele Instytut realizuje w szczególności poprzez: organizowanie kongresów, konferencji, sympozjów, seminariów, warsztatów badawczych i paneli dyskusyjnych; wydawanie monografii oraz czasopism; prowadzenie portalu internetowego; publikowanie ekspertyz oraz analiz; prowadzenie działalności informacyjno-promocyjnej i edukacyjno-szkoleniowej; współpracę z władzami samorządowymi, państwowymi i środkami masowego przekazu; współpracę z uczelniami oraz instytucjami o pokrewnym profilu działania z kraju i z zagranicy."
+      },
+      {
+        "id": 3988,
+        "score": 9.445414,
+        "text": "Letizia jako honorowy prezydent organizacji wzięła udział w roboczym spotkaniu Hiszpańskiego Stowarzyszenia Walki z Rakiem. W trakcie spotkania omówiono osiągnięcia i zobowiązania podjęte w minionym roku oraz podsumowano prace nad włączeniem badań przesiewowych do koszyka świadczeń. Stowarzyszenie odnotowało wzrost aktywnych programów wspierających osoby chore na nowotwór i ich rodziny. W ramach funduszy organizacji prowadzone są projekty i badania dotyczące problematyki nowotworowej."
+      },
+      {
+        "id": 2046,
+        "score": 9.389623,
+        "text": "Nad zdefiniowaniem podłoża genetycznego wywołującego oporność na immunoterapię u chorych na niedrobnokomórkowego raka płuca pracuje dr n. med. Marcin Nicoś z Uniwersytetu Medycznego w Lublinie. Jego projekt znalazł się wśród 56 zakwalifikowanych do finansowania w XII edycji konkursu LIDER Narodowego Centrum Badań i Rozwoju."
+      }
+    ]
+  }
+]

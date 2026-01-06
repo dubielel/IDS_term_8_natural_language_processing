@@ -1,0 +1,492 @@
+[
+  {
+    "query": "O czym mówił Tadeusz Rydzyk w Parlamencie Europejskim?",
+    "qdrant": [
+      {
+        "id": 2151,
+        "score": 0.8762051,
+        "author": "Maria Kowalska",
+        "date": "2022-07-06T15:40:33",
+        "text": "W czerwcu w Parlamencie Europejskim wypowiedział o. Tadeusz Rydzyk m.in. takie słowa: \"To skandal, czujemy się wykluczani, jesteśmy dyskryminowani, to jest totalitaryzm\". Słowa te wywołały wściekłość rządu i polityków Platformy Obywatelskiej. Minister spraw zagranicznych Radosław Sikorski wysłał oficjalną notę dyplomatyczną do Watykanu, nie bacząc na to, że naraża się na śmieszność w oczach co uważniejszych obserwatorów."
+      },
+      {
+        "id": 153,
+        "score": 0.83030164,
+        "author": "Hubert Tomaszewski",
+        "date": "2021-03-06T00:00:00",
+        "text": "Jest miłośnikiem dawnych technik fotografii, z których za najpiękniejszą uważa mokry kolodion. Zaprasza Monika Sędzierska W audycji nowy rok szkolny z językiem polskim w Berlinie, rozmowa z przewodnikiem po Berlinie o sytuacji branży turystycznej, felieton skąpany w rzece oraz cykl Encyclopaedia Polonica , w którym przedstawiamy postać Adama Szymczyka i 14. edycję Documenta w Kassel. Dziś w audycji Volker Beck z partii Zielonych o polsko-niemieckim partnerstwie miast i strefach wolnych od LGBT, nowy rok szkolny i trudności z nauczaniem języka polskiego w Północnej Nadrenii–Westfalii oraz rozmowa z Kubą Sienkiewiczem o nowej płycie Elektrycznych Gitar 2020. Zaprasza Monika Sędzierska W audycji rozmowa o sytuacji uchodźców w Berlinie pięć lat po wypowiedzeniu przez kanclerz Markel słynnego zdania Wir schaffen das, felieton o wspieraniu kultury w czasach pandemii oraz cykl lepiej po polsku o rzeczownikach, które mają tylko liczbę pojedynczą. Zaprasza Monika Sędzierska"
+      },
+      {
+        "id": 146,
+        "score": 0.8221444,
+        "author": "Hubert Tomaszewski",
+        "date": "2021-03-06T00:00:00",
+        "text": "W audycji reakcje z Niemiec i UE po katastrofie humanitarnej w Morii oraz kolejny odcinek Encyclopaedia Polonica poświęcony artystce Janinie Klopockiej. Gościem audycji jest Filip Wawrzyniak, architekt, przedsiębiorca i założyciel firmy BerlinGreen. Zaprasza Monika Sędzierska. W audycji Mariusz Szczygieł w Berlinie, wybory do rad integracyjnych w Nadrenii Północnej Westfalii, bezwarunkowy dochód podstawowy w Niemczech oraz Muniek Staszczyk z najnowszą płytą Syn miasta. Zaprasza Monika Sędzierska W audycji kolejna rozmowa o dwujęzycznym wychowaniu dzieci z dr Anną Mróz, felieton o Pop-upach dla rowerzystów w Berlinie oraz błędy w wymowie słów z końcówkami -a i -om wyjaśnia profesor Jerzy Bralczyk."
+      }
+    ],
+    "elasticsearch": [
+      {
+        "id": 2151,
+        "score": 0.9378959,
+        "author": "Maria Kowalska",
+        "date": "2022-07-06T15:40:33",
+        "text": "W czerwcu w Parlamencie Europejskim wypowiedział o. Tadeusz Rydzyk m.in. takie słowa: \"To skandal, czujemy się wykluczani, jesteśmy dyskryminowani, to jest totalitaryzm\". Słowa te wywołały wściekłość rządu i polityków Platformy Obywatelskiej. Minister spraw zagranicznych Radosław Sikorski wysłał oficjalną notę dyplomatyczną do Watykanu, nie bacząc na to, że naraża się na śmieszność w oczach co uważniejszych obserwatorów."
+      },
+      {
+        "id": 153,
+        "score": 0.9148786,
+        "author": "Hubert Tomaszewski",
+        "date": "2021-03-06T00:00:00",
+        "text": "Jest miłośnikiem dawnych technik fotografii, z których za najpiękniejszą uważa mokry kolodion. Zaprasza Monika Sędzierska W audycji nowy rok szkolny z językiem polskim w Berlinie, rozmowa z przewodnikiem po Berlinie o sytuacji branży turystycznej, felieton skąpany w rzece oraz cykl Encyclopaedia Polonica , w którym przedstawiamy postać Adama Szymczyka i 14. edycję Documenta w Kassel. Dziś w audycji Volker Beck z partii Zielonych o polsko-niemieckim partnerstwie miast i strefach wolnych od LGBT, nowy rok szkolny i trudności z nauczaniem języka polskiego w Północnej Nadrenii–Westfalii oraz rozmowa z Kubą Sienkiewiczem o nowej płycie Elektrycznych Gitar 2020. Zaprasza Monika Sędzierska W audycji rozmowa o sytuacji uchodźców w Berlinie pięć lat po wypowiedzeniu przez kanclerz Markel słynnego zdania Wir schaffen das, felieton o wspieraniu kultury w czasach pandemii oraz cykl lepiej po polsku o rzeczownikach, które mają tylko liczbę pojedynczą. Zaprasza Monika Sędzierska"
+      },
+      {
+        "id": 146,
+        "score": 0.91119754,
+        "author": "Hubert Tomaszewski",
+        "date": "2021-03-06T00:00:00",
+        "text": "W audycji reakcje z Niemiec i UE po katastrofie humanitarnej w Morii oraz kolejny odcinek Encyclopaedia Polonica poświęcony artystce Janinie Klopockiej. Gościem audycji jest Filip Wawrzyniak, architekt, przedsiębiorca i założyciel firmy BerlinGreen. Zaprasza Monika Sędzierska. W audycji Mariusz Szczygieł w Berlinie, wybory do rad integracyjnych w Nadrenii Północnej Westfalii, bezwarunkowy dochód podstawowy w Niemczech oraz Muniek Staszczyk z najnowszą płytą Syn miasta. Zaprasza Monika Sędzierska W audycji kolejna rozmowa o dwujęzycznym wychowaniu dzieci z dr Anną Mróz, felieton o Pop-upach dla rowerzystów w Berlinie oraz błędy w wymowie słów z końcówkami -a i -om wyjaśnia profesor Jerzy Bralczyk."
+      }
+    ]
+  },
+  {
+    "query": "Jaką szkołę ukończył Janusz Skowron?",
+    "qdrant": [
+      {
+        "id": 3023,
+        "score": 0.90543604,
+        "author": "Kamil Zając",
+        "date": "2020-05-27T12:05:10",
+        "text": "Janusz Skowron ( ur. 23.05.1957, zm. 27.02.2019) Ukończył Szkołę Muzyczną II stopnia im. Józefa Elsnera w Warszawie, w klasie organów."
+      },
+      {
+        "id": 990,
+        "score": 0.8168617,
+        "author": "Alicja Olszewska",
+        "date": "2021-03-06T00:00:00",
+        "text": "W 1897 r. kończy gimnazjum im. Nowodworskiego w Krakowie. Następnie odbywa służbę wojskową w Szkole Jednorocznych Ochotników. W 1898 r. rozpoczyna studia w Politechnice Lwowskiej, a w 1900 r. zawiera związek małżeński z Józefą z Jaroszów. W 1901 r. przenosi się na dalsze studia do Politechniki Wiedeńskiej."
+      },
+      {
+        "id": 2470,
+        "score": 0.81654954,
+        "author": "Aleksandra Pawłowska",
+        "date": "2018-12-18T15:48:30",
+        "text": "aktor Teatru Ateneum w Warszawie. Ukończył Państwową Wyższą Szkołę Teatralną w Krakowie, wydz."
+      }
+    ],
+    "elasticsearch": [
+      {
+        "id": 3023,
+        "score": 0.9527143,
+        "author": "Kamil Zając",
+        "date": "2020-05-27T12:05:10",
+        "text": "Janusz Skowron ( ur. 23.05.1957, zm. 27.02.2019) Ukończył Szkołę Muzyczną II stopnia im. Józefa Elsnera w Warszawie, w klasie organów."
+      },
+      {
+        "id": 2470,
+        "score": 0.9088285,
+        "author": "Aleksandra Pawłowska",
+        "date": "2018-12-18T15:48:30",
+        "text": "aktor Teatru Ateneum w Warszawie. Ukończył Państwową Wyższą Szkołę Teatralną w Krakowie, wydz."
+      },
+      {
+        "id": 990,
+        "score": 0.9083024,
+        "author": "Alicja Olszewska",
+        "date": "2021-03-06T00:00:00",
+        "text": "W 1897 r. kończy gimnazjum im. Nowodworskiego w Krakowie. Następnie odbywa służbę wojskową w Szkole Jednorocznych Ochotników. W 1898 r. rozpoczyna studia w Politechnice Lwowskiej, a w 1900 r. zawiera związek małżeński z Józefą z Jaroszów. W 1901 r. przenosi się na dalsze studia do Politechniki Wiedeńskiej."
+      }
+    ]
+  },
+  {
+    "query": "Kto jest jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej?",
+    "qdrant": [
+      {
+        "id": 3830,
+        "score": 0.84230995,
+        "author": "Szymon Olszewski",
+        "date": "2022-11-30T00:00:00",
+        "text": "Agustin Egurrola pozostaje jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej. Jest założycielem największej, a zarazem najbardziej nowoczesnej sieci szkół tańca w Polsce. To właśnie dzięki jego pasji powstała szkoła na Warszawskiej Ochocie. Ta agencja taneczna pozwala zarówno tancerzom profesjonalnym, jak i adeptom tańca na rozwój swoich umiejętności i talentów."
+      },
+      {
+        "id": 4783,
+        "score": 0.81675303,
+        "author": "Julia Malinowska",
+        "date": "2022-12-08T00:00:00",
+        "text": "Rogucki, znany też jako aktor i juror, zauważa: \"Wiem, że są ludzie, którzy bardzo chcą nas podzielić\" i dlatego nawołuje do zgody narodowej, by każdy mógł rozmawiać z każdym. Zagraliśmy w talent-show i...? Co naprawdę daje występ w telewizyjnym programie Do walki o sławę i popularność już za chwilę staną znów dziesiątki muzyków. Bo przykłady artystów, którzy wystartowali m.in. w \"X-Factor\", \"The Voice of Poland\", \"Must Be The Music\", czy \"Idolu\" i zrobili karierę rozpalają wyobraźnię. Co oprócz sławnych jurorów mamy dzięki talent-shows?"
+      },
+      {
+        "id": 6251,
+        "score": 0.81674767,
+        "author": "Maria Kowalska",
+        "date": null,
+        "text": "Artysta plastyk, charakteryzator, bodypainter, fotograf, grafik i reżyser teatru tańca. Na koncie ma ponad 30 wystaw z fotografii i malarstwa a także sztuk performatywnych. A jako charakteryzator udziela się w produkcjach filmowych."
+      }
+    ],
+    "elasticsearch": [
+      {
+        "id": 3830,
+        "score": 0.92175496,
+        "author": "Szymon Olszewski",
+        "date": "2022-11-30T00:00:00",
+        "text": "Agustin Egurrola pozostaje jedną z najbardziej rozpoznawalnych twarzy w branży tanecznej. Jest założycielem największej, a zarazem najbardziej nowoczesnej sieci szkół tańca w Polsce. To właśnie dzięki jego pasji powstała szkoła na Warszawskiej Ochocie. Ta agencja taneczna pozwala zarówno tancerzom profesjonalnym, jak i adeptom tańca na rozwój swoich umiejętności i talentów."
+      },
+      {
+        "id": 6251,
+        "score": 0.9091331,
+        "author": "Maria Kowalska",
+        "date": null,
+        "text": "Artysta plastyk, charakteryzator, bodypainter, fotograf, grafik i reżyser teatru tańca. Na koncie ma ponad 30 wystaw z fotografii i malarstwa a także sztuk performatywnych. A jako charakteryzator udziela się w produkcjach filmowych."
+      },
+      {
+        "id": 4783,
+        "score": 0.909004,
+        "author": "Julia Malinowska",
+        "date": "2022-12-08T00:00:00",
+        "text": "Rogucki, znany też jako aktor i juror, zauważa: \"Wiem, że są ludzie, którzy bardzo chcą nas podzielić\" i dlatego nawołuje do zgody narodowej, by każdy mógł rozmawiać z każdym. Zagraliśmy w talent-show i...? Co naprawdę daje występ w telewizyjnym programie Do walki o sławę i popularność już za chwilę staną znów dziesiątki muzyków. Bo przykłady artystów, którzy wystartowali m.in. w \"X-Factor\", \"The Voice of Poland\", \"Must Be The Music\", czy \"Idolu\" i zrobili karierę rozpalają wyobraźnię. Co oprócz sławnych jurorów mamy dzięki talent-shows?"
+      }
+    ]
+  },
+  {
+    "query": "Jaki samolot w barwach PLL LOT, wylądował na warszawskim Lotnisku Chopina?",
+    "qdrant": [
+      {
+        "id": 4337,
+        "score": 0.8963125,
+        "author": "Filip Pawlak",
+        "date": "2020-09-25T00:00:00",
+        "text": "Pierwszy z sześciu zamówionych, nowoczesnych samolotów Boeing 737 MAX 8 w barwach PLL LOT, wylądował w sobotę po godz. 14:00 na warszawskim Lotnisku Chopina. To najnowocześniejszy samolot wąskokadłubowy świata. LOT będzie nim obsługiwał połączenia krótkiego i średniego zasięgu. Maszyna przyleciała do Warszawy prosto z fabryki Boeinga w Renton niedaleko Seattle w Stanach Zjednoczonych."
+      },
+      {
+        "id": 419,
+        "score": 0.81466234,
+        "author": "Grzegorz Mazur",
+        "date": "2022-12-05T00:00:00",
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 2994,
+        "score": 0.813291,
+        "author": "Michalina Szewczyk",
+        "date": "2021-03-07T08:02:59+00:00",
+        "text": "Strona korzysta z cookies do celów statystycznych i reklamowych (usługi Google). Więcej informacji o cookies i ustawieniach przeglądarki TUTAJ [akceptuję - zamknij]"
+      }
+    ],
+    "elasticsearch": [
+      {
+        "id": 4337,
+        "score": 0.9480231,
+        "author": "Filip Pawlak",
+        "date": "2020-09-25T00:00:00",
+        "text": "Pierwszy z sześciu zamówionych, nowoczesnych samolotów Boeing 737 MAX 8 w barwach PLL LOT, wylądował w sobotę po godz. 14:00 na warszawskim Lotnisku Chopina. To najnowocześniejszy samolot wąskokadłubowy świata. LOT będzie nim obsługiwał połączenia krótkiego i średniego zasięgu. Maszyna przyleciała do Warszawy prosto z fabryki Boeinga w Renton niedaleko Seattle w Stanach Zjednoczonych."
+      },
+      {
+        "id": 2994,
+        "score": 0.90735126,
+        "author": "Michalina Szewczyk",
+        "date": "2021-03-07T08:02:59+00:00",
+        "text": "Strona korzysta z cookies do celów statystycznych i reklamowych (usługi Google). Więcej informacji o cookies i ustawieniach przeglądarki TUTAJ [akceptuję - zamknij]"
+      },
+      {
+        "id": 419,
+        "score": 0.9073094,
+        "author": "Grzegorz Mazur",
+        "date": "2022-12-05T00:00:00",
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      }
+    ]
+  },
+  {
+    "query": "Prezydent",
+    "qdrant": [
+      {
+        "id": 1030,
+        "score": 0.83351684,
+        "author": "Szymon Olszewski",
+        "date": "2022-11-30T00:00:00",
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 419,
+        "score": 0.8296153,
+        "author": "Grzegorz Mazur",
+        "date": "2022-12-05T00:00:00",
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 4770,
+        "score": 0.82643306,
+        "author": "Elżbieta Szymańska",
+        "date": "2021-12-04T00:00:00",
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      }
+    ],
+    "elasticsearch": [
+      {
+        "id": 1030,
+        "score": 0.9166161,
+        "author": "Szymon Olszewski",
+        "date": "2022-11-30T00:00:00",
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 419,
+        "score": 0.9150125,
+        "author": "Grzegorz Mazur",
+        "date": "2022-12-05T00:00:00",
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 4770,
+        "score": 0.91288495,
+        "author": "Elżbieta Szymańska",
+        "date": "2021-12-04T00:00:00",
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      }
+    ]
+  },
+  {
+    "query": "Ministerstwo Zdrowia",
+    "qdrant": [
+      {
+        "id": 2606,
+        "score": 0.84532535,
+        "author": "Michał Lewandowski",
+        "date": "2022-05-19T16:19:43",
+        "text": "Stery zespołu obejmuje wiceminister Kraska\nprzewodniczący - Waldemar Kraska, sekretarz stanu w Ministerstwie Zdrowia; zastępca przewodniczącego - Dariusz Poznański, dyrektor Departamentu Zdrowia Publicznego w Ministerstwie Zdrowia; zastępca przewodniczącego - dr hab. Grzegorz Juszczyk, dyrektor Narodowego Instytutu Zdrowia Publicznego – Państwowego Zakładu Higieny\nsekretarz (przedstawiciel Departamentu Zdrowia Publicznego w Ministerstwie Zdrowia) i 10 członków: konsultant krajowy w dziedzinie zdrowia publicznego oraz przedstawiciele: Departamentu Oceny Inwestycji w Ministerstwie Zdrowia, Departamentu Innowacji w Ministerstwie Zdrowia, Biura Komunikacji w Ministerstwie Zdrowia, Narodowego Funduszu Zdrowia, Centrum e-Zdrowia, Narodowego Instytutu Zdrowia Publicznego – PZH – Państwowego Instytutu Badawczego, Narodowego Instytutu Onkologii im. Marii Skłodowskiej-Curie Państwowego Instytutu Badawczego, Narodowego Instytutu Kardiologii im. Stefana kard."
+      },
+      {
+        "id": 5267,
+        "score": 0.84413016,
+        "author": "Halina Kaczmarek",
+        "date": "2021-12-04T00:00:00",
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      },
+      {
+        "id": 6238,
+        "score": 0.8422778,
+        "author": "Aleksander Nowicki",
+        "date": "2021-02-25T00:00:00",
+        "text": "Jeśli miało się bliższy kontakt z daną osobą, Urząd ds. Zdrowia bezpośrednio się z Tobą skontaktuje i skieruje Cię na kwarantannę, podczas której nadal będzie wypłacane Ci wynagrodzenie. Jeżeli ryzyko zarażenia zostało oficjalnie stwierdzone dla danego regionu przez władze, to nie musisz podróżować do tych regionów."
+      }
+    ],
+    "elasticsearch": [
+      {
+        "id": 2606,
+        "score": 0.92235947,
+        "author": "Michał Lewandowski",
+        "date": "2022-05-19T16:19:43",
+        "text": "Stery zespołu obejmuje wiceminister Kraska\nprzewodniczący - Waldemar Kraska, sekretarz stanu w Ministerstwie Zdrowia; zastępca przewodniczącego - Dariusz Poznański, dyrektor Departamentu Zdrowia Publicznego w Ministerstwie Zdrowia; zastępca przewodniczącego - dr hab. Grzegorz Juszczyk, dyrektor Narodowego Instytutu Zdrowia Publicznego – Państwowego Zakładu Higieny\nsekretarz (przedstawiciel Departamentu Zdrowia Publicznego w Ministerstwie Zdrowia) i 10 członków: konsultant krajowy w dziedzinie zdrowia publicznego oraz przedstawiciele: Departamentu Oceny Inwestycji w Ministerstwie Zdrowia, Departamentu Innowacji w Ministerstwie Zdrowia, Biura Komunikacji w Ministerstwie Zdrowia, Narodowego Funduszu Zdrowia, Centrum e-Zdrowia, Narodowego Instytutu Zdrowia Publicznego – PZH – Państwowego Instytutu Badawczego, Narodowego Instytutu Onkologii im. Marii Skłodowskiej-Curie Państwowego Instytutu Badawczego, Narodowego Instytutu Kardiologii im. Stefana kard."
+      },
+      {
+        "id": 5267,
+        "score": 0.9218638,
+        "author": "Halina Kaczmarek",
+        "date": "2021-12-04T00:00:00",
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      },
+      {
+        "id": 600,
+        "score": 0.9211539,
+        "author": "Piotr Nowak",
+        "date": "2022-12-07T00:00:00",
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      }
+    ]
+  },
+  {
+    "query": "TVP",
+    "qdrant": [
+      {
+        "id": 2843,
+        "score": 0.8311113,
+        "author": "Nikodem Michalak",
+        "date": "2022-12-05T18:29:13+00:00",
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 2672,
+        "score": 0.82587874,
+        "author": "Dorota Król",
+        "date": "2021-03-01T01:53:44",
+        "text": "I jeszcze miedzy programami informacyjnymi wsadzili jakiegoś kopciucha Post autor: doktorfaustus1 » (pt) 22 gru 2006, 9:52\nRzeczywiście TVP2 powinna mieć pasma regionalne - np od 16 do 17 i coś od 8 do 9 rano."
+      },
+      {
+        "id": 497,
+        "score": 0.824479,
+        "author": "Zuzanna Stępień",
+        "date": "2022-11-28T00:00:00",
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      }
+    ],
+    "elasticsearch": [
+      {
+        "id": 2843,
+        "score": 0.9151406,
+        "author": "Nikodem Michalak",
+        "date": "2022-12-05T18:29:13+00:00",
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 2672,
+        "score": 0.91302,
+        "author": "Dorota Król",
+        "date": "2021-03-01T01:53:44",
+        "text": "I jeszcze miedzy programami informacyjnymi wsadzili jakiegoś kopciucha Post autor: doktorfaustus1 » (pt) 22 gru 2006, 9:52\nRzeczywiście TVP2 powinna mieć pasma regionalne - np od 16 do 17 i coś od 8 do 9 rano."
+      },
+      {
+        "id": 497,
+        "score": 0.9120295,
+        "author": "Zuzanna Stępień",
+        "date": "2022-11-28T00:00:00",
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      }
+    ]
+  },
+  {
+    "query": "Kraków",
+    "qdrant": [
+      {
+        "id": 4770,
+        "score": 0.85396355,
+        "author": "Elżbieta Szymańska",
+        "date": "2021-12-04T00:00:00",
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 419,
+        "score": 0.8495214,
+        "author": "Grzegorz Mazur",
+        "date": "2022-12-05T00:00:00",
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 3644,
+        "score": 0.8450061,
+        "author": "Gabriel Szewczyk",
+        "date": "2020-08-06T21:11:39",
+        "text": "Niezależn\nDodane: 09-03-2020 14:11 Czy jest nowe prawo jak zobaczyć taniec w Krakowie?"
+      }
+    ],
+    "elasticsearch": [
+      {
+        "id": 4770,
+        "score": 0.92689466,
+        "author": "Elżbieta Szymańska",
+        "date": "2021-12-04T00:00:00",
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 419,
+        "score": 0.9246758,
+        "author": "Grzegorz Mazur",
+        "date": "2022-12-05T00:00:00",
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 3644,
+        "score": 0.92273736,
+        "author": "Gabriel Szewczyk",
+        "date": "2020-08-06T21:11:39",
+        "text": "Niezależn\nDodane: 09-03-2020 14:11 Czy jest nowe prawo jak zobaczyć taniec w Krakowie?"
+      }
+    ]
+  },
+  {
+    "query": "Jakie wydarzenia historyczne są opisane? Czy w tych wydarzeniach była mowa o drugiej wojnie światowej? Jaka była rola Polski w tych wydarzeniach?",
+    "qdrant": [
+      {
+        "id": 1857,
+        "score": 0.8633009,
+        "author": "Ewa Zielińska",
+        "date": "2022-05-22T06:39:06",
+        "text": "Wiele faktów potwierdza, że czas akcji to **wiek XIX**, o czym świadczą m.in. bardzo popularne w tym czasie **katarynki**, kojarzące się z krajobrazem ówczesnej Warszawy, a także wspomnienie o aktorce **Helenie Modrzejewskiej**. Pan Tomasz, główny bohater noweli, jest wprowadzany poprzez wypowiedzi trzecioosobowego narratora, który ujawnia, jak sybaryta i egoista **przeradza się w humanistę**."
+      },
+      {
+        "id": 4980,
+        "score": 0.85295045,
+        "author": "Zuzanna Stępień",
+        "date": "2023-06-04T00:00:00",
+        "text": "Na naszej stronie jest mnóstwo opisów krajów, zdjęć a także porównań. Są opisane zabytki, a także miejsca warte zobaczenia. Zaplanuj wczasy razem z naszą witryną."
+      },
+      {
+        "id": 4246,
+        "score": 0.8518524,
+        "author": "Hubert Tomaszewski",
+        "date": "2021-03-08T00:00:00",
+        "text": "Nasi musieli w milczeniu przeżywać obrazy zbrodni, jakie na zawsze zostały przed ich oczyma. Niektórym tylko starczyło sił do walki o prawdę. A książka? Pokazuje zło wojny bardziej dosadnie niż jakakolwiek, którą czytałem do tej pory. Może dlatego, że przez pryzmat tych delikatnych istot, które przecież stworzone zostały do miłości, rodzenia i wychowywania dzieci."
+      }
+    ],
+    "elasticsearch": [
+      {
+        "id": 1857,
+        "score": 0.93176913,
+        "author": "Ewa Zielińska",
+        "date": "2022-05-22T06:39:06",
+        "text": "Wiele faktów potwierdza, że czas akcji to **wiek XIX**, o czym świadczą m.in. bardzo popularne w tym czasie **katarynki**, kojarzące się z krajobrazem ówczesnej Warszawy, a także wspomnienie o aktorce **Helenie Modrzejewskiej**. Pan Tomasz, główny bohater noweli, jest wprowadzany poprzez wypowiedzi trzecioosobowego narratora, który ujawnia, jak sybaryta i egoista **przeradza się w humanistę**."
+      },
+      {
+        "id": 4980,
+        "score": 0.92627466,
+        "author": "Zuzanna Stępień",
+        "date": "2023-06-04T00:00:00",
+        "text": "Na naszej stronie jest mnóstwo opisów krajów, zdjęć a także porównań. Są opisane zabytki, a także miejsca warte zobaczenia. Zaplanuj wczasy razem z naszą witryną."
+      },
+      {
+        "id": 4246,
+        "score": 0.9260175,
+        "author": "Hubert Tomaszewski",
+        "date": "2021-03-08T00:00:00",
+        "text": "Nasi musieli w milczeniu przeżywać obrazy zbrodni, jakie na zawsze zostały przed ich oczyma. Niektórym tylko starczyło sił do walki o prawdę. A książka? Pokazuje zło wojny bardziej dosadnie niż jakakolwiek, którą czytałem do tej pory. Może dlatego, że przez pryzmat tych delikatnych istot, które przecież stworzone zostały do miłości, rodzenia i wychowywania dzieci."
+      }
+    ]
+  },
+  {
+    "query": "Jakie dyscypliny sportowe są popularne w Polsce? Czy wśród nich królują sporty letnie czy zimowe? Czy częściej jest mowa o sportach drużynowych czy indywidualnych?",
+    "qdrant": [
+      {
+        "id": 3014,
+        "score": 0.8649607,
+        "author": "Mateusz Wojciechowski",
+        "date": "2021-03-05T01:21:16+00:00",
+        "text": "Zima to piękny czas, kiedy możemy cieszyć się śniegiem oraz uprawiać wiele sportów na górskich stokach. Dyscyplin jest naprawdę dużo, a każda z nich daje niezapomniane wrażenia i przeżycia. Narciarstwo, w tym zjazdy, bieganie, snowboard, a nawet, czemu nie saneczkarstwo mogą sprawić radość i być naszą pasją czy odskocznią od codziennych zajęć."
+      },
+      {
+        "id": 4590,
+        "score": 0.8546247,
+        "author": "Iga Walczak",
+        "date": "2021-10-03T00:00:00",
+        "text": "Informujemy o przedsięwzięciach kulturalnych i sportowych. Transmitujemy mecze piłkarskie i inne ważne wydarzenia sportowe. Muzyka, którą gramy, to łagodne brzmienie rockowo-popowe, z dodatkiem chilloutu. Prezentujemy też dużo muzyki polskiej, a w programach autorskich różnorodne brzmienia - od metalu przez muzykę alternatywną, rockową, jazzową po muzykę klasyczną"
+      },
+      {
+        "id": 292,
+        "score": 0.85293144,
+        "author": "Laura Rutkowska",
+        "date": "2022-12-01T00:00:00",
+        "text": "W poprzednich dwóch częściach próbowałem przybliżyć częste, dokuczliwe lub nawet groźne dla życia i zdrowia zaburzenia trapiące sportowców dyscyplin drużynowych. W częściach kolejnych skupię uwagę na sposobach zapobiegania i walki z nimi. Z odwodnieniem walka wydawać się może prosta, niestety wcale tak nie jest."
+      }
+    ],
+    "elasticsearch": [
+      {
+        "id": 3014,
+        "score": 0.932358,
+        "author": "Mateusz Wojciechowski",
+        "date": "2021-03-05T01:21:16+00:00",
+        "text": "Zima to piękny czas, kiedy możemy cieszyć się śniegiem oraz uprawiać wiele sportów na górskich stokach. Dyscyplin jest naprawdę dużo, a każda z nich daje niezapomniane wrażenia i przeżycia. Narciarstwo, w tym zjazdy, bieganie, snowboard, a nawet, czemu nie saneczkarstwo mogą sprawić radość i być naszą pasją czy odskocznią od codziennych zajęć."
+      },
+      {
+        "id": 4590,
+        "score": 0.92712784,
+        "author": "Iga Walczak",
+        "date": "2021-10-03T00:00:00",
+        "text": "Informujemy o przedsięwzięciach kulturalnych i sportowych. Transmitujemy mecze piłkarskie i inne ważne wydarzenia sportowe. Muzyka, którą gramy, to łagodne brzmienie rockowo-popowe, z dodatkiem chilloutu. Prezentujemy też dużo muzyki polskiej, a w programach autorskich różnorodne brzmienia - od metalu przez muzykę alternatywną, rockową, jazzową po muzykę klasyczną"
+      },
+      {
+        "id": 292,
+        "score": 0.9263388,
+        "author": "Laura Rutkowska",
+        "date": "2022-12-01T00:00:00",
+        "text": "W poprzednich dwóch częściach próbowałem przybliżyć częste, dokuczliwe lub nawet groźne dla życia i zdrowia zaburzenia trapiące sportowców dyscyplin drużynowych. W częściach kolejnych skupię uwagę na sposobach zapobiegania i walki z nimi. Z odwodnieniem walka wydawać się może prosta, niestety wcale tak nie jest."
+      }
+    ]
+  }
+]

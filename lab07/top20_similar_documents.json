@@ -1,0 +1,482 @@
+[
+  {
+    "key": "(1733, 1787)",
+    "similarity": 0.98112863,
+    "document_1": {
+      "id": 1733,
+      "text": "grupa testu A i B \"Krajobrazy świata\" sprawdzian po dziale 4..",
+      "date": "2021-05-18T02:53:50",
+      "sentiment": "neutralny",
+      "style": "urzędowy",
+      "category": "forum",
+      "text_length": 62,
+      "author": "Franciszek Adamczyk"
+    },
+    "document_2": {
+      "id": 1787,
+      "text": "grupa testu A i B \"Poznajemy krajobrazy nizin\" sprawdzian po dziale 4..",
+      "date": "2022-12-10T08:19:25+00:00",
+      "sentiment": "neutralny",
+      "style": "urzędowy",
+      "category": "forum",
+      "text_length": 71,
+      "author": "Amelia Pawlak"
+    }
+  },
+  {
+    "key": "(4244, 4248)",
+    "similarity": 0.9805262,
+    "document_1": {
+      "id": 4244,
+      "text": "Zachodniopomorski Urząd Wojewódzki w Szczecinie poszukuje kandydatów na stanowisko inspektora wojewódzkiego do spraw kontroli i nadzoru. Do głównych zadań należeć będzie kontrolowanie działalności organów administracji geodezyjnej, rozpatrywanie skarg oraz wydawanie dzienników praktyki zawodowej. Wymagane są uprawnienia zawodowe z dziedziny geodezji i kartografii, znajomość przepisów prawa oraz doświadczenie w administracji publicznej.",
+      "date": "2021-03-02T00:00:00",
+      "sentiment": "neutralny",
+      "style": "urzędowy",
+      "category": "news",
+      "text_length": 439,
+      "author": "Gabriel Szewczyk"
+    },
+    "document_2": {
+      "id": 4248,
+      "text": "Zachodniopomorski Urząd Wojewódzki w Szczecinie poszukuje kandydatów na stanowisko inspektora wojewódzkiego do spraw kontroli i nadzoru w Wojewódzkiej Inspekcji Geodezyjnej i Kartograficznej. Aplikacje można składać do 14 października. Do obowiązków należy między innymi kontrolowanie działalności organów administracji geodezyjnej i kartograficznej w zakresie przestrzegania przepisów oraz rozpatrywanie skarg i wniosków.",
+      "date": "2021-03-02T00:00:00",
+      "sentiment": "neutralny",
+      "style": "urzędowy",
+      "category": "news",
+      "text_length": 422,
+      "author": "Sebastian Zalewski"
+    }
+  },
+  {
+    "key": "(6275, 6276)",
+    "similarity": 0.97855484,
+    "document_1": {
+      "id": 6275,
+      "text": "Dla każdego odpowiedzialnego rodzica bezpieczeństwo dziecka jest najważniejsze. Wysokiej jakości zabezpieczenia do mebli powstały z myślą o najmłodszych pociechach, które aktywnie eksplorują swoje najbliższe otoczenie. Mają nieskomplikowaną budowę, a ich założenie jest niezwykle proste.",
+      "date": "2021-10-19T00:00:00",
+      "sentiment": "pozytywny",
+      "style": "reklamowy",
+      "category": "handlowy",
+      "text_length": 287,
+      "author": "Grażyna Jabłońska"
+    },
+    "document_2": {
+      "id": 6276,
+      "text": "Dla każdego odpowiedzialnego rodzica bezpieczeństwo dziecka jest najważniejsze. Wysokiej jakości zabezpieczenia do mebli powstały z myślą o najmłodszych pociechach, które aktywnie eksplorują swoje najbliższe otoczenie. Zabezpieczenia montowane są za pomocą wytrzymałej taśmy, dzięki czemu nie uszkodzą powierzchni mebli.",
+      "date": "2021-10-19T00:00:00",
+      "sentiment": "pozytywny",
+      "style": "reklamowy",
+      "category": "handlowy",
+      "text_length": 320,
+      "author": "Grażyna Jabłońska"
+    }
+  },
+  {
+    "key": "(4729, 4730)",
+    "similarity": 0.9777586,
+    "document_1": {
+      "id": 4729,
+      "text": "Osoby najlepiej zarabiające mogą wynajmować namioty eventowe nawet na okres kilku tygodni, organizując w tym czasie na ich terenie wiele różnych przyjęć. Okres wynajmu namiotów eventowych. Namioty eventowe mogą być wynajmowane na różne okresy czasu.",
+      "date": "2021-12-05T00:00:00",
+      "sentiment": "neutralny",
+      "style": "publicystyczny",
+      "category": "handlowy",
+      "text_length": 249,
+      "author": "Szymon Olszewski"
+    },
+    "document_2": {
+      "id": 4730,
+      "text": "Okresy takiego wynajmu są uzależnione nie tylko od samej umowy na wynajem, ale również od środków finansowych posiadanych przez konkretne osoby. Dlatego osoby najlepiej zarabiające mogą wynajmować namioty eventowe nawet na okres kilku tygodni, organizując w tym czasie na ich terenie wiele różnych przyjęć i spotkań biznesowych. Mogą one przed wynajęciem konkretnego namiotu eventowego skorzystać z wielu różnych namiotów i stron internetowych prezentujących konkretne produkty namiotowe.",
+      "date": "2021-12-05T00:00:00",
+      "sentiment": "neutralny",
+      "style": "publicystyczny",
+      "category": "handlowy",
+      "text_length": 488,
+      "author": "Szymon Olszewski"
+    }
+  },
+  {
+    "key": "(495, 5237)",
+    "similarity": 0.96752316,
+    "document_1": {
+      "id": 495,
+      "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii.",
+      "date": "2022-11-28T00:00:00",
+      "sentiment": "neutralny",
+      "style": "urzędowy",
+      "category": "handlowy",
+      "text_length": 301,
+      "author": "Zuzanna Stępień"
+    },
+    "document_2": {
+      "id": 5237,
+      "text": "więcej Akceptuję Zmiany w polityce prywatności. Zgodnie z wymogami prawnymi nałożonymi na nas przez Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE przyjęliśmy nową politykę prywatności, w której wyjaśniamy w jaki sposób zbieramy, przetwarzamy i chronimy wasze dane osobowe. Przypominamy ponadto, że dla prawidłowego działania strony internetowej używamy informacji zapisanych w plikach cookies, korzystamy z nich też do celów statystycznych i reklamowych - również tych profilujących użytkownika wedle jego zainteresowań. Używamy informacji zapisanych za pomocą plików cookies i podobnych technologii w celach technicznych, reklamowych, statystycznych oraz by dostosować Serwis do indywidualnych potrzeb Użytkowników.",
+      "date": "2022-12-08T00:00:00",
+      "sentiment": "neutralny",
+      "style": "urzędowy",
+      "category": "urzędowy",
+      "text_length": 917,
+      "author": "Mikołaj Górski"
+    }
+  },
+  {
+    "key": "(5237, 5267)",
+    "similarity": 0.96701723,
+    "document_1": {
+      "id": 5237,
+      "text": "więcej Akceptuję Zmiany w polityce prywatności. Zgodnie z wymogami prawnymi nałożonymi na nas przez Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE przyjęliśmy nową politykę prywatności, w której wyjaśniamy w jaki sposób zbieramy, przetwarzamy i chronimy wasze dane osobowe. Przypominamy ponadto, że dla prawidłowego działania strony internetowej używamy informacji zapisanych w plikach cookies, korzystamy z nich też do celów statystycznych i reklamowych - również tych profilujących użytkownika wedle jego zainteresowań. Używamy informacji zapisanych za pomocą plików cookies i podobnych technologii w celach technicznych, reklamowych, statystycznych oraz by dostosować Serwis do indywidualnych potrzeb Użytkowników.",
+      "date": "2022-12-08T00:00:00",
+      "sentiment": "neutralny",
+      "style": "urzędowy",
+      "category": "urzędowy",
+      "text_length": 917,
+      "author": "Mikołaj Górski"
+    },
+    "document_2": {
+      "id": 5267,
+      "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE.",
+      "date": "2021-12-04T00:00:00",
+      "sentiment": "pozytywny",
+      "style": "publicystyczny",
+      "category": "news",
+      "text_length": 561,
+      "author": "Halina Kaczmarek"
+    }
+  },
+  {
+    "key": "(5236, 5267)",
+    "similarity": 0.96264744,
+    "document_1": {
+      "id": 5236,
+      "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu.",
+      "date": "2022-12-08T00:00:00",
+      "sentiment": "neutralny",
+      "style": "urzędowy",
+      "category": "urzędowy",
+      "text_length": 829,
+      "author": "Mikołaj Górski"
+    },
+    "document_2": {
+      "id": 5267,
+      "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE.",
+      "date": "2021-12-04T00:00:00",
+      "sentiment": "pozytywny",
+      "style": "publicystyczny",
+      "category": "news",
+      "text_length": 561,
+      "author": "Halina Kaczmarek"
+    }
+  },
+  {
+    "key": "(4828, 4829)",
+    "similarity": 0.96187687,
+    "document_1": {
+      "id": 4828,
+      "text": "Napisane przez Sama Tonkina dla Mailonline. Może mieć dziwny, podobny do UFO wygląd, ale rozkwit światła na niebie jest w rzeczywistości częścią opadu po wystrzeleniu rakiety SpaceX. Zdumiewający i kolorowy spektakl był tak zadziwiający, że gdy została zauważona przez załogę Sił Powietrznych USA, powiedzieli, że to niezwykłe zjawisko wprawiło ich w osłupienie. W sobotę miliarder przedsiębiorca Elon Musk wystrzelił 52 satelity Starlink SpaceX na niską orbitę okołoziemską ze stacji Cape Canaveral Space Force na Florydzie. Później tego samego dnia oszałamiające obrazy zostały zrobione 37 000 stóp nad Oceanem Atlantyckim.",
+      "date": "2022-11-28T00:00:00",
+      "sentiment": "neutralny",
+      "style": "publicystyczny",
+      "category": "news",
+      "text_length": 625,
+      "author": "Ryszard Nowakowski"
+    },
+    "document_2": {
+      "id": 4829,
+      "text": "Sierżant Christian Magliuca powiedział, że on i jego załoga byli zdezorientowani po odkryciu nieznanego rozkwitu światła z dachu ich masywnego samolotu transportowego. Może mieć dziwny, podobny do UFO wygląd, ale rozkwit światła na niebie jest w rzeczywistości częścią opadu po wystrzeleniu rakiety SpaceX. Zadziwiający i kolorowy spektakl był tak zadziwiający, że gdy zobaczyła go załoga Sił Powietrznych USA, powiedziała, że to niezwykłe zjawisko wprawiło ich w osłupienie. W sobotę miliarder przedsiębiorca Elon Musk wystrzelił 52 satelity Starlink SpaceX na niską orbitę okołoziemską ze stacji Cape Canaveral Space Force na Florydzie. Oficer załadunkowy 15 Dywizjonu Transportu Powietrznego powiedział: Te zdjęcia zostały zrobione 37 000 stóp nad pokładem C-17 Globemaster III gdzieś nad Oceanem Atlantyckim.",
+      "date": "2022-11-28T00:00:00",
+      "sentiment": "neutralny",
+      "style": "publicystyczny",
+      "category": "news",
+      "text_length": 812,
+      "author": "Ryszard Nowakowski"
+    }
+  },
+  {
+    "key": "(840, 2994)",
+    "similarity": 0.960239,
+    "document_1": {
+      "id": 840,
+      "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie.",
+      "date": "2021-11-30T00:00:00",
+      "sentiment": "neutralny",
+      "style": "urzędowy",
+      "category": "handlowy",
+      "text_length": 146,
+      "author": "Antoni Dudek"
+    },
+    "document_2": {
+      "id": 2994,
+      "text": "Strona korzysta z cookies do celów statystycznych i reklamowych (usługi Google). Więcej informacji o cookies i ustawieniach przeglądarki TUTAJ [akceptuję - zamknij]",
+      "date": "2021-03-07T08:02:59+00:00",
+      "sentiment": "neutralny",
+      "style": "urzędowy",
+      "category": "forum",
+      "text_length": 164,
+      "author": "Michalina Szewczyk"
+    }
+  },
+  {
+    "key": "(600, 840)",
+    "similarity": 0.95991814,
+    "document_1": {
+      "id": 600,
+      "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!",
+      "date": "2022-12-07T00:00:00",
+      "sentiment": "neutralny",
+      "style": "urzędowy",
+      "category": "urzędowy",
+      "text_length": 342,
+      "author": "Piotr Nowak"
+    },
+    "document_2": {
+      "id": 840,
+      "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie.",
+      "date": "2021-11-30T00:00:00",
+      "sentiment": "neutralny",
+      "style": "urzędowy",
+      "category": "handlowy",
+      "text_length": 146,
+      "author": "Antoni Dudek"
+    }
+  },
+  {
+    "key": "(483, 487)",
+    "similarity": 0.95952255,
+    "document_1": {
+      "id": 483,
+      "text": "Gdy tylko dowiemy się o takich naruszeniach prawa, natychmiast usuniemy te treści. Nasza oferta zawiera linki do zewnętrznych stron internetowych osób trzecich, na których treść nie mamy wpływu. Dlatego nie możemy ponosić żadnej odpowiedzialności za te treści zewnętrzne.",
+      "date": "2022-11-28T00:00:00",
+      "sentiment": "neutralny",
+      "style": "urzędowy",
+      "category": "handlowy",
+      "text_length": 271,
+      "author": "Zuzanna Stępień"
+    },
+    "document_2": {
+      "id": 487,
+      "text": "W szczególności treści osób trzecich są jako takie oznaczone. Jeśli mimo wszystko dowiesz się o naruszeniu praw autorskich, prosimy o poinformowanie nas o tym. Gdy tylko dowiemy się o naruszeniach prawa, natychmiast usuniemy takie treści.",
+      "date": "2022-11-28T00:00:00",
+      "sentiment": "neutralny",
+      "style": "urzędowy",
+      "category": "handlowy",
+      "text_length": 238,
+      "author": "Zuzanna Stępień"
+    }
+  },
+  {
+    "key": "(304, 5676)",
+    "similarity": 0.9594674,
+    "document_1": {
+      "id": 304,
+      "text": "W naszej ofercie między innymi: Używane są chemiczne środki czystości, które skutecznie zapobiegają rozprzestrzenianiu się koronawirusa, winda, transfer lotniskowy (dodatkowa opłata), Po zakończeniu sprzątania pokoje są zabezpieczane do czasu przybycia gości, Pościel, ręczniki itp. prane są zgodnie z wytycznymi władz lokalnych, Usługa sprzątania obiektu wykonywana jest przez profesjonalną firmę sprzątającą, ogrzewanie, parking przy ulicy, Personel przestrzega środków bezpieczeństwa określonych przez władze lokalne, Przedmioty używane przez wiele osób, np. wydrukowane karty menu, czasopisma, długopisy czy gazety zostały usunięte, Posiłki mogą być dostarczone do miejsca zakwaterowania gości, kort tenisowy, wędkowanie, Goście mają możliwość rezygnacji z usługi sprzątania ich zakwaterowania podczas pobytu, Pokoje są dezynfekowane między pobytami, transfer lotniskowy, Ekrany lub inne przegrody odgradzające personel od gości zainstalowano w odpowiednich miejscach, pokoje dla niepalących, całkowity zakaz palenia, Zasady dystansu społecznego są przestrzegane, jazda konna, piesze wycieczki, bankomat na terenie obiektu, czujnik dymu, Wszystkie naczynia i sztućce są poddawane dezynfekcji, wypożyczalnia samochodów, Dostęp do personelu medycznego.",
+      "date": "2022-11-28T00:00:00",
+      "sentiment": "neutralny",
+      "style": "urzędowy",
+      "category": "handlowy",
+      "text_length": 1254,
+      "author": "Tomasz Wójcik"
+    },
+    "document_2": {
+      "id": 5676,
+      "text": "W naszej ofercie między innymi: piesze wycieczki, pokoje dla niepalących, możliwość wystawienia faktury, dostęp za pomocą kluczy, zwierzęta domowe są akceptowane, posiłki mogą być dostarczone do miejsca zakwaterowania gości, ogrzewanie, monitoring wokół obiektu, taras słoneczny, parking w garażu, taras, WiFi, płatności bezgotówkowe są możliwe, przechowalnia nart, w miejscach zakwaterowania gości oraz ważnych częściach wspólnych znajdują się środki do dezynfekcji rąk, meble ogrodowe, parking na miejscu, usługa sprzątania obiektu wykonywana jest przez profesjonalną firmę sprzątającą, ekspresowe zameldowanie / wymeldowanie, pościel, ręczniki itp. prane są zgodnie z wytycznymi władz lokalnych, jazda na rowerze, bezpłatny parking, narciarstwo, po zakończeniu sprzątania pokoje są zabezpieczane do czasu przybycia gości, ogród, dostęp do Internetu, bezpłatne WiFi, używane są chemiczne środki czystości, które skutecznie zapobiegają rozprzestrzenianiu się koronawirusa, indywidualne zameldowanie / wymeldowanie, pokoje są dezynfekowane między pobytami, parking, wszystkie naczynia i sztućce są poddawane dezynfekcji, bezdotykowe zameldowanie/wymeldowanie, zasady dystansu społecznego są przestrzegane, winda, procedura sprawdzania stanu zdrowia gości, goście mają możliwość rezygnacji z usługi sprzątania ich zakwaterowania podczas pobytu, prywatny parking, miski dla pupila, piesze wycieczki, park wodny, dostarczane posiłki są bezpiecznie zamknięte, całkowity zakaz palenia, personel przestrzega środków bezpieczeństwa określonych przez władze lokalne. Doba hotelowa zaczyna się od godziny 16:00 a kończy o godzinie 11:00. W obiekcie obowiązuje zakaz organizowania wieczorów panieńskich, kawalerskich itp.",
+      "date": "2022-12-02T00:00:00",
+      "sentiment": "pozytywny",
+      "style": "publicystyczny",
+      "category": "handlowy",
+      "text_length": 1711,
+      "author": "Grażyna Jabłońska"
+    }
+  },
+  {
+    "key": "(4290, 4291)",
+    "similarity": 0.9588314,
+    "document_1": {
+      "id": 4290,
+      "text": "Suunto 9 i Garmin Fenix 5X Plus to dwa najpopularniejsze zegarki sportowe na rynku, przeznaczone dla osób ceniących sobie kompaktowe rozmiary oraz ogromne możliwości. Oba modele zostały wykonane z bardzo wysokiej jakości materiałów, które gwarantują odporność na uszkodzenia. Suunto 9 ma wyświetlacz o przekątnej 1,4 cala pokryty szkłem mineralnym, natomiast pierścień ramki wykonano ze stali nierdzewnej. Cała konstrukcja waży 72 gramy i jest odporna na działanie wody do głębokości 100 metrów.",
+      "date": "2022-06-30T00:00:00",
+      "sentiment": "pozytywny",
+      "style": "publicystyczny",
+      "category": "blog",
+      "text_length": 495,
+      "author": "Iga Walczak"
+    },
+    "document_2": {
+      "id": 4291,
+      "text": "Garmin Fenix 5X Plus ma panel o przekątnej 1,2 cala, który chroni szkło szafirowe. Obudowa zegarka jest polimerowa z metalową pokrywą tylną, a klasa wodoszczelności wynosi 10 ATM, co pozwala na nurkowanie i pływanie. Jakość wykonania obu modeli stoi na naprawdę wysokim poziomie i można śmiało powiedzieć, że są to zegarki sportowe klasy premium. Garmin powinien mieć nieco wytrzymalszy ekran, natomiast Suunto 9 oferuje wyższą rozdzielczość.",
+      "date": "2022-06-30T00:00:00",
+      "sentiment": "pozytywny",
+      "style": "publicystyczny",
+      "category": "blog",
+      "text_length": 442,
+      "author": "Iga Walczak"
+    }
+  },
+  {
+    "key": "(852, 853)",
+    "similarity": 0.9583707,
+    "document_1": {
+      "id": 852,
+      "text": "Będziesz mógł kupić baterię do laptopów Hasee CQBP901 w najbardziej przystępnej cenie, zapewniamy roczną gwarancję i 30-dniową gwarancję zwrotu pieniędzy za baterię. W rzeczywistości, dzięki ulepszeniu technologii baterii, żywotność baterii do Hasee CQBP901 ulegnie poprawie. Dostarczane przez nas akumulatory są wykonane z wysokiej jakości baterii i komponentów, dzięki czemu każda bateria ma wysoką wydajność, a ładunek cykliczny osiąga ponad 500 razy. Technologia litowo-jonowa przyspiesza ładowanie akumulatora, nie ma tak zwanego \"Efektu pamięci\".",
+      "date": "2021-03-06T00:00:00",
+      "sentiment": "pozytywny",
+      "style": "publicystyczny",
+      "category": "handlowy",
+      "text_length": 552,
+      "author": "Katarzyna Wiśniewska"
+    },
+    "document_2": {
+      "id": 853,
+      "text": "Każda bateria jest modelem specyficznym dla konkretnego modelu notebooka, a każdy projekt zwraca uwagę na szczegóły. Nowe baterie Hasee CQBP901 są na ogół bardziej energooszczędne, a akumulatory o tej samej pojemności działają prawidłowo i mają dłuższą żywotność. Nasza specjalizacja i koncentracja w branży baterii do laptopów oznacza, że możesz łatwo znaleźć odpowiednią baterię do laptopa i zaoszczędzić sporo pieniędzy. Jeśli masz jakiekolwiek problemy z baterią do laptopów Hasee CQBP901, skontaktuj się z nami przez e-mail, chętnie pomożemy Ci rozwiązać problem.",
+      "date": "2021-03-06T00:00:00",
+      "sentiment": "pozytywny",
+      "style": "publicystyczny",
+      "category": "handlowy",
+      "text_length": 568,
+      "author": "Katarzyna Wiśniewska"
+    }
+  },
+  {
+    "key": "(224, 227)",
+    "similarity": 0.95825404,
+    "document_1": {
+      "id": 224,
+      "text": "Aktorka Małgorzata Kożuchowska za pośrednictwem swojego konta na portalu Instagram odniosła się do sytuacji na granicy polsko-białoruskiej, na której temat w ostatnich tygodniach jest bardzo głośno. Sytuacja na granicy Polski z Białorusią jest od dłuższego czasu bardzo napięta. W związku z kryzysowym charakterem sytuacji podjęto decyzję o wprowadzeniu stanu wyjątkowego częściowo na terenie województw podlaskiego i lubelskiego w pasie przy granicy z Białorusią.",
+      "date": "2022-12-08T00:00:00",
+      "sentiment": "neutralny",
+      "style": "publicystyczny",
+      "category": "news",
+      "text_length": 464,
+      "author": "Jacek Wieczorek"
+    },
+    "document_2": {
+      "id": 227,
+      "text": "Aktorka Małgorzata Kożuchowska o sytuacji na granicy Polski z Białorusią. Znana polska aktorka – Małgorzata Kożuchowska za pośrednictwem mediów społecznościowych odniosła się do sytuacji na granicy polsko-białoruskiej, na której temat w ostatnich tygodniach jest bardzo głośno. Tak jak pewnie każdy z Was przejmuję się i przeżywam to, co dzieje się na naszej wschodniej granicy.",
+      "date": "2022-12-08T00:00:00",
+      "sentiment": "neutralny",
+      "style": "publicystyczny",
+      "category": "news",
+      "text_length": 378,
+      "author": "Jacek Wieczorek"
+    }
+  },
+  {
+    "key": "(5189, 5192)",
+    "similarity": 0.9581357,
+    "document_1": {
+      "id": 5189,
+      "text": "Z pewnością chętnie dbamy o swoje bezpieczeństwo w firmie oraz o bezpieczeństwo innych osób. Dlatego zamierzamy pamiętać o tym, by regularnie odbywały się szkolenia BHP, na których my i nasi pracownicy dowiemy się sporo. Z tego powodu interesuje nas outsourcing BHP. Wiemy bowiem, że jest to ważna sprawa, by ktoś wyspecjalizowany przeprowadził takie zajęcia, dzięki którym nasi pracownicy dowiedzą się, jak dbać o BHP na swoim stanowisku pracy.",
+      "date": "2021-11-29T00:00:00",
+      "sentiment": "pozytywny",
+      "style": "potoczny",
+      "category": "blog",
+      "text_length": 445,
+      "author": "Pola Witkowska"
+    },
+    "document_2": {
+      "id": 5192,
+      "text": "Dlatego na pewno powinniśmy być odpowiednio do tego przygotowani w każdym czasie. Z tego powodu chętnie sprawdzimy, jak wyglądają szkolenia BHP i jak wiele zyskamy w ich ramach dzisiaj. Mamy bowiem nadzieję, że otrzymamy sporą dawkę wiedzy z zakresu BHP, będziemy wiedzieli jak pomóc rannym i jak zachować się w różnego rodzaju sytuacjach już dzisiaj. A zatem na pewno zainteresuje nas też outsourcing BHP.",
+      "date": "2021-11-29T00:00:00",
+      "sentiment": "pozytywny",
+      "style": "potoczny",
+      "category": "blog",
+      "text_length": 406,
+      "author": "Pola Witkowska"
+    }
+  },
+  {
+    "key": "(4290, 4295)",
+    "similarity": 0.95779955,
+    "document_1": {
+      "id": 4290,
+      "text": "Suunto 9 i Garmin Fenix 5X Plus to dwa najpopularniejsze zegarki sportowe na rynku, przeznaczone dla osób ceniących sobie kompaktowe rozmiary oraz ogromne możliwości. Oba modele zostały wykonane z bardzo wysokiej jakości materiałów, które gwarantują odporność na uszkodzenia. Suunto 9 ma wyświetlacz o przekątnej 1,4 cala pokryty szkłem mineralnym, natomiast pierścień ramki wykonano ze stali nierdzewnej. Cała konstrukcja waży 72 gramy i jest odporna na działanie wody do głębokości 100 metrów.",
+      "date": "2022-06-30T00:00:00",
+      "sentiment": "pozytywny",
+      "style": "publicystyczny",
+      "category": "blog",
+      "text_length": 495,
+      "author": "Iga Walczak"
+    },
+    "document_2": {
+      "id": 4295,
+      "text": "Tak naprawdę oba zegarki są znakomitym wyborem dla każdego sportowca. Suunto 9 jest dużo tańszy, dlatego dla osób szukających oszczędności może być lepszą opcją. Za produktem Garmina przemawia wsparcie dla czujników ANT+, rozbudowane mapy i funkcje inteligentne. W zestawieniu nieznacznie wygrywa Garmin Fenix 5X Plus, jednak oba modele są godne polecenia.",
+      "date": "2022-06-30T00:00:00",
+      "sentiment": "pozytywny",
+      "style": "publicystyczny",
+      "category": "blog",
+      "text_length": 356,
+      "author": "Iga Walczak"
+    }
+  },
+  {
+    "key": "(495, 4582)",
+    "similarity": 0.9577168,
+    "document_1": {
+      "id": 495,
+      "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii.",
+      "date": "2022-11-28T00:00:00",
+      "sentiment": "neutralny",
+      "style": "urzędowy",
+      "category": "handlowy",
+      "text_length": 301,
+      "author": "Zuzanna Stępień"
+    },
+    "document_2": {
+      "id": 4582,
+      "text": "Jeśli chcesz wyłączyć opcję gromadzenia plików cookies, kliknij Czytaj więcej, gdzie znajdziesz odsyłacze do poradników, jak to zrobić w używanej przez Ciebie przeglądarce. W zamieszczonej tam Polityce Prywatności zawarte są też szczegółowe informacje na temat przetwarzanych przez nas danych.",
+      "date": "2021-12-01T00:00:00",
+      "sentiment": "pozytywny",
+      "style": "publicystyczny",
+      "category": "news",
+      "text_length": 293,
+      "author": "Jadwiga Kwiatkowska"
+    }
+  },
+  {
+    "key": "(787, 788)",
+    "similarity": 0.957531,
+    "document_1": {
+      "id": 787,
+      "text": "Lidl Polska decyduje się uruchomić ponad 200 sklepów w systemie 24-godzinnym. W ten sposób sieć przygotowuje się do obowiązujących od soboty, nowych wytycznych Covid-19 w tygodniu poprzedzającym Święta. Warto podkreślić także, że większość sklepów sieci jest czynna przez wiele godzin, najczęściej od 6:00 do 22:00 lub od 6:00 do 23:00. Sieć Lidl Polska podkreśla, że od początku pandemii wprowadziła wiele zabezpieczeń mających na celu zapewnienie ochrony pracowników oraz klientów, często reagując z dnia na dzień.",
+      "date": "2022-11-30T00:00:00",
+      "sentiment": "neutralny",
+      "style": "publicystyczny",
+      "category": "news",
+      "text_length": 516,
+      "author": "Amelia Pawlak"
+    },
+    "document_2": {
+      "id": 788,
+      "text": "W ten sposób osoby przebywające w sklepach sieci czują się bezpiecznie. Aktualna sytuacja pandemiczna oraz najnowsze wytyczne w zakresie Covid-19 również wymagają natychmiastowego działania. Lidl zdecydował się uruchomić ponad 200 sklepów w systemie 24-godzinnym. Oznacza to, że w przypadku tych placówek klienci mają możliwość dokonania zakupów o dowolnej porze w ciągu doby.",
+      "date": "2022-11-30T00:00:00",
+      "sentiment": "neutralny",
+      "style": "publicystyczny",
+      "category": "news",
+      "text_length": 376,
+      "author": "Amelia Pawlak"
+    }
+  },
+  {
+    "key": "(1739, 1744)",
+    "similarity": 0.95694953,
+    "document_1": {
+      "id": 1739,
+      "text": "Krajobrazy Polski Sprawdzian Klasa 5 Planeta Nowa PDF..",
+      "date": "2021-07-29T08:58:38",
+      "sentiment": "neutralny",
+      "style": "publicystyczny",
+      "category": "forum",
+      "text_length": 55,
+      "author": "Ignacy Witkowski"
+    },
+    "document_2": {
+      "id": 1744,
+      "text": "Sprawdzian z geografii klasa 5 dział 2 - Krajobrazy Polski - Planeta Nowa pixabay.com",
+      "date": "2021-11-29T15:53:19",
+      "sentiment": "neutralny",
+      "style": "publicystyczny",
+      "category": "forum",
+      "text_length": 85,
+      "author": "Gabriel Szewczyk"
+    }
+  }
+]

@@ -1,0 +1,1282 @@
+[
+  {
+    "group_name": "człowiek",
+    "form": "człowiek",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 1030,
+        "score": 0.9314705,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 495,
+        "score": 0.92755127,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 5267,
+        "score": 0.92718923,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      },
+      {
+        "id": 600,
+        "score": 0.9258574,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 848,
+        "score": 0.92534566,
+        "text": "Pliki te gromadzą informacje na temat sposobu, w jaki użytkownicy korzystają z naszego serwisu, co pozwala nam sprawdzać ewentualne błędy i testować nowe funkcje. Nie gromadzimy informacji umożliwiających identyfikację użytkowników, ponieważ dane mają charakter anonimowy. Zgromadzone dane są wykorzystywane wyłącznie w celu usprawnienia funkcjonowania serwisu."
+      }
+    ]
+  },
+  {
+    "group_name": "człowiek",
+    "form": "człowiek",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 1030,
+        "score": 0.86333436,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 5267,
+        "score": 0.85517657,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      },
+      {
+        "id": 495,
+        "score": 0.85441405,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 600,
+        "score": 0.851441,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 848,
+        "score": 0.851223,
+        "text": "Pliki te gromadzą informacje na temat sposobu, w jaki użytkownicy korzystają z naszego serwisu, co pozwala nam sprawdzać ewentualne błędy i testować nowe funkcje. Nie gromadzimy informacji umożliwiających identyfikację użytkowników, ponieważ dane mają charakter anonimowy. Zgromadzone dane są wykorzystywane wyłącznie w celu usprawnienia funkcjonowania serwisu."
+      }
+    ]
+  },
+  {
+    "group_name": "człowiek",
+    "form": "ludzie",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 1030,
+        "score": 0.92874515,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 5267,
+        "score": 0.92672336,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      },
+      {
+        "id": 600,
+        "score": 0.92643774,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 5237,
+        "score": 0.92564714,
+        "text": "więcej Akceptuję Zmiany w polityce prywatności. Zgodnie z wymogami prawnymi nałożonymi na nas przez Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE przyjęliśmy nową politykę prywatności, w której wyjaśniamy w jaki sposób zbieramy, przetwarzamy i chronimy wasze dane osobowe. Przypominamy ponadto, że dla prawidłowego działania strony internetowej używamy informacji zapisanych w plikach cookies, korzystamy z nich też do celów statystycznych i reklamowych - również tych profilujących użytkownika wedle jego zainteresowań. Używamy informacji zapisanych za pomocą plików cookies i podobnych technologii w celach technicznych, reklamowych, statystycznych oraz by dostosować Serwis do indywidualnych potrzeb Użytkowników."
+      },
+      {
+        "id": 495,
+        "score": 0.9246725,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      }
+    ]
+  },
+  {
+    "group_name": "człowiek",
+    "form": "ludzie",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 1030,
+        "score": 0.85765356,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 5267,
+        "score": 0.85402334,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      },
+      {
+        "id": 600,
+        "score": 0.8525653,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 5237,
+        "score": 0.8512331,
+        "text": "więcej Akceptuję Zmiany w polityce prywatności. Zgodnie z wymogami prawnymi nałożonymi na nas przez Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE przyjęliśmy nową politykę prywatności, w której wyjaśniamy w jaki sposób zbieramy, przetwarzamy i chronimy wasze dane osobowe. Przypominamy ponadto, że dla prawidłowego działania strony internetowej używamy informacji zapisanych w plikach cookies, korzystamy z nich też do celów statystycznych i reklamowych - również tych profilujących użytkownika wedle jego zainteresowań. Używamy informacji zapisanych za pomocą plików cookies i podobnych technologii w celach technicznych, reklamowych, statystycznych oraz by dostosować Serwis do indywidualnych potrzeb Użytkowników."
+      },
+      {
+        "id": 495,
+        "score": 0.84883475,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      }
+    ]
+  },
+  {
+    "group_name": "człowiek",
+    "form": "ludzkość",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 419,
+        "score": 0.93029296,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 1030,
+        "score": 0.9287832,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 1746,
+        "score": 0.9280735,
+        "text": "admin Aktualności, Blog, Klasa 5 - krajobrazy świata aktualności, krajobrazy świata, wilgotny las równikowy.."
+      },
+      {
+        "id": 4770,
+        "score": 0.9274461,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 1788,
+        "score": 0.9273337,
+        "text": "Razem z nami żyją tu miliony gatunków organizmów.."
+      }
+    ]
+  },
+  {
+    "group_name": "człowiek",
+    "form": "ludzkość",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 419,
+        "score": 0.86075455,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 1030,
+        "score": 0.8573741,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 1746,
+        "score": 0.85581076,
+        "text": "admin Aktualności, Blog, Klasa 5 - krajobrazy świata aktualności, krajobrazy świata, wilgotny las równikowy.."
+      },
+      {
+        "id": 4770,
+        "score": 0.85500747,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 1788,
+        "score": 0.85426027,
+        "text": "Razem z nami żyją tu miliony gatunków organizmów.."
+      }
+    ]
+  },
+  {
+    "group_name": "człowiek",
+    "form": "ludzkiego",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 1030,
+        "score": 0.9307076,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 495,
+        "score": 0.9305265,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 419,
+        "score": 0.92978215,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 5315,
+        "score": 0.92824435,
+        "text": "Pozdrawiam – Kasia. Aby zapewnić jak najlepsze wrażenia, korzystamy z technologii, takich jak pliki cookie, do przechowywania i/lub uzyskiwania dostępu do informacji o urządzeniu. Zgoda na te technologie pozwoli nam przetwarzać dane, takie jak zachowanie podczas przeglądania lub unikalne identyfikatory na tej stronie."
+      },
+      {
+        "id": 4770,
+        "score": 0.9278579,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      }
+    ]
+  },
+  {
+    "group_name": "człowiek",
+    "form": "ludzkiego",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 1030,
+        "score": 0.86086965,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 495,
+        "score": 0.86030674,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 419,
+        "score": 0.85991484,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 5315,
+        "score": 0.85657096,
+        "text": "Pozdrawiam – Kasia. Aby zapewnić jak najlepsze wrażenia, korzystamy z technologii, takich jak pliki cookie, do przechowywania i/lub uzyskiwania dostępu do informacji o urządzeniu. Zgoda na te technologie pozwoli nam przetwarzać dane, takie jak zachowanie podczas przeglądania lub unikalne identyfikatory na tej stronie."
+      },
+      {
+        "id": 4770,
+        "score": 0.8557835,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      }
+    ]
+  },
+  {
+    "group_name": "człowiek",
+    "form": "ludzkimi",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 495,
+        "score": 0.92792773,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 5315,
+        "score": 0.9279146,
+        "text": "Pozdrawiam – Kasia. Aby zapewnić jak najlepsze wrażenia, korzystamy z technologii, takich jak pliki cookie, do przechowywania i/lub uzyskiwania dostępu do informacji o urządzeniu. Zgoda na te technologie pozwoli nam przetwarzać dane, takie jak zachowanie podczas przeglądania lub unikalne identyfikatory na tej stronie."
+      },
+      {
+        "id": 1030,
+        "score": 0.9268482,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 494,
+        "score": 0.9252366,
+        "text": "Wyloguj Się. Skontaktuj się z nami. Skontaktuj się ze swoim partnerem."
+      },
+      {
+        "id": 5237,
+        "score": 0.9250858,
+        "text": "więcej Akceptuję Zmiany w polityce prywatności. Zgodnie z wymogami prawnymi nałożonymi na nas przez Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE przyjęliśmy nową politykę prywatności, w której wyjaśniamy w jaki sposób zbieramy, przetwarzamy i chronimy wasze dane osobowe. Przypominamy ponadto, że dla prawidłowego działania strony internetowej używamy informacji zapisanych w plikach cookies, korzystamy z nich też do celów statystycznych i reklamowych - również tych profilujących użytkownika wedle jego zainteresowań. Używamy informacji zapisanych za pomocą plików cookies i podobnych technologii w celach technicznych, reklamowych, statystycznych oraz by dostosować Serwis do indywidualnych potrzeb Użytkowników."
+      }
+    ]
+  },
+  {
+    "group_name": "człowiek",
+    "form": "ludzkimi",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 5315,
+        "score": 0.85561323,
+        "text": "Pozdrawiam – Kasia. Aby zapewnić jak najlepsze wrażenia, korzystamy z technologii, takich jak pliki cookie, do przechowywania i/lub uzyskiwania dostępu do informacji o urządzeniu. Zgoda na te technologie pozwoli nam przetwarzać dane, takie jak zachowanie podczas przeglądania lub unikalne identyfikatory na tej stronie."
+      },
+      {
+        "id": 495,
+        "score": 0.85561293,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 1030,
+        "score": 0.85323787,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 494,
+        "score": 0.8502429,
+        "text": "Wyloguj Się. Skontaktuj się z nami. Skontaktuj się ze swoim partnerem."
+      },
+      {
+        "id": 419,
+        "score": 0.8497509,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      }
+    ]
+  },
+  {
+    "group_name": "pies",
+    "form": "pies",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 495,
+        "score": 0.9228952,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 1030,
+        "score": 0.92204654,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 497,
+        "score": 0.9214076,
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      },
+      {
+        "id": 4582,
+        "score": 0.9181241,
+        "text": "Jeśli chcesz wyłączyć opcję gromadzenia plików cookies, kliknij Czytaj więcej, gdzie znajdziesz odsyłacze do poradników, jak to zrobić w używanej przez Ciebie przeglądarce. W zamieszczonej tam Polityce Prywatności zawarte są też szczegółowe informacje na temat przetwarzanych przez nas danych."
+      },
+      {
+        "id": 5315,
+        "score": 0.9180044,
+        "text": "Pozdrawiam – Kasia. Aby zapewnić jak najlepsze wrażenia, korzystamy z technologii, takich jak pliki cookie, do przechowywania i/lub uzyskiwania dostępu do informacji o urządzeniu. Zgoda na te technologie pozwoli nam przetwarzać dane, takie jak zachowanie podczas przeglądania lub unikalne identyfikatory na tej stronie."
+      }
+    ]
+  },
+  {
+    "group_name": "pies",
+    "form": "pies",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 495,
+        "score": 0.845328,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 1030,
+        "score": 0.84469867,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 497,
+        "score": 0.8423157,
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      },
+      {
+        "id": 4582,
+        "score": 0.83697003,
+        "text": "Jeśli chcesz wyłączyć opcję gromadzenia plików cookies, kliknij Czytaj więcej, gdzie znajdziesz odsyłacze do poradników, jak to zrobić w używanej przez Ciebie przeglądarce. W zamieszczonej tam Polityce Prywatności zawarte są też szczegółowe informacje na temat przetwarzanych przez nas danych."
+      },
+      {
+        "id": 5315,
+        "score": 0.83664286,
+        "text": "Pozdrawiam – Kasia. Aby zapewnić jak najlepsze wrażenia, korzystamy z technologii, takich jak pliki cookie, do przechowywania i/lub uzyskiwania dostępu do informacji o urządzeniu. Zgoda na te technologie pozwoli nam przetwarzać dane, takie jak zachowanie podczas przeglądania lub unikalne identyfikatory na tej stronie."
+      }
+    ]
+  },
+  {
+    "group_name": "pies",
+    "form": "psa",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 3555,
+        "score": 0.92489755,
+        "text": "Kliknij, by przeczytać tekst na blogu o przeroście prostaty i badaniu PSA. https://lekarzrodzinny.blog/rozrost-prostaty-i-badanie-psa/\nW pierwszej kolejności Pacjent powinien skorzystać z konsultacji urologicznej i onkologicznej."
+      },
+      {
+        "id": 495,
+        "score": 0.92142487,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 2843,
+        "score": 0.91883826,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 497,
+        "score": 0.9171983,
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      },
+      {
+        "id": 3048,
+        "score": 0.91576684,
+        "text": "Czytaj więcej\nDmytro Hrynevych\n12 stycznia, 2021\n© Michał Hara - Fotograf\nStrona www.emhara.pl korzysta z plików cookies ."
+      }
+    ]
+  },
+  {
+    "group_name": "pies",
+    "form": "psa",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 3555,
+        "score": 0.8495313,
+        "text": "Kliknij, by przeczytać tekst na blogu o przeroście prostaty i badaniu PSA. https://lekarzrodzinny.blog/rozrost-prostaty-i-badanie-psa/\nW pierwszej kolejności Pacjent powinien skorzystać z konsultacji urologicznej i onkologicznej."
+      },
+      {
+        "id": 495,
+        "score": 0.8417188,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 2843,
+        "score": 0.83695376,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 497,
+        "score": 0.8328749,
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      },
+      {
+        "id": 3048,
+        "score": 0.8311551,
+        "text": "Czytaj więcej\nDmytro Hrynevych\n12 stycznia, 2021\n© Michał Hara - Fotograf\nStrona www.emhara.pl korzysta z plików cookies ."
+      }
+    ]
+  },
+  {
+    "group_name": "pies",
+    "form": "psu",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 2843,
+        "score": 0.9236915,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 495,
+        "score": 0.9194708,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 497,
+        "score": 0.9185673,
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      },
+      {
+        "id": 4582,
+        "score": 0.91497386,
+        "text": "Jeśli chcesz wyłączyć opcję gromadzenia plików cookies, kliknij Czytaj więcej, gdzie znajdziesz odsyłacze do poradników, jak to zrobić w używanej przez Ciebie przeglądarce. W zamieszczonej tam Polityce Prywatności zawarte są też szczegółowe informacje na temat przetwarzanych przez nas danych."
+      },
+      {
+        "id": 5237,
+        "score": 0.9143559,
+        "text": "więcej Akceptuję Zmiany w polityce prywatności. Zgodnie z wymogami prawnymi nałożonymi na nas przez Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE przyjęliśmy nową politykę prywatności, w której wyjaśniamy w jaki sposób zbieramy, przetwarzamy i chronimy wasze dane osobowe. Przypominamy ponadto, że dla prawidłowego działania strony internetowej używamy informacji zapisanych w plikach cookies, korzystamy z nich też do celów statystycznych i reklamowych - również tych profilujących użytkownika wedle jego zainteresowań. Używamy informacji zapisanych za pomocą plików cookies i podobnych technologii w celach technicznych, reklamowych, statystycznych oraz by dostosować Serwis do indywidualnych potrzeb Użytkowników."
+      }
+    ]
+  },
+  {
+    "group_name": "pies",
+    "form": "psu",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 2843,
+        "score": 0.8473079,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 495,
+        "score": 0.8373728,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 497,
+        "score": 0.8362604,
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      },
+      {
+        "id": 4582,
+        "score": 0.8294575,
+        "text": "Jeśli chcesz wyłączyć opcję gromadzenia plików cookies, kliknij Czytaj więcej, gdzie znajdziesz odsyłacze do poradników, jak to zrobić w używanej przez Ciebie przeglądarce. W zamieszczonej tam Polityce Prywatności zawarte są też szczegółowe informacje na temat przetwarzanych przez nas danych."
+      },
+      {
+        "id": 5237,
+        "score": 0.82678115,
+        "text": "więcej Akceptuję Zmiany w polityce prywatności. Zgodnie z wymogami prawnymi nałożonymi na nas przez Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE przyjęliśmy nową politykę prywatności, w której wyjaśniamy w jaki sposób zbieramy, przetwarzamy i chronimy wasze dane osobowe. Przypominamy ponadto, że dla prawidłowego działania strony internetowej używamy informacji zapisanych w plikach cookies, korzystamy z nich też do celów statystycznych i reklamowych - również tych profilujących użytkownika wedle jego zainteresowań. Używamy informacji zapisanych za pomocą plików cookies i podobnych technologii w celach technicznych, reklamowych, statystycznych oraz by dostosować Serwis do indywidualnych potrzeb Użytkowników."
+      }
+    ]
+  },
+  {
+    "group_name": "pies",
+    "form": "psami",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 497,
+        "score": 0.9178568,
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      },
+      {
+        "id": 495,
+        "score": 0.9172108,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 2843,
+        "score": 0.91580415,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 5237,
+        "score": 0.9127439,
+        "text": "więcej Akceptuję Zmiany w polityce prywatności. Zgodnie z wymogami prawnymi nałożonymi na nas przez Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE przyjęliśmy nową politykę prywatności, w której wyjaśniamy w jaki sposób zbieramy, przetwarzamy i chronimy wasze dane osobowe. Przypominamy ponadto, że dla prawidłowego działania strony internetowej używamy informacji zapisanych w plikach cookies, korzystamy z nich też do celów statystycznych i reklamowych - również tych profilujących użytkownika wedle jego zainteresowań. Używamy informacji zapisanych za pomocą plików cookies i podobnych technologii w celach technicznych, reklamowych, statystycznych oraz by dostosować Serwis do indywidualnych potrzeb Użytkowników."
+      },
+      {
+        "id": 419,
+        "score": 0.912086,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      }
+    ]
+  },
+  {
+    "group_name": "pies",
+    "form": "psami",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 497,
+        "score": 0.8353823,
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      },
+      {
+        "id": 495,
+        "score": 0.8335945,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 2843,
+        "score": 0.83196384,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 5237,
+        "score": 0.8248768,
+        "text": "więcej Akceptuję Zmiany w polityce prywatności. Zgodnie z wymogami prawnymi nałożonymi na nas przez Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE przyjęliśmy nową politykę prywatności, w której wyjaśniamy w jaki sposób zbieramy, przetwarzamy i chronimy wasze dane osobowe. Przypominamy ponadto, że dla prawidłowego działania strony internetowej używamy informacji zapisanych w plikach cookies, korzystamy z nich też do celów statystycznych i reklamowych - również tych profilujących użytkownika wedle jego zainteresowań. Używamy informacji zapisanych za pomocą plików cookies i podobnych technologii w celach technicznych, reklamowych, statystycznych oraz by dostosować Serwis do indywidualnych potrzeb Użytkowników."
+      },
+      {
+        "id": 494,
+        "score": 0.823962,
+        "text": "Wyloguj Się. Skontaktuj się z nami. Skontaktuj się ze swoim partnerem."
+      }
+    ]
+  },
+  {
+    "group_name": "pies",
+    "form": "psach",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 495,
+        "score": 0.9153062,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 2843,
+        "score": 0.91389763,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 600,
+        "score": 0.9122741,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 2678,
+        "score": 0.9111563,
+        "text": "this page Share on FacebookShare on TwitterShare on Linkedin\nChambre de Commerce et d'Industrie France Pologne\nAl."
+      },
+      {
+        "id": 497,
+        "score": 0.91101265,
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      }
+    ]
+  },
+  {
+    "group_name": "pies",
+    "form": "psach",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 495,
+        "score": 0.8302772,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 2843,
+        "score": 0.8284722,
+        "text": "Dodaj komentarz Anuluj pisanie odpowiedzi\nTwój adres e-mail nie zostanie opublikowany."
+      },
+      {
+        "id": 600,
+        "score": 0.8249306,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 2678,
+        "score": 0.82245696,
+        "text": "this page Share on FacebookShare on TwitterShare on Linkedin\nChambre de Commerce et d'Industrie France Pologne\nAl."
+      },
+      {
+        "id": 497,
+        "score": 0.8223634,
+        "text": "Więcej informacjiDostosuj pliki cookie. Odrzuć wszystko. Akceptuję."
+      }
+    ]
+  },
+  {
+    "group_name": "Warszawa",
+    "form": "warszawa",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 600,
+        "score": 0.929795,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 4770,
+        "score": 0.9285691,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 5480,
+        "score": 0.92637,
+        "text": "Zapala się... Warszawa musi być nowoczesną metropolią na miarę XXI wieku. Najwyższy czas odrzucić XIX-wieczne zabobony. Nie możemy dać się sterroryzować grupce doktrynerów chcących, by Warszawa wyglądała jak stolica Korei Północnej. Kandydat na prezydenta miasta projektujący linie metra jest śmieszny."
+      },
+      {
+        "id": 1030,
+        "score": 0.9258249,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 3251,
+        "score": 0.9256288,
+        "text": "W mniejszych miejscowościach z pewnością jest to w jakiś sposób możliwe, ale Warszawa w końcu to stolica naszego kraju i żyje tutaj bardzo wiele osób i to bardzo różnych od siebie."
+      }
+    ]
+  },
+  {
+    "group_name": "Warszawa",
+    "form": "warszawa",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 600,
+        "score": 0.85934305,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 4770,
+        "score": 0.85716724,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 5480,
+        "score": 0.85206,
+        "text": "Zapala się... Warszawa musi być nowoczesną metropolią na miarę XXI wieku. Najwyższy czas odrzucić XIX-wieczne zabobony. Nie możemy dać się sterroryzować grupce doktrynerów chcących, by Warszawa wyglądała jak stolica Korei Północnej. Kandydat na prezydenta miasta projektujący linie metra jest śmieszny."
+      },
+      {
+        "id": 3251,
+        "score": 0.85154533,
+        "text": "W mniejszych miejscowościach z pewnością jest to w jakiś sposób możliwe, ale Warszawa w końcu to stolica naszego kraju i żyje tutaj bardzo wiele osób i to bardzo różnych od siebie."
+      },
+      {
+        "id": 1030,
+        "score": 0.85149413,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      }
+    ]
+  },
+  {
+    "group_name": "Warszawa",
+    "form": "warszawski",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 1030,
+        "score": 0.93576074,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 600,
+        "score": 0.9336753,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 4770,
+        "score": 0.93243504,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 495,
+        "score": 0.92929506,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 840,
+        "score": 0.9282763,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      }
+    ]
+  },
+  {
+    "group_name": "Warszawa",
+    "form": "warszawski",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 1030,
+        "score": 0.8715711,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 600,
+        "score": 0.8669759,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 4770,
+        "score": 0.86424345,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 495,
+        "score": 0.8580607,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 840,
+        "score": 0.8566842,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      }
+    ]
+  },
+  {
+    "group_name": "Warszawa",
+    "form": "warszawie",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 1030,
+        "score": 0.931193,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 600,
+        "score": 0.9309486,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 4770,
+        "score": 0.92989695,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 3251,
+        "score": 0.9296484,
+        "text": "W mniejszych miejscowościach z pewnością jest to w jakiś sposób możliwe, ale Warszawa w końcu to stolica naszego kraju i żyje tutaj bardzo wiele osób i to bardzo różnych od siebie."
+      },
+      {
+        "id": 5480,
+        "score": 0.9289017,
+        "text": "Zapala się... Warszawa musi być nowoczesną metropolią na miarę XXI wieku. Najwyższy czas odrzucić XIX-wieczne zabobony. Nie możemy dać się sterroryzować grupce doktrynerów chcących, by Warszawa wyglądała jak stolica Korei Północnej. Kandydat na prezydenta miasta projektujący linie metra jest śmieszny."
+      }
+    ]
+  },
+  {
+    "group_name": "Warszawa",
+    "form": "warszawie",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 1030,
+        "score": 0.86284566,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 600,
+        "score": 0.862543,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 4770,
+        "score": 0.8598951,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 3251,
+        "score": 0.85903096,
+        "text": "W mniejszych miejscowościach z pewnością jest to w jakiś sposób możliwe, ale Warszawa w końcu to stolica naszego kraju i żyje tutaj bardzo wiele osób i to bardzo różnych od siebie."
+      },
+      {
+        "id": 5480,
+        "score": 0.85717595,
+        "text": "Zapala się... Warszawa musi być nowoczesną metropolią na miarę XXI wieku. Najwyższy czas odrzucić XIX-wieczne zabobony. Nie możemy dać się sterroryzować grupce doktrynerów chcących, by Warszawa wyglądała jak stolica Korei Północnej. Kandydat na prezydenta miasta projektujący linie metra jest śmieszny."
+      }
+    ]
+  },
+  {
+    "group_name": "Warszawa",
+    "form": "warszawę",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 1030,
+        "score": 0.92983115,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 4770,
+        "score": 0.92941105,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 600,
+        "score": 0.9293629,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 5236,
+        "score": 0.9268054,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      },
+      {
+        "id": 5480,
+        "score": 0.9262235,
+        "text": "Zapala się... Warszawa musi być nowoczesną metropolią na miarę XXI wieku. Najwyższy czas odrzucić XIX-wieczne zabobony. Nie możemy dać się sterroryzować grupce doktrynerów chcących, by Warszawa wyglądała jak stolica Korei Północnej. Kandydat na prezydenta miasta projektujący linie metra jest śmieszny."
+      }
+    ]
+  },
+  {
+    "group_name": "Warszawa",
+    "form": "warszawę",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 1030,
+        "score": 0.8586147,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 600,
+        "score": 0.8579583,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 4770,
+        "score": 0.8579574,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 5236,
+        "score": 0.8531783,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      },
+      {
+        "id": 419,
+        "score": 0.8516447,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      }
+    ]
+  },
+  {
+    "group_name": "Warszawa",
+    "form": "warszawiak",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 600,
+        "score": 0.9288236,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 1030,
+        "score": 0.9258448,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 4770,
+        "score": 0.92531955,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 495,
+        "score": 0.9241395,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 5315,
+        "score": 0.92236555,
+        "text": "Pozdrawiam – Kasia. Aby zapewnić jak najlepsze wrażenia, korzystamy z technologii, takich jak pliki cookie, do przechowywania i/lub uzyskiwania dostępu do informacji o urządzeniu. Zgoda na te technologie pozwoli nam przetwarzać dane, takie jak zachowanie podczas przeglądania lub unikalne identyfikatory na tej stronie."
+      }
+    ]
+  },
+  {
+    "group_name": "Warszawa",
+    "form": "warszawiak",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 600,
+        "score": 0.8573885,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 1030,
+        "score": 0.85143185,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 4770,
+        "score": 0.8503093,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 495,
+        "score": 0.8475098,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 5315,
+        "score": 0.8443569,
+        "text": "Pozdrawiam – Kasia. Aby zapewnić jak najlepsze wrażenia, korzystamy z technologii, takich jak pliki cookie, do przechowywania i/lub uzyskiwania dostępu do informacji o urządzeniu. Zgoda na te technologie pozwoli nam przetwarzać dane, takie jak zachowanie podczas przeglądania lub unikalne identyfikatory na tej stronie."
+      }
+    ]
+  },
+  {
+    "group_name": "Kraków",
+    "form": "kraków",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 4770,
+        "score": 0.9335518,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 419,
+        "score": 0.9320649,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 840,
+        "score": 0.9309107,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      },
+      {
+        "id": 5236,
+        "score": 0.9288399,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      },
+      {
+        "id": 1030,
+        "score": 0.9288002,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      }
+    ]
+  },
+  {
+    "group_name": "Kraków",
+    "form": "kraków",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 4770,
+        "score": 0.86574495,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 419,
+        "score": 0.86318636,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 840,
+        "score": 0.8608497,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      },
+      {
+        "id": 1030,
+        "score": 0.8564913,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      },
+      {
+        "id": 5236,
+        "score": 0.8563696,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      }
+    ]
+  },
+  {
+    "group_name": "Kraków",
+    "form": "krakowie",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 840,
+        "score": 0.93389094,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      },
+      {
+        "id": 4770,
+        "score": 0.9328835,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 419,
+        "score": 0.9327911,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 5236,
+        "score": 0.93097496,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      },
+      {
+        "id": 1030,
+        "score": 0.92955077,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      }
+    ]
+  },
+  {
+    "group_name": "Kraków",
+    "form": "krakowie",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 840,
+        "score": 0.8671614,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      },
+      {
+        "id": 4770,
+        "score": 0.86509717,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 419,
+        "score": 0.8648317,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 5236,
+        "score": 0.8616071,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      },
+      {
+        "id": 1030,
+        "score": 0.85823035,
+        "text": "Korzystanie z naszej witryny oznacza, że będą one zamieszczane w Państwa urządzeniu. W każdym momencie można dokonać zmiany ustawień Państwa przeglądarki. Zobacz politykę cookies Ustawienia preferencji Akceptuję BLACK WEEK -20% na wszystko w dniach 24-28."
+      }
+    ]
+  },
+  {
+    "group_name": "Kraków",
+    "form": "krakowa",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 4770,
+        "score": 0.9308553,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 840,
+        "score": 0.92982876,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      },
+      {
+        "id": 5236,
+        "score": 0.9292135,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      },
+      {
+        "id": 419,
+        "score": 0.9282067,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 5267,
+        "score": 0.92741394,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      }
+    ]
+  },
+  {
+    "group_name": "Kraków",
+    "form": "krakowa",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 4770,
+        "score": 0.86224914,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 840,
+        "score": 0.860103,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      },
+      {
+        "id": 5236,
+        "score": 0.85919863,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      },
+      {
+        "id": 419,
+        "score": 0.85675526,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 5267,
+        "score": 0.8555516,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      }
+    ]
+  },
+  {
+    "group_name": "Kraków",
+    "form": "krakowski",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 4770,
+        "score": 0.93131435,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 419,
+        "score": 0.9292965,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 840,
+        "score": 0.92926896,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      },
+      {
+        "id": 495,
+        "score": 0.9263196,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      },
+      {
+        "id": 5236,
+        "score": 0.92622626,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      }
+    ]
+  },
+  {
+    "group_name": "Kraków",
+    "form": "krakowski",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 4770,
+        "score": 0.8615311,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 840,
+        "score": 0.8578665,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      },
+      {
+        "id": 419,
+        "score": 0.85717857,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 5236,
+        "score": 0.85193574,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      },
+      {
+        "id": 495,
+        "score": 0.8516107,
+        "text": "Używamy plików cookie, pikseli i podobnych technologii, aby zapewnić użytkownikom jak najlepsze warunki korzystania z naszej witryny. Więcej informacji na ten temat można znaleźć w części \"Informacje dodatkowe\". Klikając przycisk \"Akceptuję\", użytkownik wyraża zgodę na wykorzystanie tych technologii."
+      }
+    ]
+  },
+  {
+    "group_name": "Kraków",
+    "form": "krakowiak",
+    "engine": "Elasticsearch",
+    "top5": [
+      {
+        "id": 4770,
+        "score": 0.93138206,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 600,
+        "score": 0.93027985,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 840,
+        "score": 0.9293386,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      },
+      {
+        "id": 5267,
+        "score": 0.9291097,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      },
+      {
+        "id": 5236,
+        "score": 0.92887247,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      }
+    ]
+  },
+  {
+    "group_name": "Kraków",
+    "form": "krakowiak",
+    "engine": "Qdrant",
+    "top5": [
+      {
+        "id": 4770,
+        "score": 0.8625082,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 600,
+        "score": 0.8595581,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 840,
+        "score": 0.85839057,
+        "text": "Ten serwis używa cookies i podobnych technologii. Brak zmiany ustawienia przeglądarki oznacza zgodę na to. Nasza strona wykorzystuje pliki cookie."
+      },
+      {
+        "id": 5267,
+        "score": 0.8580806,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      },
+      {
+        "id": 5236,
+        "score": 0.8577874,
+        "text": "Wiadome mi jest, że podanie przeze mnie danych osobowych jest dobrowolne. Oświadczam, że zostałam(em) poinformowana(y) o przysługującym mi prawie dostępu do treści moich danych osobowych oraz ich poprawiania, jak również prawie wniesienia w każdym czasie sprzeciwu wobec ich przetwarzania oraz prawie do wycofania zgody na przetwarzanie moich danych, a także o prawie do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uznam, że przetwarzanie moich danych narusza przepisy rozporządzenia o ochronie danych osobowych z dnia 27 kwietnia 2016 r. Wyrażam zgodę na przetwarzanie danych osobowych na zasadach określonych w polityce prywatności. Jeśli nie wyrażasz zgody na wykorzystywanie cookies we wskazanych w niej celach, w tym do profilowania, prosimy o wyłączenie cookies w przeglądarce lub opuszczenie serwisu."
+      }
+    ]
+  }
+]

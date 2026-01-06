@@ -1,0 +1,422 @@
+[
+  {
+    "query": "praca z ludźmi",
+    "engine": "ElasticSearch",
+    "top3": [
+      {
+        "id": 5349,
+        "score": 0.93372357,
+        "text": "Employer branding, candidate experience i personal branding. Szkolenia i konsultacje dla Liderów i Zespołów Główna O nas Co to Kto to Dla kogo Oni już wiedzą Jak działamy Warsztaty strategiczne Konsultacje eksperckie Książka “Lepszy pracodawca” Kontakt Personal branding dla rekruterów Pracujesz w wewnętrznym dziale HR lub w agencji doradztwa personalnego? Rekrutujesz specjalistów, na których jest duże zapotrzebowanie na rynku?"
+      },
+      {
+        "id": 600,
+        "score": 0.9298401,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 5237,
+        "score": 0.9298086,
+        "text": "więcej Akceptuję Zmiany w polityce prywatności. Zgodnie z wymogami prawnymi nałożonymi na nas przez Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE przyjęliśmy nową politykę prywatności, w której wyjaśniamy w jaki sposób zbieramy, przetwarzamy i chronimy wasze dane osobowe. Przypominamy ponadto, że dla prawidłowego działania strony internetowej używamy informacji zapisanych w plikach cookies, korzystamy z nich też do celów statystycznych i reklamowych - również tych profilujących użytkownika wedle jego zainteresowań. Używamy informacji zapisanych za pomocą plików cookies i podobnych technologii w celach technicznych, reklamowych, statystycznych oraz by dostosować Serwis do indywidualnych potrzeb Użytkowników."
+      }
+    ]
+  },
+  {
+    "query": "praca z ludźmi",
+    "engine": "Qdrant",
+    "top3": [
+      {
+        "id": 5349,
+        "score": 0.8681281,
+        "text": "Employer branding, candidate experience i personal branding. Szkolenia i konsultacje dla Liderów i Zespołów Główna O nas Co to Kto to Dla kogo Oni już wiedzą Jak działamy Warsztaty strategiczne Konsultacje eksperckie Książka “Lepszy pracodawca” Kontakt Personal branding dla rekruterów Pracujesz w wewnętrznym dziale HR lub w agencji doradztwa personalnego? Rekrutujesz specjalistów, na których jest duże zapotrzebowanie na rynku?"
+      },
+      {
+        "id": 5237,
+        "score": 0.8594881,
+        "text": "więcej Akceptuję Zmiany w polityce prywatności. Zgodnie z wymogami prawnymi nałożonymi na nas przez Rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE przyjęliśmy nową politykę prywatności, w której wyjaśniamy w jaki sposób zbieramy, przetwarzamy i chronimy wasze dane osobowe. Przypominamy ponadto, że dla prawidłowego działania strony internetowej używamy informacji zapisanych w plikach cookies, korzystamy z nich też do celów statystycznych i reklamowych - również tych profilujących użytkownika wedle jego zainteresowań. Używamy informacji zapisanych za pomocą plików cookies i podobnych technologii w celach technicznych, reklamowych, statystycznych oraz by dostosować Serwis do indywidualnych potrzeb Użytkowników."
+      },
+      {
+        "id": 5267,
+        "score": 0.859483,
+        "text": "Strona korzysta z plików cookies w celu realizacji usług i zgodnie z Polityką Prywatności. Możesz określić warunki przechowywania lub dostępu do plików cookies w Twojej przeglądarce. Akceptuję ciasteczka Informacja Administratora Na podstawie art. 13 ust. 1 i 2 Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych), Dz. U. UE."
+      }
+    ]
+  },
+  {
+    "query": "współpraca z innymi ludźmi w zespole",
+    "engine": "ElasticSearch",
+    "top3": [
+      {
+        "id": 5349,
+        "score": 0.928175,
+        "text": "Employer branding, candidate experience i personal branding. Szkolenia i konsultacje dla Liderów i Zespołów Główna O nas Co to Kto to Dla kogo Oni już wiedzą Jak działamy Warsztaty strategiczne Konsultacje eksperckie Książka “Lepszy pracodawca” Kontakt Personal branding dla rekruterów Pracujesz w wewnętrznym dziale HR lub w agencji doradztwa personalnego? Rekrutujesz specjalistów, na których jest duże zapotrzebowanie na rynku?"
+      },
+      {
+        "id": 4267,
+        "score": 0.9277613,
+        "text": "W trakcie naszych praktycznych zajęć dominowała praca zespołowa, a pomysły rodziły się podczas burzy mózgów: mnóstwo pytań, analiz, dociekania, kreowania sytuacji i wreszcie sprawdzania w praktyce. Nie ma znaczenia ile masz lat, zajęcia są dla wszystkich, którzy odważą się przekroczyć próg bardzo nowoczesnego budynku. Wspólnie w zespołach przygotowaliśmy idealny świat dla robotów, wykorzystując dostępne wtórne materiały."
+      },
+      {
+        "id": 3491,
+        "score": 0.927217,
+        "text": "Jak sprawić, by świąteczne spotkanie na długo pozostało w pamięci współpracowników?"
+      }
+    ]
+  },
+  {
+    "query": "współpraca z innymi ludźmi w zespole",
+    "engine": "Qdrant",
+    "top3": [
+      {
+        "id": 5349,
+        "score": 0.8567082,
+        "text": "Employer branding, candidate experience i personal branding. Szkolenia i konsultacje dla Liderów i Zespołów Główna O nas Co to Kto to Dla kogo Oni już wiedzą Jak działamy Warsztaty strategiczne Konsultacje eksperckie Książka “Lepszy pracodawca” Kontakt Personal branding dla rekruterów Pracujesz w wewnętrznym dziale HR lub w agencji doradztwa personalnego? Rekrutujesz specjalistów, na których jest duże zapotrzebowanie na rynku?"
+      },
+      {
+        "id": 4267,
+        "score": 0.85616446,
+        "text": "W trakcie naszych praktycznych zajęć dominowała praca zespołowa, a pomysły rodziły się podczas burzy mózgów: mnóstwo pytań, analiz, dociekania, kreowania sytuacji i wreszcie sprawdzania w praktyce. Nie ma znaczenia ile masz lat, zajęcia są dla wszystkich, którzy odważą się przekroczyć próg bardzo nowoczesnego budynku. Wspólnie w zespołach przygotowaliśmy idealny świat dla robotów, wykorzystując dostępne wtórne materiały."
+      },
+      {
+        "id": 3491,
+        "score": 0.85448945,
+        "text": "Jak sprawić, by świąteczne spotkanie na długo pozostało w pamięci współpracowników?"
+      }
+    ]
+  },
+  {
+    "query": "uczenie maszynowe w medycynie",
+    "engine": "ElasticSearch",
+    "top3": [
+      {
+        "id": 4460,
+        "score": 0.93333757,
+        "text": "Maszyny od lat ułatwiają ludziom ich pracę oraz sprawiają, że jest ona bardziej efektywna. Są oczywiście branże, takie jak medycyna, które wymagają interakcji między ludźmi, do której roboty nie są potrzebne. Przy innych, bardziej technicznych zawodach, maszyny naprawdę potrafią odmienić charakter pracy i podnieść jej jakość."
+      },
+      {
+        "id": 4091,
+        "score": 0.9231876,
+        "text": "Complementary and Alternative Medicine in Science (CAMS) to recenzowane, interdyscyplinarne czasopismo medyczne. Medycyna komplementarna obejmuje metody terapii, które są wykorzystywane jako uzupełnienie standardowego leczenia. Światowa Organizacja Zdrowia przyjęła nazwę TM/CAM, odnoszącą się zarówno do historycznych medycyn narodowych, jak i pozaakademickich praktyk w krajach rozwiniętych."
+      },
+      {
+        "id": 5529,
+        "score": 0.92272353,
+        "text": "Kalibracja wykonywana jest w kilka sekund, a następnie zapamiętywana przez urządzenie przez 30 minut. MQCS można wykonać tak często, jak potrzeba. przycisk „BUŹKA”, za pomocą którego dokonujemy pomiarów temperatury ze środka czoła pacjenta, powieki lub żyły szyjnej, przycisk „DOMEK”, który pozwala na mierzenie temperatury dowolnych przedmiotów i cieczy – tylko w trybie DOC (lekarz) przycisk pamięci „MEM” za pomocą którego możemy odczytać 9 ostatnich pomiarów – tylko w trybie DOC (lekarz) Po wyborze innego trybu pomiary dokonywane są zawsze na środku czoła lub powiece (oku), a termometr odpowiednio przelicza wynik."
+      }
+    ]
+  },
+  {
+    "query": "uczenie maszynowe w medycynie",
+    "engine": "Qdrant",
+    "top3": [
+      {
+        "id": 4460,
+        "score": 0.8659346,
+        "text": "Maszyny od lat ułatwiają ludziom ich pracę oraz sprawiają, że jest ona bardziej efektywna. Są oczywiście branże, takie jak medycyna, które wymagają interakcji między ludźmi, do której roboty nie są potrzebne. Przy innych, bardziej technicznych zawodach, maszyny naprawdę potrafią odmienić charakter pracy i podnieść jej jakość."
+      },
+      {
+        "id": 4091,
+        "score": 0.8474968,
+        "text": "Complementary and Alternative Medicine in Science (CAMS) to recenzowane, interdyscyplinarne czasopismo medyczne. Medycyna komplementarna obejmuje metody terapii, które są wykorzystywane jako uzupełnienie standardowego leczenia. Światowa Organizacja Zdrowia przyjęła nazwę TM/CAM, odnoszącą się zarówno do historycznych medycyn narodowych, jak i pozaakademickich praktyk w krajach rozwiniętych."
+      },
+      {
+        "id": 5074,
+        "score": 0.8457488,
+        "text": "Najnowocześniejsze urządzenie do endomasażu 5w1: 1. Masaż próżniowy 2. RF (fale elektromagnetyczne) 3. Fale ultradźwiękowe 4. Laser 5. Podciśnienia CNC HIFU 3D to najbardziej zaawansowana technologia, która doskonale sprawdza się w zabiegu bezinwazyjnego liftingu twarzy i ciała. Wykorzystuje najnowszą, sprawdzoną i skuteczną technologię o najwyższym standardzie HIFU 3D (High Intensive Focused Ultrasound) - wysoko skoncentrowanej wiązki ultradźwiękowej."
+      }
+    ]
+  },
+  {
+    "query": "zastosowania ML w diagnostyce",
+    "engine": "ElasticSearch",
+    "top3": [
+      {
+        "id": 2345,
+        "score": 0.9225322,
+        "text": "Przypomnę, że badania kliniczne zaprojektowano w celu testowania leków, które stosujemy w dawkach miligramowych."
+      },
+      {
+        "id": 5066,
+        "score": 0.9175997,
+        "text": "Funkcje: 1. Galwanizacja 2. Mezoterapia bezigłowa 3. Radiofrekfencja 4. Mikrodermabrazja (3 rączki z 9 dyskami) 5. Infuzja tlenowa 6."
+      },
+      {
+        "id": 6086,
+        "score": 0.9156989,
+        "text": "Możesz zarządzać ustawieniami cookies w swojej przeglądarce. Poszukujesz miejsca na artykuł sponsorowany z linkiem? Jesteś zainteresowany tą domeną?"
+      }
+    ]
+  },
+  {
+    "query": "zastosowania ML w diagnostyce",
+    "engine": "Qdrant",
+    "top3": [
+      {
+        "id": 2345,
+        "score": 0.8441576,
+        "text": "Przypomnę, że badania kliniczne zaprojektowano w celu testowania leków, które stosujemy w dawkach miligramowych."
+      },
+      {
+        "id": 5066,
+        "score": 0.83518505,
+        "text": "Funkcje: 1. Galwanizacja 2. Mezoterapia bezigłowa 3. Radiofrekfencja 4. Mikrodermabrazja (3 rączki z 9 dyskami) 5. Infuzja tlenowa 6."
+      },
+      {
+        "id": 6086,
+        "score": 0.83119416,
+        "text": "Możesz zarządzać ustawieniami cookies w swojej przeglądarce. Poszukujesz miejsca na artykuł sponsorowany z linkiem? Jesteś zainteresowany tą domeną?"
+      }
+    ]
+  },
+  {
+    "query": "wpływ inflacji na wynagrodzenia",
+    "engine": "ElasticSearch",
+    "top3": [
+      {
+        "id": 1315,
+        "score": 0.930009,
+        "text": "W sytuacji zatrudnienia pracownika na podstawie umowy o pracę od jego wynagrodzenia brutto będzie on musiał potrącić:.Po potrąceniu wyżej wymienionych części wynagrodzenia od pozostałej kwoty potrąceniu ulegnie kolejne 9% – składka na ubezpieczenie zdrowotne.Poza pobranymi z wynagrodzenia kwotami, o które wskazane zostały powyżej, pracodawca poniesie inne koszty związane z zatrudnieniem pracownika, lecz nie potrącane już z jego wynagrodzenia."
+      },
+      {
+        "id": 4245,
+        "score": 0.9282638,
+        "text": "Proponowane wynagrodzenie zasadnicze brutto wynosi około 2700 zł. Aż dziw bierze, że inspekcje jeszcze pracują. Jeśli zasoby kadrowe mają zarabiać tak obficie, to niedługo chyba trzeba będzie zamknąć inspekcje. Zresztą czy ktoś z tego powodu będzie płakał?"
+      },
+      {
+        "id": 1316,
+        "score": 0.92470646,
+        "text": "Będą to:.składki na Fundusz Pracy, Fundusz Gwarantowanych Świadczeń Pracowniczych, Fundusz Emerytur Pomostowych – w niektórych branżach (odpowiednio 2,45%, 0,10% oraz 1,50% wynagrodzenia).Przykład – jak wyglądać będą koszty pracy w 2015 r., jeśli wynagrodzenie pracownika wynosi 2.000 zł?.Wysokość podstawy opodatkowania: 1614,55 zł (kwota wolna od podatku: 385,45 zł), zaliczka na potimestampk: 111 zł;"
+      }
+    ]
+  },
+  {
+    "query": "wpływ inflacji na wynagrodzenia",
+    "engine": "Qdrant",
+    "top3": [
+      {
+        "id": 1315,
+        "score": 0.86038053,
+        "text": "W sytuacji zatrudnienia pracownika na podstawie umowy o pracę od jego wynagrodzenia brutto będzie on musiał potrącić:.Po potrąceniu wyżej wymienionych części wynagrodzenia od pozostałej kwoty potrąceniu ulegnie kolejne 9% – składka na ubezpieczenie zdrowotne.Poza pobranymi z wynagrodzenia kwotami, o które wskazane zostały powyżej, pracodawca poniesie inne koszty związane z zatrudnieniem pracownika, lecz nie potrącane już z jego wynagrodzenia."
+      },
+      {
+        "id": 4245,
+        "score": 0.85565376,
+        "text": "Proponowane wynagrodzenie zasadnicze brutto wynosi około 2700 zł. Aż dziw bierze, że inspekcje jeszcze pracują. Jeśli zasoby kadrowe mają zarabiać tak obficie, to niedługo chyba trzeba będzie zamknąć inspekcje. Zresztą czy ktoś z tego powodu będzie płakał?"
+      },
+      {
+        "id": 1316,
+        "score": 0.8497857,
+        "text": "Będą to:.składki na Fundusz Pracy, Fundusz Gwarantowanych Świadczeń Pracowniczych, Fundusz Emerytur Pomostowych – w niektórych branżach (odpowiednio 2,45%, 0,10% oraz 1,50% wynagrodzenia).Przykład – jak wyglądać będą koszty pracy w 2015 r., jeśli wynagrodzenie pracownika wynosi 2.000 zł?.Wysokość podstawy opodatkowania: 1614,55 zł (kwota wolna od podatku: 385,45 zł), zaliczka na potimestampk: 111 zł;"
+      }
+    ]
+  },
+  {
+    "query": "jak wzrost cen zmienia płace",
+    "engine": "ElasticSearch",
+    "top3": [
+      {
+        "id": 419,
+        "score": 0.9333315,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 4955,
+        "score": 0.93082464,
+        "text": "To już kolejna podwyżka cen za rejestrację oraz utrzymanie domeny internetowej, jaką odczuwamy po uderzeniu pandemii C-19 w ludzi. Tym razem wzrost ceny jest spowodowany utratą wartości Polskiej złotówki. Sprawdź, jakie komplikacje może spowodować choroba jednego z pracowników Twojej firmy. Jeśli nie dbasz o zdrowie pracowników, tylko zmuszasz ich do osiągania celów, może się to na firmie zemścić. Giełda adresów WWW to nietypowe miejsce w sieci."
+      },
+      {
+        "id": 3637,
+        "score": 0.9281199,
+        "text": "Udostępnij\n0\n5 podstawowych błędów SEO By wybieramcontent 4 kwietnia 2019 2\nWzrost widoczności w wynikach wyszukiwania, dotarcie do potencjalnych klientów, a co za tym idzie: zwiększenie zysków sprzedaży."
+      }
+    ]
+  },
+  {
+    "query": "jak wzrost cen zmienia płace",
+    "engine": "Qdrant",
+    "top3": [
+      {
+        "id": 419,
+        "score": 0.86524016,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 4955,
+        "score": 0.8606023,
+        "text": "To już kolejna podwyżka cen za rejestrację oraz utrzymanie domeny internetowej, jaką odczuwamy po uderzeniu pandemii C-19 w ludzi. Tym razem wzrost ceny jest spowodowany utratą wartości Polskiej złotówki. Sprawdź, jakie komplikacje może spowodować choroba jednego z pracowników Twojej firmy. Jeśli nie dbasz o zdrowie pracowników, tylko zmuszasz ich do osiągania celów, może się to na firmie zemścić. Giełda adresów WWW to nietypowe miejsce w sieci."
+      },
+      {
+        "id": 3637,
+        "score": 0.8561199,
+        "text": "Udostępnij\n0\n5 podstawowych błędów SEO By wybieramcontent 4 kwietnia 2019 2\nWzrost widoczności w wynikach wyszukiwania, dotarcie do potencjalnych klientów, a co za tym idzie: zwiększenie zysków sprzedaży."
+      }
+    ]
+  },
+  {
+    "query": "polska scena polityczna 2023",
+    "engine": "ElasticSearch",
+    "top3": [
+      {
+        "id": 419,
+        "score": 0.922305,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 4770,
+        "score": 0.9174329,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 4543,
+        "score": 0.91621876,
+        "text": "Jutro (05.01.2022) odbędzie się wysłuchanie publiczne przed wprowadzeniem ustawy segregacyjnej. Mam w związku z tym gorącą prośbę, aby jutro w czasie trwania przesłuchania pomodlić się w intencji, aby Pan Bóg uchronił nasz kraj przed niewolą sanitaryzmu. Ludzie będą pikietować przed sejmem, a my możemy 'popikietować' w domach, szturmując Niebo w intencji zachowania wolności. Ślemy prośbę pocztą pantoflową, żeby w tym dniu i w dniu głosowania modliło się jak najwięcej ludzi."
+      }
+    ]
+  },
+  {
+    "query": "polska scena polityczna 2023",
+    "engine": "Qdrant",
+    "top3": [
+      {
+        "id": 419,
+        "score": 0.84506404,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 4770,
+        "score": 0.83412814,
+        "text": "Polityka Prywatności Regulamin Kontakt Jak dodać reklamę? Copyright © allCreative all rights reserved. Wszystkie grafiki, zdjęcia i teksty podlegają ochronie prawnej na mocy ustawy o prawie autorskim."
+      },
+      {
+        "id": 4543,
+        "score": 0.8328345,
+        "text": "Jutro (05.01.2022) odbędzie się wysłuchanie publiczne przed wprowadzeniem ustawy segregacyjnej. Mam w związku z tym gorącą prośbę, aby jutro w czasie trwania przesłuchania pomodlić się w intencji, aby Pan Bóg uchronił nasz kraj przed niewolą sanitaryzmu. Ludzie będą pikietować przed sejmem, a my możemy 'popikietować' w domach, szturmując Niebo w intencji zachowania wolności. Ślemy prośbę pocztą pantoflową, żeby w tym dniu i w dniu głosowania modliło się jak najwięcej ludzi."
+      }
+    ]
+  },
+  {
+    "query": "sytuacja polityczna w Polsce po wyborach",
+    "engine": "ElasticSearch",
+    "top3": [
+      {
+        "id": 1589,
+        "score": 0.9265835,
+        "text": "Dotąd o wszystkim w ostateczności decydowała kartka wyborcza, a do wyborów chodzą też obywatele o umiarkowanych poglądach, lub co gorsza, tacy, którzy żadnych poglądów nie mają. O tym, jak głosują, decydują ich przyziemne interesy. Z winy takich ludzi zamiast poważnego konfliktu politycznego dostawaliśmy regularnie wyrób konfliktopodobny."
+      },
+      {
+        "id": 1594,
+        "score": 0.9246497,
+        "text": "W Polsce promyk nadziei przyniósł radykałom z obu obozów obecne wyniki wyborów samorządowych. Dzielenie Polski na pisowską na wschód od Wisły i liberalną było zbytnio rozmyte, granice fluktuowały, a grupy ludności nie chciały być do końca homogeniczne. Brakowało też konkretnego poczucia tożsamości. Co innego w przypadku dużo wyraźniejszego podziału na Polskę metropolitalną i prowincjonalną. Jest on od lat namacalny w sferze ekonomicznej i kulturowej, a w końcu przełożył się na podział polityczny."
+      },
+      {
+        "id": 1591,
+        "score": 0.9221542,
+        "text": "Do tej pory, zupełnie jak w normalnym, demokratycznym kraju, wszystko było przemieszane. Spotkanie kogoś z Warszawy nie oznaczało automatycznej pewności, iż głosuje na PO, podobnie góral z Zakopanego wcale nie musiał być elektoratem PiS. Ów stan rzeczy uniemożliwiał doprowadzenie do ostatecznego podziału w społeczeństwie na dwie oddzielne grupy. Jest to trudne do przełknięcia dla radykałów, którzy są pewni, iż jako reprezentanci siły dobra muszą w końcu wygrać."
+      }
+    ]
+  },
+  {
+    "query": "sytuacja polityczna w Polsce po wyborach",
+    "engine": "Qdrant",
+    "top3": [
+      {
+        "id": 1589,
+        "score": 0.8526231,
+        "text": "Dotąd o wszystkim w ostateczności decydowała kartka wyborcza, a do wyborów chodzą też obywatele o umiarkowanych poglądach, lub co gorsza, tacy, którzy żadnych poglądów nie mają. O tym, jak głosują, decydują ich przyziemne interesy. Z winy takich ludzi zamiast poważnego konfliktu politycznego dostawaliśmy regularnie wyrób konfliktopodobny."
+      },
+      {
+        "id": 1594,
+        "score": 0.84783757,
+        "text": "W Polsce promyk nadziei przyniósł radykałom z obu obozów obecne wyniki wyborów samorządowych. Dzielenie Polski na pisowską na wschód od Wisły i liberalną było zbytnio rozmyte, granice fluktuowały, a grupy ludności nie chciały być do końca homogeniczne. Brakowało też konkretnego poczucia tożsamości. Co innego w przypadku dużo wyraźniejszego podziału na Polskę metropolitalną i prowincjonalną. Jest on od lat namacalny w sferze ekonomicznej i kulturowej, a w końcu przełożył się na podział polityczny."
+      },
+      {
+        "id": 2931,
+        "score": 0.8422594,
+        "text": "Joanna Podgórska \"Polityka\" Teraz trudniej będzie udawać, że sprawy nie było, że to tylko pogłoski."
+      }
+    ]
+  },
+  {
+    "query": "językoznawstwo korpusowe",
+    "engine": "ElasticSearch",
+    "top3": [
+      {
+        "id": 5268,
+        "score": 0.91691434,
+        "text": "L. 2016.119.1 z dnia 4 maja 2016r., dalej RODO informuję: dane Administratora i Inspektora Ochrony Danych znajdują się w linku „Ochrona danych osobowych”, Pana/Pani dane osobowe w postaci adresu IP, są przetwarzane w celu udostępniania strony internetowej oraz wypełnienia obowiązków prawnych spoczywających na administratorze(art.6 ust.1 lit.c RODO), dane osobowe mogą być przekazywane organom państwowym, organom ochrony prawnej (Policja, Prokuratura, Sąd) lub organom samorządu terytorialnego w związku z prowadzonym postępowaniem, Pana/Pani dane osobowe nie będą przekazywane do państwa trzeciego ani do organizacji międzynarodowej, Pana/Pani dane osobowe będą przetwarzane wyłącznie przez okres i w zakresie niezbędnym do realizacji celu przetwarzania, przysługuje Panu/Pani prawo dostępu do treści swoich danych osobowych oraz ich sprostowania, usunięcia lub ograniczenia przetwarzania lub prawo do wniesienia sprzeciwu wobec przetwarzania, ma Pan/Pani prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, podanie przez Pana/Panią danych osobowych jest fakultatywne (dobrowolne) w celu udostępnienia strony internetowej, Pana/Pani dane osobowe nie będą podlegały zautomatyzowanym procesom podejmowania decyzji przez Administratora, w tym profilowaniu. zamknij Przejdź do głównego menu Przejdź do treści Przejdź do wyszukiwarki Przejdź do mapy strony Strona główna Mapa strony Czcionka Normalny rozmiar czcionkiWiększy rozmiar czcionkiNajwiększy rozmiar czcionki Kontrast Informacja administratora Fraza Szkoła Podstawowa nr 2 w Koluszkach Menu Aktualności Archiwum 2016/2017 Archiwum 2017/2018 Archiwum 2018/2019 Archiwum 2019/2020 Archiwum 2020/2021 O nas Historia Patronka szkoły 80 - lecie Rada Pedagogiczna Dokumenty szkoły Świetlica Hadesowo Pedagog Rekrutacja Ochrona danych osobowych Dla rodziców Rada Rodziców Kalendarium roku szkolnego Plan lekcji Dzwonki Podręczniki Dyżury nauczycieli"
+      },
+      {
+        "id": 600,
+        "score": 0.9141997,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 4720,
+        "score": 0.91336024,
+        "text": "Cel dodatkowy tych szkoleń to nabycie kompetencji w zakresie prowadzenia zajęć w języku obcym. Dla realizacji tych celów zaplanowano 18 kursów, w tym 3 kursy w języku angielskim. Zadanie to umożliwi istotne wsparcie programów studiów doktoranckich takimi działaniami jak: stypendia wspierające mobilność doktorantów, organizacja szkół letnich dla doktorantów (w tym międzynarodowych), zapraszanie wybitnych naukowców na wykłady, seminaria, zajęcia warsztatowe lub do wspólnej pracy badawczej oraz cenionych przedstawicieli życia społeczno-gospodarczego, w szczególności z obszaru innowacji i transferu wiedzy. Potrzeby te zostały określone na podstawie różnych raportów dotyczących jakości kształcenia na studiach doktoranckich (m.in. Raport NIK, Raport RGNiSzW, Raport KRD) oraz odniesienia ich do sytuacji na naszej Uczelni. Ponadto przyjęto założenie, że proponowane działania powinny istotnie przyczynić się do integracji silnie rozdrobnionego systemu kształcenia doktorantów na naszym Uniwersytecie."
+      }
+    ]
+  },
+  {
+    "query": "językoznawstwo korpusowe",
+    "engine": "Qdrant",
+    "top3": [
+      {
+        "id": 5268,
+        "score": 0.8338313,
+        "text": "L. 2016.119.1 z dnia 4 maja 2016r., dalej RODO informuję: dane Administratora i Inspektora Ochrony Danych znajdują się w linku „Ochrona danych osobowych”, Pana/Pani dane osobowe w postaci adresu IP, są przetwarzane w celu udostępniania strony internetowej oraz wypełnienia obowiązków prawnych spoczywających na administratorze(art.6 ust.1 lit.c RODO), dane osobowe mogą być przekazywane organom państwowym, organom ochrony prawnej (Policja, Prokuratura, Sąd) lub organom samorządu terytorialnego w związku z prowadzonym postępowaniem, Pana/Pani dane osobowe nie będą przekazywane do państwa trzeciego ani do organizacji międzynarodowej, Pana/Pani dane osobowe będą przetwarzane wyłącznie przez okres i w zakresie niezbędnym do realizacji celu przetwarzania, przysługuje Panu/Pani prawo dostępu do treści swoich danych osobowych oraz ich sprostowania, usunięcia lub ograniczenia przetwarzania lub prawo do wniesienia sprzeciwu wobec przetwarzania, ma Pan/Pani prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, podanie przez Pana/Panią danych osobowych jest fakultatywne (dobrowolne) w celu udostępnienia strony internetowej, Pana/Pani dane osobowe nie będą podlegały zautomatyzowanym procesom podejmowania decyzji przez Administratora, w tym profilowaniu. zamknij Przejdź do głównego menu Przejdź do treści Przejdź do wyszukiwarki Przejdź do mapy strony Strona główna Mapa strony Czcionka Normalny rozmiar czcionkiWiększy rozmiar czcionkiNajwiększy rozmiar czcionki Kontrast Informacja administratora Fraza Szkoła Podstawowa nr 2 w Koluszkach Menu Aktualności Archiwum 2016/2017 Archiwum 2017/2018 Archiwum 2018/2019 Archiwum 2019/2020 Archiwum 2020/2021 O nas Historia Patronka szkoły 80 - lecie Rada Pedagogiczna Dokumenty szkoły Świetlica Hadesowo Pedagog Rekrutacja Ochrona danych osobowych Dla rodziców Rada Rodziców Kalendarium roku szkolnego Plan lekcji Dzwonki Podręczniki Dyżury nauczycieli"
+      },
+      {
+        "id": 600,
+        "score": 0.82837737,
+        "text": "W ramach naszej witryny stosujemy pliki cookies. Korzystanie z witryny bez zmiany ustawień dotyczących cookies oznacza, że będą one zamieszczane w Państwa urządzeniu końcowym. Możecie Państwo dokonać w każdym czasie zmiany ustawień dotyczących cookies. Więcej szczegółów w naszej 'Polityce Cookies'. Chodecz, dn. 25.03.2020r. WAŻNY KOMUNIKAT!"
+      },
+      {
+        "id": 3894,
+        "score": 0.8279073,
+        "text": "Dialekt jest to język jakiegoś regionu, podrzędny w stosunku do języka ogólnego. Nauka o poszczególnych dialektach to dialektologia. To dzięki dialektom właśnie mogło dojść do ukształtowania takiego języka ogólnonarodowego, jakim posługujemy się dziś."
+      }
+    ]
+  },
+  {
+    "query": "analiza języka na korpusach tekstowych",
+    "engine": "ElasticSearch",
+    "top3": [
+      {
+        "id": 5268,
+        "score": 0.92055595,
+        "text": "L. 2016.119.1 z dnia 4 maja 2016r., dalej RODO informuję: dane Administratora i Inspektora Ochrony Danych znajdują się w linku „Ochrona danych osobowych”, Pana/Pani dane osobowe w postaci adresu IP, są przetwarzane w celu udostępniania strony internetowej oraz wypełnienia obowiązków prawnych spoczywających na administratorze(art.6 ust.1 lit.c RODO), dane osobowe mogą być przekazywane organom państwowym, organom ochrony prawnej (Policja, Prokuratura, Sąd) lub organom samorządu terytorialnego w związku z prowadzonym postępowaniem, Pana/Pani dane osobowe nie będą przekazywane do państwa trzeciego ani do organizacji międzynarodowej, Pana/Pani dane osobowe będą przetwarzane wyłącznie przez okres i w zakresie niezbędnym do realizacji celu przetwarzania, przysługuje Panu/Pani prawo dostępu do treści swoich danych osobowych oraz ich sprostowania, usunięcia lub ograniczenia przetwarzania lub prawo do wniesienia sprzeciwu wobec przetwarzania, ma Pan/Pani prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, podanie przez Pana/Panią danych osobowych jest fakultatywne (dobrowolne) w celu udostępnienia strony internetowej, Pana/Pani dane osobowe nie będą podlegały zautomatyzowanym procesom podejmowania decyzji przez Administratora, w tym profilowaniu. zamknij Przejdź do głównego menu Przejdź do treści Przejdź do wyszukiwarki Przejdź do mapy strony Strona główna Mapa strony Czcionka Normalny rozmiar czcionkiWiększy rozmiar czcionkiNajwiększy rozmiar czcionki Kontrast Informacja administratora Fraza Szkoła Podstawowa nr 2 w Koluszkach Menu Aktualności Archiwum 2016/2017 Archiwum 2017/2018 Archiwum 2018/2019 Archiwum 2019/2020 Archiwum 2020/2021 O nas Historia Patronka szkoły 80 - lecie Rada Pedagogiczna Dokumenty szkoły Świetlica Hadesowo Pedagog Rekrutacja Ochrona danych osobowych Dla rodziców Rada Rodziców Kalendarium roku szkolnego Plan lekcji Dzwonki Podręczniki Dyżury nauczycieli"
+      },
+      {
+        "id": 419,
+        "score": 0.9196223,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 5235,
+        "score": 0.9194089,
+        "text": "Zgoda na przetwarzanie danych osobowych w związku z wykorzystaniem scenariuszy lekcji. Wyrażam zgodę na przetwarzanie moich danych osobowych przez Image Recording Solutions Sp. z o. o. z siedzibą w Warszawie, będącej administratorem danych (adres: Arkuszowa 190, 01-934 Warszawa) w celu wykorzystywania scenariuszy lekcji przez innych nauczycieli do zajęć szkolnych lub jako przykładów lekcji do szkoleń nauczycieli oraz w celu publikacji lekcji na stronach www.tablice.net.pl i exchange.smarttech.com Niniejsza zgoda obejmuje przetwarzanie danych osobowych w przyszłości, o ile nie zmieni się cel przetwarzania. Podane dane będą przetwarzane na podstawie art. 6 ust. 1 pkt a) i zgodnie z treścią rozporządzenia Parlamentu Europejskiego i Rady UE 2016/679 z 27 kwietnia 2016 r."
+      }
+    ]
+  },
+  {
+    "query": "analiza języka na korpusach tekstowych",
+    "engine": "Qdrant",
+    "top3": [
+      {
+        "id": 5268,
+        "score": 0.83977026,
+        "text": "L. 2016.119.1 z dnia 4 maja 2016r., dalej RODO informuję: dane Administratora i Inspektora Ochrony Danych znajdują się w linku „Ochrona danych osobowych”, Pana/Pani dane osobowe w postaci adresu IP, są przetwarzane w celu udostępniania strony internetowej oraz wypełnienia obowiązków prawnych spoczywających na administratorze(art.6 ust.1 lit.c RODO), dane osobowe mogą być przekazywane organom państwowym, organom ochrony prawnej (Policja, Prokuratura, Sąd) lub organom samorządu terytorialnego w związku z prowadzonym postępowaniem, Pana/Pani dane osobowe nie będą przekazywane do państwa trzeciego ani do organizacji międzynarodowej, Pana/Pani dane osobowe będą przetwarzane wyłącznie przez okres i w zakresie niezbędnym do realizacji celu przetwarzania, przysługuje Panu/Pani prawo dostępu do treści swoich danych osobowych oraz ich sprostowania, usunięcia lub ograniczenia przetwarzania lub prawo do wniesienia sprzeciwu wobec przetwarzania, ma Pan/Pani prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, podanie przez Pana/Panią danych osobowych jest fakultatywne (dobrowolne) w celu udostępnienia strony internetowej, Pana/Pani dane osobowe nie będą podlegały zautomatyzowanym procesom podejmowania decyzji przez Administratora, w tym profilowaniu. zamknij Przejdź do głównego menu Przejdź do treści Przejdź do wyszukiwarki Przejdź do mapy strony Strona główna Mapa strony Czcionka Normalny rozmiar czcionkiWiększy rozmiar czcionkiNajwiększy rozmiar czcionki Kontrast Informacja administratora Fraza Szkoła Podstawowa nr 2 w Koluszkach Menu Aktualności Archiwum 2016/2017 Archiwum 2017/2018 Archiwum 2018/2019 Archiwum 2019/2020 Archiwum 2020/2021 O nas Historia Patronka szkoły 80 - lecie Rada Pedagogiczna Dokumenty szkoły Świetlica Hadesowo Pedagog Rekrutacja Ochrona danych osobowych Dla rodziców Rada Rodziców Kalendarium roku szkolnego Plan lekcji Dzwonki Podręczniki Dyżury nauczycieli"
+      },
+      {
+        "id": 419,
+        "score": 0.8385673,
+        "text": "Na odpowiedź nie będziesz czekał dłużej niż trzy dni. Dalej Na skróty Filmy Publikacje Dzieje się w Eurodesk Polska Dołącz do sieci Zostań ambasadorem Kontakt 2022 ©"
+      },
+      {
+        "id": 1750,
+        "score": 0.83722436,
+        "text": "Plik zawiera odpowiedzi do wersji C sprawdzianu.."
+      }
+    ]
+  }
+]
