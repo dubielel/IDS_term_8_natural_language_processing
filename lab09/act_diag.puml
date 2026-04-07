@@ -1,0 +1,95 @@
+@startuml RAG Pipeline Activity Diagram
+
+start
+
+:User Query;
+
+:Embed Query;
+note right
+  Dokonaj embeddingu zapytania
+  korzystając z intfloat/multilingual-e5-small
+end note
+
+fork
+  :ElasticSearch\nFull-Text Search;
+  note left
+    Analizator Morfologik
+    TOP_K_RETRIEVAL wyników
+  end note
+fork again
+  :Qdrant\nSemantic Search;
+  note right
+    Podobieństwo cosinusowe
+    TOP_K_RETRIEVAL wyników
+  end note
+end fork
+
+:Reciprocal Rank Fusion (RRF);
+note right
+  Połącz wyniki z ES i Qdrant
+  używając RRF z k=60
+  Wybierz TOP_N_FUSION dokumentów
+end note
+
+if (Chunking enabled?) then (yes)
+  :Chunk Each Document;
+  note left
+    Podziel dokumenty na
+    fragmenty o rozmiarze
+    CHUNK_TOKENS
+  end note
+  
+  :Build Context from Chunks;
+  note left
+    [1] fragment1
+    [2] fragment2
+    ...
+    [N] fragmentN
+  end note
+else (no)
+  :Build Context from Full Documents;
+  note right
+    [1] dokument1
+    [2] dokument2
+    ...
+    [N] dokumentN
+  end note
+endif
+
+:Construct Prompt with Context;
+
+switch (Prompt Type?)
+case (Basic)
+  :Generate Basic Prompt;
+  note left
+    "Odpowiedz na pytanie, 
+    używając wyłącznie 
+    poniższych fragmentów"
+  end note
+case (Strict)
+  :Generate Strict Prompt;
+  note right
+    "Odpowiedz wyłącznie na podstawie fragmentów.
+    Jeśli nie znajdziesz odpowiedzi, napisz: 
+    BRAK INFORMACJI W PODANYCH ŹRÓDŁACH.
+    Cytuj numer fragmentu, z którego pochodzi informacja
+    (np. [1], [2]).""
+  end note
+endswitch
+
+:Call LLM (Ollama);
+
+:Return Response;
+
+:Log Results;
+note right
+  - Wyniki ES
+  - Wyniki Qdrant
+  - Wyniki po fuzji
+  - Odpowiedź LLM
+  - Zapis do pliku
+end note
+
+stop
+
+@enduml
